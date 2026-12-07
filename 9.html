@@ -1,0 +1,1037 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>민주주의와 시민 전자교과서</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="common/etb.css">
+<style>
+/* Ⅸ단원 전용 */
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.cap{font-size:.72em;color:var(--muted);text-align:center;margin:6px 0 0;line-height:1.45}
+.cap b{color:var(--ink)}
+.gloss{font-size:.8em;background:#fbfaf7;border:2px dashed var(--line);border-radius:14px;padding:10px 14px;margin-bottom:12px}
+.gloss b{color:var(--purple)}
+.sticker{width:100%;border:3px dashed #c9bfae;background:repeating-linear-gradient(45deg,#f4f0e8,#f4f0e8 10px,#fbf9f4 10px,#fbf9f4 20px);border-radius:14px;padding:16px;font-weight:700;color:var(--muted)}
+.sticker.on{border-style:solid;border-color:var(--orange);background:#fff7d6;color:var(--ink);font-weight:500}
+.era{border-top:10px solid var(--c);background:#fff;border-radius:16px;box-shadow:var(--shadow);padding:14px 16px}
+.era h3{color:var(--c);font-size:1em;margin-bottom:6px}
+.sticky{background:#fff6b3;border-radius:6px;padding:14px 16px;box-shadow:2px 5px 12px rgba(0,0,0,.13);min-height:210px;font-size:.85em}
+.sticky.g{background:#dff3d6}.sticky.p{background:#fde2ec}
+.sticky .ex{font-size:.85em;color:var(--muted);margin:4px 0 8px}
+.sep3{display:grid;grid-template-columns:1fr 60px 1fr;grid-template-rows:auto 40px auto;align-items:center;justify-items:center;font-size:.8em;margin-top:8px}
+.sep3 .bx{background:#fff;border:3px solid var(--purple);border-radius:12px;padding:6px 14px;text-align:center;font-weight:900;color:var(--purple);line-height:1.3}
+.sep3 .bx span{display:block;font-weight:500;color:var(--ink);font-size:.85em}
+.sep3 .ar{color:#d9637e;font-size:1.6em;font-weight:900}
+.inst .lawpop{font-size:.85em}
+.pr-photo{border-radius:12px;width:100%;aspect-ratio:16/9;object-fit:cover}
+.verse{display:flex;gap:12px;align-items:center;margin:8px 0}
+.verse .h{flex:none;display:inline-grid;place-items:center;width:46px;height:46px;border-radius:50%;background:#fff;border:3px solid #49b3c4;color:#2a8798;font-weight:900}
+.verse .l{flex:1;min-height:46px;background:#dff1f4;border-radius:12px}
+</style>
+</head>
+<body data-unit="9">
+
+<header id="top">
+  <div class="unit">Ⅸ. 민주주의와 시민<small id="secName">01 정치와 민주주의</small></div>
+  <div class="title" id="slideTitle"></div>
+  <div class="pg" id="pageNo"></div>
+  <a class="topbtn" href="index.html">🏠 단원 목록</a>
+  <button class="topbtn" id="btnToc">☰ 목차</button>
+</header>
+<div id="progress"></div>
+
+<main id="deck">
+
+<!-- 0. 대단원 도입 -->
+<section class="slide" data-sec="01" data-title="대단원 미리 보기" data-page="1">
+ <div class="inner">
+  <div class="cover">
+   <div>
+    <div class="pic card" style="padding:0"><img src="img/9/cover.jpg" alt="그리스 아테네의 모습과 고대 아테네 사람 그림"></div>
+    <div class="quote">“민주주의는 어떤 과정을 거쳐 발전하였을까?”</div>
+   </div>
+   <div>
+    <div class="roman">Ⅸ</div>
+    <div class="big">민주주의와 시민</div>
+    <ul class="toclist">
+     <li data-jump="01"><span class="n">01</span> 정치와 민주주의 <span class="p">164쪽 ▶</span></li>
+     <li data-jump="02"><span class="n">02</span> 민주주의의 발전 <span class="p">168쪽 ▶</span></li>
+     <li data-jump="03"><span class="n">03</span> 민주주의의 발전 과제 <span class="p">174쪽 ▶</span></li>
+     <li data-jump="end"><span class="n">✓</span> 단원 마무리 <span class="p">178쪽 ▶</span></li>
+    </ul>
+    <p class="small" style="margin-top:-6px">👆 소단원을 누르면 바로 이동해요.</p>
+    <div class="card" style="font-size:.9em">
+     <span class="tag or">무엇을 배울까?</span>
+     <p style="margin-top:10px">이 사진은 그리스 <b class="kw">아테네</b>의 모습이다. 고대 아테네에서는 시민이 모여 국가의 중요한 일을 직접 결정하였다. 오늘날의 민주주의는 어떤 모습일까? 이 단원에서는 민주주의의 의미와 민주주의의 발전 과정을 알아보고, 민주주의를 발전시키려면 어떤 노력이 필요할지 살펴보자.</p>
+    </div>
+    <div class="levels">
+     <div><b>초등학교</b>민주주의의 의미 · 학교 자치 사례 · 주민 자치 사례</div>
+     <div class="mid"><b>중학교</b>정치와 민주주의 · 민주주의의 발전, 민주주의의 이념과 원리 · 현대 민주주의와 시민의 역할</div>
+     <div><b>고등학교</b>시민 혁명</div>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- ===================== 01 정치와 민주주의 ===================== -->
+<section class="slide" data-sec="01" data-title="연결! 일상으로 – 일상생활에서 정치를 찾아볼까요?" data-page="3">
+ <div class="inner">
+  <h2 class="sec"><span class="num">01</span>정치와 민주주의 <span class="tag or">연결! 일상으로</span></h2>
+  <div class="row">
+   <div style="flex:1.45">
+    <div class="card" style="padding:12px"><img src="img/9/comic1.jpg" alt="일상생활에서 정치를 찾아볼까요? 만화 (① 선거 운동 ② 체육 대회 티셔츠 색 정하기 ③ 혼자 수학 과제 하기 ④ 가족 여행지 정하기)" style="border-radius:12px"></div>
+   </div>
+   <div>
+    <div class="card">
+     <h3 style="margin-bottom:8px">일상생활에서 정치를 찾아볼까요?</h3>
+     <div class="q"><span class="n">1</span><div>①~④에서 정치에 해당하는 사례를 모두 찾아 V표를 하고, 그 까닭을 써 보자.
+      <div class="multi" data-answers="①,②,④">
+       <div class="choices"><button class="choice">①</button><button class="choice">②</button><button class="choice">③</button><button class="choice">④</button></div>
+       <div class="choices"><button class="btn checkmulti">정답 확인</button></div>
+       <div class="feedback" data-ok="정답! ①은 정치권력을 얻으려는 활동(좁은 의미의 정치), ②와 ④는 서로 다른 의견을 조율하여 함께 결정하는 활동(넓은 의미의 정치)이에요. ③은 혼자 하는 일이라 정치가 아니에요."></div>
+      </div>
+      <button class="btn" data-toggle="ans11" style="margin-top:6px">까닭 예시 답안</button>
+      <div class="answer" id="ans11">①은 국회 의원 선거에 나선 후보들이 정치권력을 얻으려고 하는 활동이고, ②와 ④는 학급과 가족 구성원이 서로 다른 의견을 나누고 조정하여 함께 결정하는 과정이기 때문이다.</div>
+     </div></div>
+     <div class="q"><span class="n">2</span><div>자신이 생각하는 정치의 의미를 친구들과 이야기하고, 써 보자.
+      <div class="writebox">✏️ 펜 도구로 써 보세요.</div>
+      <div class="choices"><button class="btn" data-toggle="ans12">예시 답안</button><button class="btn" data-pick>🎲 발표자 뽑기</button></div>
+      <div class="answer" id="ans12">정치란 사람들이 서로 다른 의견을 나누고 조정하여 함께 문제를 해결해 나가는 활동이다.</div>
+     </div></div>
+    </div>
+   </div>
+  </div>
+  <div class="videos" data-videos="intro"></div>
+ </div>
+</section>
+
+<section class="slide" data-sec="01" data-title="1 정치는 어떤 역할을 할까? – 정치의 의미" data-page="4">
+ <div class="inner">
+  <h2 class="sec"><span class="num">1</span>정치는 어떤 역할을 할까?</h2>
+  <div class="goal"><b>학습 목표</b> 공동체 생활에 필요한 정치의 역할을 제시할 수 있다.</div>
+  <div class="row">
+   <div style="flex:1.5">
+    <div class="card">
+     <button class="btn or reveal-all">빈칸 모두 보기</button>
+     <p><span class="sub">정치의 의미</span>사람들은 일상생활에서 정치를 다양한 의미로 사용한다. <button class="blank">좁은 의미의 정치</button>란 <b>정치권력</b>을 획득하고 행사하는 활동으로, 국회에서 법률을 만들거나 고치는 활동, 정부가 정책을 마련하여 집행하는 활동 등이 이에 해당한다. 한편 <button class="blank">넓은 의미의 정치</button>란 사회 구성원 간의 대립과 갈등을 조정하여 <button class="blank">합의</button>를 이루게 하는 과정을 말한다. 가족회의나 학급 회의로 의견을 조율하여 문제를 해결하는 활동은 넓은 의미의 정치에 해당한다.</p>
+     <div class="gloss">✱ <b>정치권력</b> 국가가 정치적 기능을 수행하고자 행사하는 힘이다.</div>
+    </div>
+   </div>
+   <div>
+    <div class="grid2" style="gap:14px">
+     <div class="card" style="padding:10px;margin-bottom:0"><img src="img/9/p_cab.jpg" alt="국무 회의" style="border-radius:10px"><p class="cap"><b>1-1</b> 국가의 주요 정책을 논의하는 국무 회의</p></div>
+     <div class="card" style="padding:10px;margin-bottom:0"><img src="img/9/p_forum.jpg" alt="시민 토론회" style="border-radius:10px"><p class="cap"><b>1-2</b> 지역문제를 논의하는 시민 토론회</p></div>
+    </div>
+   </div>
+  </div>
+  <h3 style="margin:0 0 12px">좁은 의미의 정치일까, 넓은 의미의 정치일까? <span class="small">(골라 보세요)</span></h3>
+  <div class="grid4">
+   <div class="card match" data-answer="좁은 의미의 정치" style="padding:16px">
+    <p style="margin-top:0">🏛️ 국회에서 법률을 만들거나 고쳐요.</p>
+    <div class="choices"><button class="choice">좁은 의미의 정치</button><button class="choice">넓은 의미의 정치</button></div>
+    <div class="feedback" data-ok="정답! 정치권력을 행사하는 활동이에요."></div>
+   </div>
+   <div class="card match" data-answer="넓은 의미의 정치" style="padding:16px">
+    <p style="margin-top:0">🏫 학급 회의로 체육 대회 티셔츠 색을 정해요.</p>
+    <div class="choices"><button class="choice">좁은 의미의 정치</button><button class="choice">넓은 의미의 정치</button></div>
+    <div class="feedback" data-ok="정답! 의견을 조율하여 합의하는 과정이에요."></div>
+   </div>
+   <div class="card match" data-answer="좁은 의미의 정치" style="padding:16px">
+    <p style="margin-top:0">📋 정부가 정책을 마련하여 집행해요.</p>
+    <div class="choices"><button class="choice">좁은 의미의 정치</button><button class="choice">넓은 의미의 정치</button></div>
+    <div class="feedback" data-ok="정답! 정치권력을 행사하는 활동이에요."></div>
+   </div>
+   <div class="card match" data-answer="넓은 의미의 정치" style="padding:16px">
+    <p style="margin-top:0">👨‍👩‍👧 가족회의로 여행 갈 곳을 정해요.</p>
+    <div class="choices"><button class="choice">좁은 의미의 정치</button><button class="choice">넓은 의미의 정치</button></div>
+    <div class="feedback" data-ok="정답! 가족 간의 의견을 조율하는 과정이에요."></div>
+   </div>
+  </div>
+  <div class="videos" data-videos="politics"></div>
+ </div>
+</section>
+
+<section class="slide" data-sec="01" data-title="정치의 역할" data-page="4">
+ <div class="inner">
+  <h2 class="sec">정치의 역할</h2>
+  <div class="row">
+   <div style="flex:1.7">
+    <div class="card">
+     <button class="btn or reveal-all">빈칸 모두 보기</button>
+     <p><span class="sub">정치의 역할</span>사회에는 사람들이 가지고 싶어 하는 것들이 충분하지 않고, 서로 중요하게 생각하는 가치도 달라서 <button class="blank">대립과 갈등</button>이 발생한다. 쓰레기를 버리는 일로 이웃과 다투기도 하고, 학교에 편의 시설을 설치하는 일로 교육 주체 간에 의견이 충돌하기도 한다. 이러한 대립과 갈등이 해결되지 않으면 공동체가 혼란스러워지거나 구성원들의 안정적인 생활이 어려워질 수 있다.</p>
+    </div>
+   </div>
+   <div>
+    <div class="card" style="background:var(--orange-soft)">
+     <span class="tag or">찾아보자</span>
+     <p style="margin-top:8px">공동체에서 정치가 어떤 <b>역할</b>을 하는지 찾아 밑줄을 그어 보자.</p>
+     <button class="btn or" data-hl="hl1">정답 밑줄 보기</button>
+    </div>
+   </div>
+  </div>
+  <div class="card" style="padding:12px"><img src="img/9/vending.jpg" alt="학교 자판기 설치 문제를 교육 주체가 함께 논의하여 식수대를 더 설치하기로 한 만화" style="border-radius:12px"></div>
+  <div class="card">
+   <p style="margin:0">위 사례는 교육 주체가 함께 논의하여 학교에서 발생한 문제를 해결한 정치의 모습을 보여 준다. 이처럼 <span class="hl" id="hl1">정치는 공동체 구성원 간의 대립과 갈등을 조정하여 합리적으로 해결함으로써 사회를 <button class="blank">통합</button>하고 <button class="blank">사회 질서</button>를 유지한다.</span></p>
+  </div>
+  <div class="card" style="background:var(--blue-soft)">
+   <b>💬 생각해 보기</b> 만화 속 자판기 문제는 누가, 어떻게 해결하였을까?
+   <div class="choices"><button class="btn" data-toggle="ans13">예시 답안</button><button class="btn" data-pick>🎲 발표자 뽑기</button></div>
+   <div class="answer" id="ans13">자판기를 설치하고 싶은 학생들과 설치하지 않기로 한 교직원 회의의 의견이 부딪혔지만, 선생님·학생회·학부모가 함께 모여 학생들이 자판기를 원한 까닭(물을 마실 곳 부족)을 확인하고 <b>자판기 대신 식수대를 더 설치</b>하기로 합의하였다.</div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" data-sec="01" data-title="2 민주주의는 무엇이고, 왜 필요할까?" data-page="5">
+ <div class="inner">
+  <h2 class="sec"><span class="num">2</span>민주주의는 무엇이고, 왜 필요할까?</h2>
+  <div class="goal"><b>학습 목표</b> 민주주의의 의미와 필요성을 설명할 수 있다.</div>
+  <div class="row">
+   <div style="flex:1.7">
+    <div class="card">
+     <button class="btn or reveal-all">빈칸 모두 보기</button>
+     <p><span class="sub">민주주의의 의미</span><button class="blank">민주주의</button>란 권력을 가진 소수가 국가의 중요한 일을 결정하는 것이 아니라, 모든 국민이 국가의 <button class="blank">주인</button>으로서 권리를 갖고 나라를 다스리는 정치 형태이다. 또한 민주주의는 일상생활에서 발생하는 문제를 모든 사람이 자유롭고 평등한 입장에서 민주적으로 해결하려는 <button class="blank">생활 방식</button>을 의미하기도 한다.</p>
+     <p>공동체의 문제를 민주적으로 해결하려면 <button class="blank">관용</button>, <button class="blank">비판</button>, <button class="blank">타협</button> 등의 태도가 필요하다. 문제의 해결 방안을 결정할 때에는 <button class="blank">다수결의 원칙</button>을 활용할 수 있다. 단, 다수의 의견에 따라 결정하더라도 <button class="blank">소수의 의견</button>을 존중해야 한다.</p>
+     <p><span class="sub">민주주의의 필요성</span>권력이 소수에게 집중되고 그들에 의해 공동체의 의사가 결정되면 다수의 권리가 침해될 수 있다. 민주주의에 따라 국민이 직접 또는 간접적으로 국가의 중요한 의사 결정에 참여하면 <button class="blank">국민의 뜻에 따른 정치</button>를 실현할 수 있다. 또한 구성원과 다양한 의견을 나누면서 일상생활에서 발생하는 여러 문제를 직접 해결함으로써 모두가 주인으로서의 삶을 누릴 수 있다. 공동체 구성원 모두의 인간답고 행복한 삶을 보장하려면 민주주의는 필요하다.</p>
+    </div>
+   </div>
+   <div>
+    <div class="card" style="padding:18px">
+     <h3 style="margin-bottom:10px">용어 카드 <span class="small">(눌러 보세요)</span></h3>
+     <div style="display:grid;gap:12px">
+      <button class="flip" style="--h:130px"><div class="in"><div class="f"><span class="t">관용</span><span class="hint">눌러서 뜻 보기</span></div><div class="b">자신과 다른 가치관이나 사고방식을 <b>인정하고 포용</b>하는 태도</div></div></button>
+      <button class="flip" style="--h:130px"><div class="in"><div class="f"><span class="t">다수결의 원칙</span><span class="hint">눌러서 뜻 보기</span></div><div class="b">어떤 문제에 관한 결정을 내릴 때 <b>다수의 의견</b>을 따르는 것</div></div></button>
+     </div>
+    </div>
+    <div class="quote" style="font-size:.88em">💡 민주주의는 <b>정치 형태</b>이면서 동시에 일상의 문제를 민주적으로 해결하려는 <b>생활 방식</b>이에요.</div>
+   </div>
+  </div>
+  <div class="videos" data-videos="demo"></div>
+ </div>
+</section>
+
+<section class="slide" data-sec="01" data-title="주민 회의로 살펴보는 민주적 의사 결정 모습" data-page="5">
+ <div class="inner">
+  <h2 class="sec">주민 회의로 살펴보는 민주적 의사 결정 모습</h2>
+  <div class="card" style="padding:12px"><img src="img/9/meeting.jpg" alt="주민 생활 환경 개선 사업 예산 사용을 논의하는 주민 회의 그림" style="border-radius:12px"></div>
+  <p class="small" style="margin:0 0 10px">👆 말풍선 속 주민은 민주적 해결에 필요한 태도 중 무엇을 보여 주고 있을까요?</p>
+  <div class="grid3">
+   <div class="card match" data-answer="관용">
+    <p style="margin-top:0">🙂 “저는 오래된 주택을 수리해야 한다고 생각해요. 하지만 <b>길을 넓히는 공사도 필요해 보입니다.</b>”</p>
+    <div class="choices"><button class="choice">관용</button><button class="choice">비판</button><button class="choice">타협</button></div>
+    <div class="feedback" data-ok="정답! 자신과 다른 의견도 인정하고 받아들이는 관용의 태도예요."></div>
+   </div>
+   <div class="card match" data-answer="비판">
+    <p style="margin-top:0">🤔 “<b>예산을 한 가지 일에만 사용해야 하나요?</b> 일의 중요도에 따라 예산을 배분하였으면 합니다.”</p>
+    <div class="choices"><button class="choice">관용</button><button class="choice">비판</button><button class="choice">타협</button></div>
+    <div class="feedback" data-ok="정답! 앞선 의견의 문제점을 따져 보는 비판적 태도예요."></div>
+   </div>
+   <div class="card match" data-answer="타협">
+    <p style="margin-top:0">🤝 “그렇다면 길을 넓히는 공사를 합리적으로 진행하여 비용을 아끼고, <b>나머지 예산으로 오래된 주택을 고치면</b> 어떨까요?”</p>
+    <div class="choices"><button class="choice">관용</button><button class="choice">비판</button><button class="choice">타협</button></div>
+    <div class="feedback" data-ok="정답! 서로 조금씩 양보하여 두 의견을 함께 살린 타협이에요."></div>
+   </div>
+  </div>
+  <div class="card" style="background:var(--blue-soft)">
+   <b>💬 생각해 보기</b> 토론을 해도 의견이 하나로 모이지 않으면 어떻게 결정할 수 있을까?
+   <div class="choices"><button class="btn" data-toggle="ans14">예시 답안</button><button class="btn" data-pick>🎲 발표자 뽑기</button></div>
+   <div class="answer" id="ans14"><b>다수결의 원칙</b>에 따라 결정할 수 있다. 단, 다수의 의견에 따라 결정하더라도 <b>소수의 의견을 존중</b>해야 한다.</div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" data-sec="01" data-title="활동해 보자 – 학급 회의로 살펴보는 민주주의" data-page="6">
+ <div class="inner">
+  <h2 class="sec"><span class="tag or" style="font-size:.6em">활동해 보자</span>학급 회의로 살펴보는 민주주의 <span class="tag bl" style="font-size:.5em">의사소통 및 협업 능력</span></h2>
+  <p style="margin-top:-6px">다음은 어느 학급이 휴대 전화 사용 규칙을 정하는 모습이다.</p>
+  <div class="card" style="padding:12px"><img src="img/9/classmeet.jpg" alt="재하, 소이, 유찬이 휴대 전화 사용 규칙에 대해 의견을 말하는 모습" style="border-radius:12px"></div>
+  <div class="row">
+   <div class="card match" data-answer="소이">
+    <div class="q" style="margin-top:0"><span class="n">1</span><div>바람직하지 못한 태도로 학급 회의에 참여한 학생을 찾아보고, 그렇게 생각한 까닭을 써 보자.</div></div>
+    <div class="choices"><button class="choice">재하</button><button class="choice">소이</button><button class="choice">유찬</button></div>
+    <div class="feedback" data-ok="정답! 소이는 회의 내용과 상관없이 자기 생각만 고집하고 있어요."></div>
+    <div class="lawpop answer" style="border-left-color:var(--green)"><b>까닭(예시 답안)</b> 소이는 학급 회의 내용과 상관없이 휴대 전화를 무조건 가지고 있겠다고 하며 다른 친구들의 의견을 존중하지 않고, 타협하려는 태도도 보이지 않았기 때문이다.</div>
+   </div>
+   <div class="card">
+    <div class="q" style="margin-top:0"><span class="n">2</span><div>위 사례를 참고하여 우리 학급에 필요한 생활 규칙을 민주적 의사 결정 방식에 따라 만들어 보자.</div></div>
+    <div class="quote" style="font-size:.82em;margin:6px 0"><b>차근차근 해 보자</b><br>① 학급에서 함께 해결하고 싶은 문제를 정한다.<br>② 친구들과 어떤 규칙이 필요할지 토의한다.<br>③ 토의 결과를 바탕으로 생활 규칙을 결정한다.<br>④ 토의 과정에서의 자신의 태도를 평가한다.</div>
+    <div class="writebox"><b>📌 우리 학급 생활 규칙</b><br>✏️</div>
+    <div class="choices"><button class="btn gr" data-timer="600">⏱ 학급 회의 10분</button><button class="btn" data-pick>🎲 발표자 뽑기</button><button class="btn" data-toggle="ans15">예시 답안</button></div>
+    <div class="answer" id="ans15">문제: 교실 청소가 제대로 되지 않는다. → 토의 후 다수결로 결정: <b>“청소 당번을 요일별로 정하고, 자기 자리 주변은 각자 정리한다.”</b> (청소 당번제를 반대한 친구들의 의견을 반영하여 한 달마다 역할을 바꾸기로 하였다.)</div>
+   </div>
+  </div>
+  <div class="card">
+   <span class="tag pu">④ 평가하기</span> <span class="small">토의 과정에서의 나의 태도를 스스로 평가해 보자.</span>
+   <table class="eval">
+    <tr><td>다른 친구의 의견을 끝까지 듣고 존중하였나요? (관용)</td></tr>
+    <tr><td>근거를 들어 의견을 말하고, 다른 의견의 문제점을 따져 보았나요? (비판)</td></tr>
+    <tr><td>서로 양보하여 결정하고, 소수의 의견도 존중하였나요? (타협, 다수결의 원칙)</td></tr>
+   </table>
+  </div>
+ </div>
+</section>
+
+<section class="slide" data-sec="01" data-title="01 스스로 확인하기" data-page="6">
+ <div class="inner">
+  <h2 class="sec"><span class="tag gr" style="font-size:.6em">스스로 확인하기</span> 정치와 민주주의</h2>
+  <div class="card">
+   <div class="q" style="margin-top:0"><span class="n">1</span><div>다음 내용을 읽고 맞으면 ○표, 틀리면 ×표를 해 보자.</div></div>
+   <div class="oxlist" data-set="1"></div>
+  </div>
+  <div class="card">
+   <div class="q" style="margin-top:0"><span class="n">2</span><div>다음 말풍선에서 <b>틀린 내용</b>을 찾아 옳게 고쳐 써 보자.</div></div>
+   <div class="row" style="align-items:center">
+    <img src="img/9/bubble1.jpg" alt="" style="flex:none;width:300px;border-radius:12px">
+    <div>
+     <div class="bubble">“다수결의 원칙에 따라 문제를 해결할 때에는 <b>소수의 의견은 신경 쓰지 않아도 돼.</b>”</div>
+     <div class="writebox">✏️ 고쳐 써 보세요.</div>
+     <button class="btn" data-toggle="ans16" style="margin-top:10px">정답 보기</button>
+     <div class="answer" id="ans16">다수결의 원칙에 따라 문제를 해결할 때에도 <b>소수의 의견을 존중해야 해.</b></div>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" data-sec="01" data-title="01 배운 내용 정리하기" data-page="6">
+ <div class="inner">
+  <h2 class="sec"><span class="num">01</span>배운 내용 정리하기</h2>
+  <div class="grid2">
+   <div class="card">
+    <button class="btn or reveal-all">빈칸 모두 보기</button>
+    <h3 style="margin-bottom:10px">정치</h3>
+    <p>• 정치권력을 획득하고 행사하는 활동 → <button class="blank">좁은 의미</button>의 정치<br><span class="small">예) 국회의 법률 제정·개정, 정부의 정책 집행</span></p>
+    <p>• 대립과 갈등을 조정하여 합의를 이루게 하는 과정 → <button class="blank">넓은 의미</button>의 정치<br><span class="small">예) 가족회의, 학급 회의</span></p>
+    <p>• 정치의 역할 → 대립과 갈등을 합리적으로 해결하여 사회를 <button class="blank">통합</button>하고 <button class="blank">사회 질서</button>를 유지함.</p>
+   </div>
+   <div class="card">
+    <h3 style="margin-bottom:10px">민주주의</h3>
+    <p>• 모든 국민이 국가의 주인으로서 권리를 갖고 나라를 다스리는 <button class="blank">정치 형태</button> + 문제를 민주적으로 해결하려는 <button class="blank">생활 방식</button></p>
+    <p>• 민주적 해결에 필요한 태도 → <button class="blank">관용</button>, <button class="blank">비판</button>, <button class="blank">타협</button></p>
+    <p>• 결정 방법 → <button class="blank">다수결의 원칙</button> (단, 소수 의견 존중)</p>
+    <p>• 필요성 → 국민의 뜻에 따른 정치 실현, 모두가 주인으로서의 삶을 누림.</p>
+   </div>
+  </div>
+  <div class="videos" data-videos="song1"></div>
+  <div class="card" style="margin-top:20px;background:var(--purple-soft)"><b>다음 시간 예고</b> 02 민주주의의 발전 (168쪽)</div>
+ </div>
+</section>
+
+<!-- ===================== 02 민주주의의 발전 ===================== -->
+<section class="slide" data-sec="02" data-title="연결! 일상으로 – 여성은 투표할 수 없었다고요?" data-page="7">
+ <div class="inner">
+  <h2 class="sec"><span class="num">02</span>민주주의의 발전 <span class="tag or">연결! 일상으로</span></h2>
+  <div class="row">
+   <div style="flex:1.35"><div class="card" style="padding:12px"><img src="img/9/comic2.jpg" alt="20세기 초반 영국 여성들이 투표권을 요구하는 만화" style="border-radius:12px"></div></div>
+   <div>
+    <div class="card">
+     <h3 style="margin-bottom:8px">여성은 투표할 수 없었다고요?</h3>
+     <div class="q"><span class="n">1</span><div>만화를 보고 빈칸에 들어갈 알맞은 용어를 찾아 써 보자. <span class="small">(빈칸을 누르세요)</span>
+      <div class="quote" style="font-size:.9em">20세기 초반 영국의 여성들은 <button class="blank">투표</button>할 수 있는 권리를 적극적으로 요구하였고, 그 결과 20세기에 정치에 참여할 수 있는 권리를 얻을 수 있었다.</div>
+     </div></div>
+     <div class="q"><span class="n">2</span><div>학급 회장을 뽑을 때 나만 투표할 수 있는 권리가 없다면 어떤 기분일지 써 보고 친구들과 이야기해 보자.
+      <div class="writebox">✏️ 펜 도구로 써 보세요.</div>
+      <div class="choices"><button class="btn" data-toggle="ans21">예시 답안</button><button class="btn" data-pick>🎲 발표자 뽑기</button></div>
+      <div class="answer" id="ans21">나도 우리 반의 구성원인데 대표를 뽑는 일에서 제외된다면 무시당하는 것 같아 억울하고 속상할 것이다. 우리 반의 일에 관심도 줄어들 것 같다.</div>
+     </div></div>
+    </div>
+   </div>
+  </div>
+  <div class="videos" data-videos="suffrage"></div>
+ </div>
+</section>
+
+<section class="slide" data-sec="02" data-title="1 민주주의는 어떻게 발전해 왔을까? – 고대 아테네 민주주의" data-page="8">
+ <div class="inner">
+  <h2 class="sec"><span class="num">1</span>민주주의는 어떻게 발전해 왔을까?</h2>
+  <div class="goal"><b>학습 목표</b> 민주주의의 발전 과정을 설명할 수 있다.</div>
+  <div class="row">
+   <div style="flex:1.7">
+    <div class="card">
+     <button class="btn or reveal-all">빈칸 모두 보기</button>
+     <p><span class="sub">고대 아테네 민주주의</span>민주주의는 고대 그리스의 <button class="blank">아테네</button>에서 시작되었다. 도시 국가였던 아테네의 시민들은 누구나 <button class="blank">민회</button>에 참여하여 대화와 토론으로 공동체의 중요한 일을 결정하였다. 시민들이 <button class="blank">추첨</button>을 하거나 돌아가면서 공직을 맡았고, 대부분 임기는 1년이었다.</p>
+     <p>이처럼 아테네에서는 시민이 공동체의 운영에 직접 참여하는 <button class="blank">직접 민주주의</button>가 이루어졌다. 하지만 정치에 참여할 수 있는 시민권이 <button class="blank">성인 남성</button>에게만 있었고 시민에 포함되지 못한 <b>여성, 외국인, 노예</b> 등은 정치에 참여할 수 없었기 때문에 <button class="blank">제한적</button> 민주주의였다고 할 수 있다.</p>
+    </div>
+   </div>
+   <div>
+    <div class="card">
+     <b>✱ 민회</b> <span class="small">(교과서 붙임딱지)</span>
+     <button class="sticker" data-toggle="minhoe" style="margin-top:8px">👆 눌러서 붙임딱지 붙이기</button>
+     <div class="answer" id="minhoe">고대 아테네에서 <b>시민들이 모여</b> 대화와 토론으로 공동체의 중요한 일을 결정하던 회의</div>
+    </div>
+    <div class="card" style="font-size:.85em">
+     <h3 style="font-size:1.1em;margin-bottom:6px">아테네 민주주의 한눈에 보기</h3>
+     <p style="margin:0">✔ 시민이 <b class="kw">직접</b> 참여 (민회)<br>✔ 추첨·순번으로 공직 담당, 임기 1년<br>✖ 여성, 외국인, 노예는 참여 불가</p>
+    </div>
+   </div>
+  </div>
+  <div class="videos" data-videos="athens"></div>
+ </div>
+</section>
+
+<section class="slide" data-sec="02" data-title="근대 민주주의 – 근대 시민 혁명" data-page="8">
+ <div class="inner">
+  <h2 class="sec">근대 민주주의</h2>
+  <div class="card" style="padding:12px 12px 4px">
+   <img src="img/9/revol.jpg" alt="영국 명예혁명, 미국 독립 혁명, 프랑스 혁명 그림" style="border-radius:10px">
+   <div class="grid3" style="gap:12px;margin-top:6px">
+    <p class="cap" style="text-align:left"><b>2-1 영국 명예혁명</b> 국왕의 전제 정치에 반대하여 의회를 중심으로 일어났다.</p>
+    <p class="cap" style="text-align:left"><b>2-2 미국 독립 혁명</b> 영국의 부당한 식민 지배에 저항하여 일어났다.</p>
+    <p class="cap" style="text-align:left"><b>2-3 프랑스 혁명</b> 시민들이 소수 특권 계층에 대항하여 일으켰다.</p>
+   </div>
+  </div>
+  <div class="row">
+   <div style="flex:1.8">
+    <div class="card">
+     <button class="btn or reveal-all">빈칸 모두 보기</button>
+     <p style="margin-top:0">위 사건은 영국, 미국, 프랑스에서 일어난 근대 시민 혁명이다. 고대 그리스 아테네 이후 민주주의는 <button class="blank">자연권 사상</button>과 <button class="blank">사회 계약설</button> 등의 영향을 받은 <button class="blank">근대 시민 혁명</button>으로 다시 등장하였다. 상공업으로 부를 축적한 <button class="blank">시민 계급</button>은 정치에 참여할 권리와 경제적 자유를 얻으려고 시민 혁명을 주도하였다. 시민의 노력에 힘입어 의회를 중심으로 한 <button class="blank">대의 민주주의</button>가 등장하였고 시민들은 정치에 참여할 권리를 보장받게 되었다.</p>
+     <p style="margin-bottom:0">하지만 당시 정치에 참여할 수 있는 자격은 <button class="blank">성별</button>이나 <button class="blank">신분</button>, <button class="blank">재산</button> 등을 기준으로 제한되었다. 일정 규모 이상의 토지를 소유하거나 일정 금액 이상 세금을 내는 귀족, 상공업자 등만이 선거권을 가지고 정치에 참여할 수 있었고, 여성, 노동자, 농민 등은 정치에 참여할 수 없었다. 이처럼 근대에도 여전히 제한된 민주주의가 이루어졌다.</p>
+    </div>
+   </div>
+   <div>
+    <div style="display:grid;gap:10px">
+     <button class="flip" style="--h:118px"><div class="in"><div class="f"><span class="t">자연권 사상</span><span class="hint">눌러서 뜻 보기</span></div><div class="b">모든 인간은 태어나면서부터 누구에게도 빼앗길 수 없는 <b>기본적인 권리</b>를 부여받았다는 사상</div></div></button>
+     <button class="flip" style="--h:118px"><div class="in"><div class="f"><span class="t">사회 계약설</span><span class="hint">눌러서 뜻 보기</span></div><div class="b">국가는 자연권을 보장받으려는 <b>개인들의 합의</b>로 만들어졌다는 사상</div></div></button>
+     <button class="flip" style="--h:118px"><div class="in"><div class="f"><span class="t">대의 민주주의</span><span class="hint">눌러서 뜻 보기</span></div><div class="b">시민들이 <b>선출한 대표</b>를 통해 정치과정에 참여하는 정치 형태</div></div></button>
+    </div>
+   </div>
+  </div>
+  <div class="videos" data-videos="history"></div>
+ </div>
+</section>
+
+<section class="slide" data-sec="02" data-title="현대 민주주의와 멈추지 않는 민주주의의 발전" data-page="9">
+ <div class="inner">
+  <h2 class="sec">현대 민주주의</h2>
+  <div class="row">
+   <div style="flex:.65">
+    <div class="card" style="padding:10px"><img src="img/9/chartist.jpg" alt="영국 차티스트 운동" style="border-radius:10px"><p class="cap" style="text-align:left"><b>2-4 영국 차티스트 운동</b> 노동자들이 성인 남성의 보통 선거권, 비밀 투표 등의 내용을 담은 헌장을 의회에 제출하고자 서명 운동을 벌였다.</p></div>
+   </div>
+   <div style="flex:1.6">
+    <div class="card">
+     <button class="btn or reveal-all">빈칸 모두 보기</button>
+     <p style="margin-top:0"><span class="sub">현대 민주주의</span>근대 시민 혁명 이후에도 정치에 참여할 수 없었던 여성, 노동자, 농민 등은 <button class="blank">참정권</button>을 얻으려고 꾸준히 투쟁하였다. 20세기 중반에 들어와서는 대부분의 민주 국가에서 일정한 나이 이상의 모든 국민에게 선거권을 부여하는 <button class="blank">보통 선거 제도</button>가 확립되었다. 이로써 성별, 신분, 재산 등에 관계없이 모든 사회 구성원이 정치에 참여할 권리를 누리게 되었다.</p>
+     <p><span class="sub">멈추지 않는 민주주의의 발전</span>민주주의의 역사는 인간으로서 존엄한 가치를 지닌 시민들이 공동체의 주인으로서 평등하게 누려야 할 <button class="blank">자유와 권리</button>가 확대되어 온 과정이다. 이러한 자유와 권리의 확대는 근대 시민 혁명, <button class="blank">여성 참정권 운동</button>, <button class="blank">흑인 참정권 운동</button> 등 시민들의 노력으로 이루어졌다. 우리나라의 민주주의도 독재 권력에 저항한 <button class="blank">4·19 혁명</button>, <button class="blank">5·18 민주화 운동</button>, <button class="blank">6월 민주 항쟁</button> 등을 거치며 발전해 왔다.</p>
+     <p style="margin-bottom:0">앞으로도 우리는 시민들의 노력으로 확대되어 온 자유와 권리를 잘 지켜나가야 할 것이며, 모든 사람들이 실질적으로 권리를 누리며 살아갈 수 있도록 끊임없이 민주주의를 발전시켜 나가야 한다.</p>
+    </div>
+   </div>
+  </div>
+  <h3 style="margin:0 0 10px">민주주의의 발전 과정 한눈에 보기 <span class="small">(카드를 눌러 보세요)</span></h3>
+  <div class="grid3">
+   <button class="flip" style="--h:150px"><div class="in"><div class="f"><span class="t">① 고대 아테네</span><span class="hint">누가 참여했을까?</span></div><div class="b" style="background:#2f9e6e"><b>직접 민주주의</b> — 성인 남성 시민만 민회에 직접 참여<br>(여성, 외국인, 노예 제외)</div></div></button>
+   <button class="flip" style="--h:150px"><div class="in"><div class="f"><span class="t">② 근대</span><span class="hint">누가 참여했을까?</span></div><div class="b" style="background:#c2417e">근대 시민 혁명 → <b>대의 민주주의</b> 등장<br>성별·신분·재산으로 선거권 제한</div></div></button>
+   <button class="flip" style="--h:150px"><div class="in"><div class="f"><span class="t">③ 현대</span><span class="hint">누가 참여했을까?</span></div><div class="b" style="background:#f07c1e"><b>보통 선거 제도</b> 확립 (20세기 중반)<br>일정한 나이 이상의 모든 국민이 선거권</div></div></button>
+  </div>
+  <div class="choices" style="margin:0 0 16px"><button class="btn flip-all">카드 모두 뒤집기</button></div>
+ </div>
+</section>
+
+<section class="slide" data-sec="02" data-title="활동해 보자 – 시대별 민주주의의 특징 살펴보기" data-page="9">
+ <div class="inner">
+  <h2 class="sec"><span class="tag or" style="font-size:.6em">활동해 보자</span>시대별 민주주의의 특징 살펴보기 <span class="tag bl" style="font-size:.5em">정보 활용 능력</span></h2>
+  <div class="card" style="padding:12px"><img src="img/9/eras.jpg" alt="① 고대 아테네 민주주의 ② 근대 민주주의 ③ 현대 민주주의 그림" style="border-radius:12px"></div>
+  <div class="card">
+   <div class="q" style="margin-top:0"><span class="n">1</span><div>①, ② 시기에서 밑줄 친 ‘<u>시민</u>’에 해당하는 사람들은 누구인지 각각 써 보자.</div></div>
+   <div class="grid2">
+    <div><div class="writebox" style="min-height:70px"><b>①</b> ✏️</div><button class="btn" data-toggle="ans22" style="margin-top:8px">① 정답 보기</button><div class="answer" id="ans22">시민권을 가진 <b>성인 남성</b> (여성, 외국인, 노예는 시민에 포함되지 못함)</div></div>
+    <div><div class="writebox" style="min-height:70px"><b>②</b> ✏️</div><button class="btn" data-toggle="ans23" style="margin-top:8px">② 정답 보기</button><div class="answer" id="ans23"><b>일정 금액 이상 세금을 내거나</b> 일정 규모 이상의 토지를 소유한 귀족, 상공업자 등 (여성, 노동자, 농민은 제외)</div></div>
+   </div>
+  </div>
+  <div class="card">
+   <div class="q" style="margin-top:0"><span class="n">2</span><div>③ 시기의 민주주의의 특징을 써 보자.
+    <div class="writebox" style="min-height:60px">✏️</div>
+    <div class="choices"><button class="btn" data-toggle="ans24">예시 답안</button><button class="btn" data-pick>🎲 발표자 뽑기</button></div>
+    <div class="answer" id="ans24">일정한 나이 이상의 모든 국민에게 선거권을 주는 <b>보통 선거 제도</b>가 확립되어, 성별, 신분, 재산 등에 관계없이 모든 사회 구성원이 정치에 참여할 권리를 누린다.</div>
+   </div></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" data-sec="02" data-title="두루두루 읽기 – 우리나라 민주주의의 발전 과정" data-page="10">
+ <div class="inner">
+  <h2 class="sec"><span class="tag gr" style="font-size:.6em">두루두루 읽기</span>우리나라 민주주의의 발전 과정</h2>
+  <div class="row">
+   <div style="flex:1.15"><div class="card" style="padding:10px"><img src="img/9/korea.jpg" alt="4·19 혁명, 5·18 민주화 운동, 6월 민주 항쟁 그림" style="border-radius:10px"></div></div>
+   <div>
+    <div class="card">우리나라는 시민들이 권위주의 독재 정권에 맞서 <b class="kw">4·19 혁명</b>, <b class="kw">5·18 민주화 운동</b>, <b class="kw">6월 민주 항쟁</b> 등 민주화 운동에 참여하면서 민주주의를 실현하게 되었다.</div>
+    <p class="small" style="margin:0 0 10px">👆 설명에 알맞은 민주화 운동을 골라 보세요.</p>
+    <div class="card match" data-answer="4·19 혁명" style="padding:16px 20px">
+     <p style="margin-top:0">📅 1960년 · 이승만 정부의 독재 정치와 <b>3·15 부정 선거</b>에 항의하여 학생과 시민들이 일으킨 민주주의 혁명</p>
+     <div class="choices"><button class="choice">4·19 혁명</button><button class="choice">5·18 민주화 운동</button><button class="choice">6월 민주 항쟁</button></div>
+     <div class="feedback" data-ok="정답! 이후 민주주의가 위기를 맞을 때마다 민주주의를 지켜 내는 밑바탕이 되었어요."></div>
+    </div>
+    <div class="card match" data-answer="5·18 민주화 운동" style="padding:16px 20px">
+     <p style="margin-top:0">📅 1980년 · 군사 독재 정권에 맞서 민주주의를 지키려는 <b>광주 시민들과 학생들</b>의 의지를 보여 준 사건</p>
+     <div class="choices"><button class="choice">4·19 혁명</button><button class="choice">5·18 민주화 운동</button><button class="choice">6월 민주 항쟁</button></div>
+     <div class="feedback" data-ok="정답! 민주주의 발전의 밑거름이 되었고, 아시아 여러 나라의 민주화 운동에도 영향을 미쳤어요."></div>
+    </div>
+    <div class="card match" data-answer="6월 민주 항쟁" style="padding:16px 20px">
+     <p style="margin-top:0">📅 1987년 · 전두환 정부의 독재에 반대하고 <b>대통령 직선제</b>를 요구한 민주화 운동</p>
+     <div class="choices"><button class="choice">4·19 혁명</button><button class="choice">5·18 민주화 운동</button><button class="choice">6월 민주 항쟁</button></div>
+     <div class="feedback" data-ok="정답! 국민이 직접 대통령을 뽑을 수 있게 되었고, 민주적인 제도가 자리 잡았어요."></div>
+     <div class="lawpop law"><b>6월 민주 항쟁의 결과</b>전국 각지에서 시위가 계속되자 전두환 정부는 여당 대통령 후보자에게 대통령 직선제, 언론의 자유 보장, 인간의 존엄성 보장 등의 내용을 담은 선언문을 발표하게 하였다.</div>
+    </div>
+   </div>
+  </div>
+  <div class="videos" data-videos="korea"></div>
+ </div>
+</section>
+
+<section class="slide" data-sec="02" data-title="2 민주주의의 이념과 기본 원리는 무엇일까? – 민주주의의 이념" data-page="11">
+ <div class="inner">
+  <h2 class="sec"><span class="num">2</span>민주주의의 이념과 기본 원리는 무엇일까?</h2>
+  <div class="goal"><b>학습 목표</b> 민주주의의 이념과 기본 원리를 파악할 수 있다.</div>
+  <div class="row">
+   <div style="flex:1.8">
+    <div class="card">
+     <button class="btn or reveal-all">빈칸 모두 보기</button>
+     <p><span class="sub">민주주의의 이념</span>민주주의는 모든 사람이 인간이라는 이유만으로 존중받아야 한다는 <button class="blank">인간의 존엄성</button> 실현을 목표로 한다. 인간의 존엄성을 실현하려면 <button class="blank">자유</button>와 <button class="blank">평등</button>이 보장되어야 한다.</p>
+     <p><b>자유</b>란 국가나 다른 사람에게 <button class="blank">구속받지 않고</button> 자신이 원하는 대로 판단하여 행동할 수 있는 것을 말한다. 현대 사회에서는 국가의 부당한 간섭을 받지 않을 뿐만 아니라, 국가의 정책 결정 과정에 참여할 수 있는 자유와 국가에 인간다운 삶을 요구할 수 있는 자유가 강조되고 있다.</p>
+     <p><b>평등</b>이란 모든 사람이 성별, 인종, 재산, 신분 등을 이유로 <button class="blank">부당하게 차별받지 않고</button> 동등하게 대우받는 것을 말한다. 기회가 균등하게 보장되어도 개개인이 가진 선천적·후천적 차이에 따라 평등이 실현되지 못하는 경우가 발생하기도 한다. 현대 사회에서는 이러한 차이를 적극적으로 고려하여 모두가 <button class="blank">실질적인 평등</button>을 누릴 수 있도록 다양한 제도를 마련하고 있다.</p>
+    </div>
+   </div>
+   <div>
+    <div class="card" style="padding:12px"><img src="img/9/dignity.jpg" alt="자유와 평등이 함께 인간의 존엄성을 들어 올리는 그림" style="max-height:300px;margin:0 auto"><p class="cap" style="text-align:left"><b>2-5 민주주의의 이념</b> 인간의 존엄성을 실현하려면 자유와 평등이 조화와 균형을 이루어야 한다.</p></div>
+    <div class="quote" style="font-size:.88em">🎯 <b>목표</b>: 인간의 존엄성<br>🤝 <b>수단</b>: 자유 + 평등 (조화와 균형)</div>
+   </div>
+  </div>
+  <div class="videos" data-videos="ideal"></div>
+ </div>
+</section>
+
+<section class="slide" data-sec="02" data-title="활동해 보자 – 일상생활 속에서 민주주의 이념 찾아보기" data-page="11">
+ <div class="inner">
+  <h2 class="sec"><span class="tag or" style="font-size:.6em">활동해 보자</span>일상생활 속에서 민주주의 이념 찾아보기 <span class="tag bl" style="font-size:.5em">정보 활용 능력</span></h2>
+  <div class="grid2">
+   <div class="card row" style="align-items:center">
+    <div style="flex:1.4"><span class="tag pu">자료 1</span>
+     <p style="margin:8px 0 0;font-size:.9em">우리나라에서는 경찰이 용의자를 체포할 때 용의자에게 불리한 진술을 거부할 수 있는 권리와 변호인을 선임할 수 있는 권리 등을 알려 주어야 한다. 이러한 내용을 법으로 보장하는 이유는 수사 과정에서 경찰의 강압적인 행위로 개인이 권리를 침해당할 수 있기 때문이다.</p></div>
+    <img src="img/9/police.jpg" alt="경찰이 용의자에게 권리를 알려 주는 그림" style="flex:none;width:190px">
+   </div>
+   <div class="card row" style="align-items:center">
+    <div style="flex:1.4"><span class="tag pu">자료 2</span>
+     <p style="margin:8px 0 0;font-size:.9em">우리나라에서는 장애인의 고용을 늘리고자 장애인 의무 고용 제도를 시행하고 있다. 이 제도에 따라 일정 수 이상의 근로자를 고용하는 사용자는 정해진 비율에 따라 장애인을 고용해야 한다. 이를 지키지 않을 경우 사용자에게 장애인 고용 부담금을 내도록 하고 있다.</p></div>
+    <img src="img/9/disab.jpg" alt="장애인 채용 면접 그림" style="flex:none;width:230px">
+   </div>
+  </div>
+  <div class="grid2">
+   <div class="card match" data-answer="자유">
+    <div class="q" style="margin-top:0"><span class="n">1</span><div><b>자료 1</b>에서 실현하고자 하는 민주주의의 이념을 써 보자.</div></div>
+    <div class="choices"><button class="choice">자유</button><button class="choice">평등</button></div>
+    <div class="feedback" data-ok="정답! 국가 권력(경찰)의 부당한 강압으로부터 개인의 자유를 보장하려는 것이에요."></div>
+   </div>
+   <div class="card match" data-answer="평등">
+    <div class="q" style="margin-top:0"><span class="n">2</span><div><b>자료 2</b>와 같은 제도가 필요한 까닭을 민주주의의 이념과 연관 지어 써 보자.</div></div>
+    <div class="choices"><button class="choice">자유</button><button class="choice">평등</button></div>
+    <div class="feedback" data-ok="정답! 관련 이념은 평등(실질적 평등)이에요."></div>
+    <div class="lawpop answer">장애인은 일할 기회가 균등하게 주어져도 장애로 인한 차이 때문에 취업에 어려움을 겪을 수 있다. 이러한 차이를 적극적으로 고려하여 장애인도 <b>실질적인 평등</b>을 누릴 수 있도록 하기 위해 이 제도가 필요하다.</div>
+   </div>
+  </div>
+  <div class="choices"><button class="btn gr" data-timer="300">⏱ 짝 활동 5분</button><button class="btn" data-pick>🎲 발표자 뽑기</button></div>
+ </div>
+</section>
+
+<section class="slide" data-sec="02" data-title="민주주의의 기본 원리" data-page="12">
+ <div class="inner">
+  <h2 class="sec">민주주의의 기본 원리</h2>
+  <div class="card" style="padding:14px 22px">민주주의 국가에서는 인간의 존엄성, 자유와 평등의 이념을 구현하려고 <b class="kw">국민 주권의 원리</b>, <b class="kw">국민 자치의 원리</b>, <b class="kw">입헌주의 원리</b>, <b class="kw">권력 분립의 원리</b>를 채택하고 있다.
+   <button class="btn or show-all-ans" style="float:right">정답 모두 보기</button></div>
+  <p class="small" style="margin:0 0 10px">👆 사진 속 모습은 어떤 원리와 관련 있을까요? 맞히면 원리의 내용이 나타나요.</p>
+  <div class="grid2">
+   <div class="card match inst" data-answer="국민 주권의 원리">
+    <div class="row" style="align-items:center"><img class="pr-photo" src="img/9/vote.jpg" alt="투표하는 모습" style="flex:none;width:44%"><p style="margin:0;font-size:.85em"><b>2-6 선거</b> 국민이 선거로 대표를 선출한다.</p></div>
+    <div class="choices"><button class="choice">국민 주권의 원리</button><button class="choice">국민 자치의 원리</button><button class="choice">입헌주의 원리</button><button class="choice">권력 분립의 원리</button></div>
+    <div class="feedback" data-ok="정답! 국민 주권의 원리"></div>
+    <div class="lawpop law"><b>국민 주권의 원리</b>주권이 국민에게 있다는 것이 국민 주권의 원리이다. 주권이 국민에게 있으므로 모든 국가 권력은 반드시 국민의 동의와 지지를 바탕으로 형성되고 행사되어야 한다.<br><span class="small">✱ 주권: 국가의 의사를 결정하는 최고의 권력</span></div>
+   </div>
+   <div class="card match inst" data-answer="국민 자치의 원리">
+    <div class="row" style="align-items:center"><img class="pr-photo" src="img/9/recall.jpg" alt="주민 소환 투표용지" style="flex:none;width:44%"><p style="margin:0;font-size:.85em"><b>2-7 주민 소환</b> 주민이 선출한 지역의 대표가 직무를 잘 수행하지 못하였을 때 이들을 자리에서 물러나게 할 수 있다.</p></div>
+    <div class="choices"><button class="choice">국민 주권의 원리</button><button class="choice">국민 자치의 원리</button><button class="choice">입헌주의 원리</button><button class="choice">권력 분립의 원리</button></div>
+    <div class="feedback" data-ok="정답! 국민 자치의 원리"></div>
+    <div class="lawpop law"><b>국민 자치의 원리</b>국민이 스스로 나라를 다스려야 한다는 것이 국민 자치의 원리이다. 대부분의 나라에서는 국민이 선출한 대표에게 일을 맡기는 대의 민주주의를 채택하고 있다. 우리나라는 국민 투표 등으로 국민이 직접 의사 결정에 참여할 수 있다.</div>
+   </div>
+   <div class="card match inst" data-answer="입헌주의 원리">
+    <div class="row" style="align-items:center"><img class="pr-photo" src="img/9/court.jpg" alt="헌법 재판소 심판정" style="flex:none;width:44%"><p style="margin:0;font-size:.85em"><b>2-8 헌법 소원</b> 국민이 침해받은 기본권을 헌법 재판으로 구제받을 수 있다.</p></div>
+    <div class="choices"><button class="choice">국민 주권의 원리</button><button class="choice">국민 자치의 원리</button><button class="choice">입헌주의 원리</button><button class="choice">권력 분립의 원리</button></div>
+    <div class="feedback" data-ok="정답! 입헌주의 원리"></div>
+    <div class="lawpop law"><b>입헌주의 원리</b>국가의 최고법인 헌법에 따라 국가기관을 구성하고 국가를 운영해야 한다는 것이 입헌주의 원리이다. 대부분의 민주 국가에서는 입헌주의 원리를 바탕으로 국가 권력의 남용을 방지함으로써 국민의 자유와 권리를 보장한다.</div>
+   </div>
+   <div class="card match inst" data-answer="권력 분립의 원리">
+    <div class="row" style="align-items:center">
+     <div class="sep3" style="flex:none;width:44%">
+      <div></div><div class="bx">입법부<span>법률 제정</span></div><div></div>
+      <div class="ar">⤢</div><div></div><div class="ar">⤡</div>
+      <div class="bx">행정부<span>법률 집행</span></div><div class="ar">⇄</div><div class="bx">사법부<span>법률 적용</span></div>
+     </div>
+     <p style="margin:0;font-size:.85em"><b>2-9 우리나라의 권력 분립</b> 국가 권력을 나누어 서로 견제한다.</p></div>
+    <div class="choices"><button class="choice">국민 주권의 원리</button><button class="choice">국민 자치의 원리</button><button class="choice">입헌주의 원리</button><button class="choice">권력 분립의 원리</button></div>
+    <div class="feedback" data-ok="정답! 권력 분립의 원리"></div>
+    <div class="lawpop law"><b>권력 분립의 원리</b>국가 권력을 서로 독립된 기관이 나누어 맡도록 하는 것을 권력 분립의 원리라고 한다. 이는 국가기관 간에 견제와 균형을 통해 권력의 남용을 방지하여 국민의 자유와 권리를 보장하기 위해서이다.</div>
+   </div>
+  </div>
+  <div class="card" style="background:var(--orange-soft)">
+   <span class="tag or">해 보자</span> 일상생활에서 민주주의의 기본 원리가 실현되지 못할 경우 어떤 문제가 생길지 이야기해 보자.
+   <div class="choices"><button class="btn gr" data-timer="180">⏱ 모둠 토의 3분</button><button class="btn" data-pick>🎲 발표자 뽑기</button><button class="btn" data-toggle="ans25">예시 답안</button></div>
+   <div class="answer" id="ans25">• 국민 주권의 원리가 실현되지 못하면 국민의 동의 없이 권력이 만들어져 국민의 뜻과 다른 정치가 이루어진다.<br>• 권력 분립의 원리가 실현되지 못하면 한 기관이 권력을 독점하여 마음대로 법을 만들고 집행하므로 국민의 자유와 권리가 침해될 수 있다.<br>• 입헌주의 원리가 실현되지 못하면 국가가 헌법을 무시하고 권력을 남용하여도 이를 막기 어렵다.</div>
+  </div>
+  <div class="videos" data-videos="principle"></div>
+ </div>
+</section>
+
+<section class="slide" data-sec="02" data-title="02 스스로 확인하기" data-page="12">
+ <div class="inner">
+  <h2 class="sec"><span class="tag gr" style="font-size:.6em">스스로 확인하기</span> 민주주의의 발전</h2>
+  <div class="card">
+   <div class="q" style="margin-top:0"><span class="n">1</span><div>다음 내용을 읽고 맞으면 ○표, 틀리면 ×표를 해 보자.</div></div>
+   <div class="oxlist" data-set="2"></div>
+  </div>
+  <div class="card">
+   <div class="q" style="margin-top:0"><span class="n">2</span><div>다음에서 설명할 수 있는 용어에 V표를 해 보고, 그 가운데 하나를 골라 그 의미를 써 보자.</div></div>
+   <div class="check" id="termcheck">
+    <button data-m="국가의 최고법인 헌법에 따라 국가기관을 구성하고 국가를 운영해야 한다는 원리">입헌주의 원리</button>
+    <button data-m="국민이 스스로 나라를 다스려야 한다는 원리">국민 자치의 원리</button>
+    <button data-m="주권이 국민에게 있으므로 모든 국가 권력은 국민의 동의와 지지를 바탕으로 형성되고 행사되어야 한다는 원리">국민 주권의 원리</button>
+    <button data-m="국가 권력을 서로 독립된 기관이 나누어 맡도록 하여 견제와 균형을 통해 권력의 남용을 방지하는 원리">권력 분립의 원리</button>
+   </div>
+   <div class="writebox" id="termmean">✏️ 용어를 하나 골라 의미를 말하거나 펜으로 써 보세요.</div>
+   <button class="btn" id="termShow" style="margin-top:10px">고른 용어 뜻 확인</button>
+   <div class="answer" id="termAns"></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" data-sec="02" data-title="02 배운 내용 정리하기" data-page="12">
+ <div class="inner">
+  <h2 class="sec"><span class="num">02</span>배운 내용 정리하기</h2>
+  <div class="grid2">
+   <div class="card">
+    <button class="btn or reveal-all">빈칸 모두 보기</button>
+    <h3 style="margin-bottom:10px">민주주의의 발전 과정</h3>
+    <p>• 고대 아테네 → 시민이 민회에 직접 참여하는 <button class="blank">직접 민주주의</button> (여성, 외국인, 노예 제외)</p>
+    <p>• 근대 → <button class="blank">근대 시민 혁명</button>으로 대의 민주주의 등장 (성별, 신분, 재산으로 선거권 제한)</p>
+    <p>• 현대 → <button class="blank">보통 선거 제도</button> 확립 (20세기 중반)</p>
+    <p>• 우리나라 → 4·19 혁명, 5·18 민주화 운동, <button class="blank">6월 민주 항쟁</button> 등을 거치며 발전</p>
+   </div>
+   <div class="card">
+    <h3 style="margin-bottom:10px">민주주의의 이념과 기본 원리</h3>
+    <p>• 이념 → <button class="blank">인간의 존엄성</button> 실현이 목표, 이를 위해 <button class="blank">자유</button>와 <button class="blank">평등</button>이 보장되어야 함.</p>
+    <p>• 기본 원리 → 국민 주권의 원리, 국민 자치의 원리, <button class="blank">입헌주의</button> 원리, <button class="blank">권력 분립</button>의 원리</p>
+   </div>
+  </div>
+  <div class="videos" data-videos="song2"></div>
+  <div class="card" style="margin-top:20px;background:var(--purple-soft)"><b>다음 시간 예고</b> 03 민주주의의 발전 과제 (174쪽)</div>
+ </div>
+</section>
+
+<!-- ===================== 03 민주주의의 발전 과제 ===================== -->
+<section class="slide" data-sec="03" data-title="연결! 일상으로 – 정치에 관심을 가져야 하는 까닭은 무엇일까요?" data-page="13">
+ <div class="inner">
+  <h2 class="sec"><span class="num">03</span>민주주의의 발전 과제 <span class="tag or">연결! 일상으로</span></h2>
+  <div class="row">
+   <div style="flex:.8"><div class="card" style="padding:12px"><img src="img/9/comic3.jpg" alt="정치에 관심을 가져야 하는 까닭을 이야기하는 가족과 학급 회장 선거 만화" style="border-radius:12px"></div></div>
+   <div>
+    <div class="card">
+     <h3 style="margin-bottom:8px">정치에 관심을 가져야 하는 까닭은 무엇일까요?</h3>
+     <div class="q"><span class="n">1</span><div>만화를 보고 ‘정치 참여’로 사행시를 지어 보자.
+      <div class="verse"><span class="h">정</span><span class="l"></span></div>
+      <div class="verse"><span class="h">치</span><span class="l"></span></div>
+      <div class="verse"><span class="h">참</span><span class="l"></span></div>
+      <div class="verse"><span class="h">여</span><span class="l"></span></div>
+      <div class="choices"><button class="btn" data-toggle="ans31">예시 답안</button><button class="btn" data-pick>🎲 발표자 뽑기</button></div>
+      <div class="answer" id="ans31"><b>정</b>: 정말 우리가 뽑은 대표가 약속을 잘 지킬까?<br><b>치</b>: 치밀하게 지켜보고 관심을 가져야지!<br><b>참</b>: 참여하는 시민이 많을수록<br><b>여</b>: 여러 사람의 뜻이 정치에 반영될 거야.</div>
+     </div></div>
+     <div class="q"><span class="n">2</span><div>선거로 뽑은 학급의 대표가 공약을 지키지 않을 경우 어떻게 할 것인지 써 보고, 친구들과 이야기해 보자.
+      <div class="writebox">✏️ 펜 도구로 써 보세요.</div>
+      <button class="btn" data-toggle="ans32" style="margin-top:8px">예시 답안</button>
+      <div class="answer" id="ans32">학급 회의 시간에 공약이 얼마나 지켜지고 있는지 함께 점검하고, 건의함 등을 통해 공약을 지켜 달라고 요구한다. 다음 선거에서는 후보의 공약과 실천 가능성을 꼼꼼히 살펴보고 투표한다.</div>
+     </div></div>
+    </div>
+   </div>
+  </div>
+  <div class="videos" data-videos="apathy"></div>
+ </div>
+</section>
+
+<section class="slide" data-sec="03" data-title="1 현대 민주주의의 특징과 과제는 무엇일까?" data-page="14">
+ <div class="inner">
+  <h2 class="sec"><span class="num">1</span>현대 민주주의의 특징과 과제는 무엇일까?</h2>
+  <div class="goal"><b>학습 목표</b> 현대 민주주의의 특징과 과제를 파악할 수 있다.</div>
+  <div class="row">
+   <div style="flex:1.8">
+    <div class="card">
+     <button class="btn or reveal-all">빈칸 모두 보기</button>
+     <p><span class="sub">현대 민주주의의 특징</span>오늘날에는 국가의 규모가 커지고 사회 현상이 복잡해지면서 모든 시민이 공동체의 의사 결정 과정에 직접 참여하기 어려워졌다. 그래서 대부분의 국가에서는 <button class="blank">대의 민주주의</button>를 실시하고 있다. 또한 복지와 관련한 국민의 요구가 늘면서 <button class="blank">행정부</button>의 역할이 커지고 있으며, 전문성도 높아지고 있다. 한편, <button class="blank">전자 민주주의</button>가 활발해지면서 시민들이 더 쉽게 정치와 관련 있는 정보를 접하고 여론 형성 과정에 참여할 수 있게 되었다.</p>
+     <p><span class="sub">현대 민주주의의 과제</span>대의 민주주의에서는 선거로 뽑힌 대표가 시민의 의견을 모아 정책에 반영한다. 그런데 <span class="hl" id="hl3a">정책과 관련한 전문성을 갖춘 대표를 선거로 뽑기는 쉽지 않다. 또한 다원화된 현대 사회에서는 대표들이 시민들의 다양한 가치와 이익을 정확하게 파악하고 반영하는 것이 점차 어려워지고 있다. 시민들의 의사가 정치과정에 제대로 반영되지 않으면 정치에 대한 불신이나 <button class="blank">정치적 무관심</button>으로 이어질 수 있다.</span></p>
+     <p style="margin-bottom:0">한편, <span class="hl" id="hl3b">개인이나 집단이 자신의 이익을 얻기 위해서만 정치에 참여하면 다른 사람의 자유와 권리를 해치고 민주주의의 발전을 가로막을 수 있다.</span></p>
+    </div>
+   </div>
+   <div>
+    <div class="card" style="background:var(--orange-soft)">
+     <span class="tag or">찾아보자</span>
+     <p style="margin-top:8px">현대 민주주의의 <b>문제점</b>을 찾아 밑줄을 그어 보자.</p>
+     <button class="btn or" data-hls="hl3a,hl3b">정답 밑줄 보기</button>
+    </div>
+    <div class="gloss">✱ <b>전자 민주주의</b> 정보 통신 기술을 활용하여 시민이 직접 정치에 참여하는 민주주의 형태를 말한다.</div>
+    <div class="card" style="font-size:.82em">
+     <b>📌 현대 민주주의의 과제 정리</b>
+     <p style="margin:6px 0 0">① 전문성을 갖춘 대표를 뽑기 어려움<br>② 다양한 가치와 이익을 반영하기 어려움<br>③ 정치적 불신·무관심<br>④ 자기 이익만을 위한 정치 참여</p>
+    </div>
+   </div>
+  </div>
+  <div class="videos" data-videos="modern"></div>
+ </div>
+</section>
+
+<section class="slide" data-sec="03" data-title="두루두루 읽기 – 직접 민주주의를 실현하는 스위스" data-page="14">
+ <div class="inner">
+  <h2 class="sec"><span class="tag gr" style="font-size:.6em">두루두루 읽기</span>직접 민주주의를 실현하는 스위스</h2>
+  <div class="card" style="padding:10px"><img src="img/9/swiss2.jpg" alt="주민 총회에 참여하려고 모인 시민들" style="border-radius:10px"><p class="cap">▲ 주민 총회에 참여하려고 모인 시민들</p></div>
+  <div class="row">
+   <div style="flex:1.5">
+    <div class="card">
+     <p style="margin-top:0">스위스의 일부 주에서는 직접 민주주의 방식으로 <b class="kw">주민 총회</b>를 연다. <b>16세 이상</b>의 주민들이 일 년에 한 번씩 시청이나 법원 앞에 모여서 지역의 중요한 일을 토론하고 결정한다. 시민들은 정치 제도부터 생활과 관련한 문제에 이르기까지 자신의 의사를 적극적으로 반영하면서 민주주의를 실현하고 있다.</p>
+     <p class="small" style="text-align:right;margin:0">- 박윤경, 『민주주의가 뭐예요?』</p>
+    </div>
+    <div class="grid2">
+     <div class="card" style="background:#e8f4df;font-size:.85em">
+      <b>❓ 어떤 논의를 하나요?</b> <button class="btn" data-toggle="sw1" style="padding:4px 14px">보기</button>
+      <div class="answer" id="sw1">주민 총회에서는 입법, 행정, 사법을 맡는 의원, 지사, 판사 등의 선출 동의, 다음 연도의 세율, 법률 개정안 등을 논의해요. 안건은 사전에 주민들이 일정한 인원의 서명을 받아 제안할 수도 있고, 주민 총회에 참석해서 바로 제안할 수도 있어요.</div>
+     </div>
+     <div class="card" style="background:var(--blue-soft);font-size:.85em">
+      <b>❓ 어떻게 결정하나요?</b> <button class="btn" data-toggle="sw2" style="padding:4px 14px">보기</button>
+      <div class="answer" id="sw2">주민 총회에 앞서 각 가정으로 안건 목록이 발송되는데 이 종이는 주민 총회에 입장할 때 증명서로 활용하는 동시에 투표용지로도 사용해요. 안건에 관한 토론이 끝나면 찬성하는 사람이 투표용지를 높이 들어 올려 의사 표시를 합니다.</div>
+     </div>
+    </div>
+   </div>
+   <div><div class="card" style="padding:10px"><img src="img/9/swiss1.jpg" alt="투표권을 행사하는 시민들" style="border-radius:10px"><p class="cap">▲ 투표권을 행사하는 시민들</p></div></div>
+  </div>
+  <div class="videos" data-videos="swiss"></div>
+ </div>
+</section>
+
+<section class="slide" data-sec="03" data-title="2 우리나라 민주주의가 발전하려면 어떤 노력이 필요할까?" data-page="15">
+ <div class="inner">
+  <h2 class="sec"><span class="num">2</span>우리나라 민주주의가 발전하려면 어떤 노력이 필요할까?</h2>
+  <div class="goal"><b>학습 목표</b> 우리나라 민주주의 발전을 위한 제도적 방안과 시민의 역할을 제시할 수 있다.</div>
+  <div class="row">
+   <div style="flex:1.8">
+    <div class="card">
+     <button class="btn or reveal-all">빈칸 모두 보기</button>
+     <p style="margin-top:0">민주주의가 발전하려면 <b>국가</b>는 공동체의 문제를 민주적으로 해결하기 위한 제도를 마련하고, <b>시민</b>은 공동체의 문제 해결에 주인의식을 가지고 적극적으로 참여해야 한다.</p>
+     <p><span class="sub">제도적 방안</span>시민의 대표를 뽑는 선거는 대의 민주주의에서 중요한 정치 참여 방법이다. 선거에서 정직하고 능력 있는 대표를 선출하려면 <button class="blank">공정한 선거 제도</button>가 확립되어야 한다. 이와 함께 국민이 국가의 의사를 직접 결정할 수 있는 <button class="blank">국민 투표</button>, <button class="blank">국민 발안</button>, <button class="blank">국민 소환</button> 등으로 대의 민주주의의 한계를 보완할 필요가 있다. 또한 국가는 국민이 정부의 정책에 의견을 제안하고 정책을 평가할 수 있도록 <button class="blank">공청회</button>나 <button class="blank">청원</button> 등과 같은 다양한 제도적 장치를 적극적으로 운영해야 한다. 그리고 시민들이 직접 중요한 문제에 대해 논의하고 사회적 합의를 도출할 수 있도록 <button class="blank">공동체 토론</button>을 활성화할 필요가 있다.</p>
+     <p style="margin-bottom:0"><span class="sub">시민의 역할</span>시민은 문제 해결의 주체로서 공동체의 문제에 관심을 두고 <button class="blank">적극적으로 참여</button>하려는 자세와 문제 해결을 위한 <button class="blank">합리적인 의사 결정 능력</button>을 길러야 한다. 시민은 사회적 쟁점의 해결 과정에 참여하여 여론의 형성 및 전달, 입법 요구, 정책 대안 제시, 국가 권력의 남용 감시 및 비판 등의 역할을 함으로써 오늘날 대의 민주주의가 가지는 한계를 보완할 수 있다.</p>
+    </div>
+   </div>
+   <div>
+    <div class="card" style="padding:16px 18px">
+     <h3 style="margin-bottom:10px;font-size:1em">국민이 직접 참여하는 제도 <span class="small">(눌러 보기)</span></h3>
+     <div style="display:grid;gap:10px">
+      <button class="flip" style="--h:104px"><div class="in"><div class="f"><span class="t">🗳️ 국민 투표</span></div><div class="b">국가의 중대한 사항을 주권자인 국민이 <b>직접 투표로 결정</b>하는 것</div></div></button>
+      <button class="flip" style="--h:104px"><div class="in"><div class="f"><span class="t">📝 국민 발안</span></div><div class="b">일정 수의 유권자가 중요한 법안이나 그 밖의 의안을 <b>제안</b>할 수 있는 제도</div></div></button>
+      <button class="flip" style="--h:104px"><div class="in"><div class="f"><span class="t">🚪 국민 소환</span></div><div class="b">선거로 뽑은 공직자를 <b>임기가 끝나기 전에</b> 국민의 투표로 그만두게 하는 제도</div></div></button>
+      <button class="flip" style="--h:104px"><div class="in"><div class="f"><span class="t">📨 청원</span></div><div class="b">국민이 법률의 개정이나 공무원의 징계 요구 등을 국가기관에 <b>문서로 청구</b>하는 것</div></div></button>
+     </div>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" data-sec="03" data-title="두루두루 읽기 – 정보 통신 기술의 발달과 민주주의" data-page="15">
+ <div class="inner">
+  <h2 class="sec"><span class="tag gr" style="font-size:.6em">두루두루 읽기</span>정보 통신 기술의 발달과 민주주의</h2>
+  <div class="row">
+   <div style="flex:.7"><div class="card" style="padding:10px"><img src="img/9/petition.jpg" alt="국회의 국민 동의 청원 누리집 화면" style="border-radius:10px"><p class="cap" style="text-align:left"><b>국회의 국민 동의 청원 누리집</b> 누리집에 접속하면 분야별로 청원 내용을 살펴볼 수 있다.</p></div></div>
+   <div style="flex:1.5">
+    <div class="card">
+     <p style="margin-top:0">정보 통신 기술이 발달하여 많은 사람이 하나의 가상 공간에 접속해 실시간으로 소통할 수 있게 되었다. 시민들은 <b class="kw">온라인 시민 토론</b>에 참여하여 자기 생각을 표현하기도 하고, <b class="kw">전자 공청회</b>에 참여하여 공적 의사 결정 과정에 의견을 제시할 수 있다. 온라인으로 민원을 신청하거나 청원을 올릴 수도 있다.</p>
+     <p style="margin-bottom:0">우리나라 국회는 ‘<b class="kw">국민 동의 청원</b>’ 제도를 운영하고 있다. 시민이 누리집에 청원서를 올리고 일정 기간 일정 수 이상의 동의를 받으면 국회의 담당 위원회에서 청원을 처리한다. 시민들은 같은 생각을 하는 사람들을 직접 만나지 않고도 입법 과정에 함께 영향력을 행사할 수 있다.</p>
+    </div>
+    <div class="card" style="font-size:.85em">🔗 <b>국회 국민 동의 청원</b> <a class="ext" href="https://petitions.assembly.go.kr" target="_blank" rel="noopener">petitions.assembly.go.kr 열기 ↗</a></div>
+   </div>
+  </div>
+  <div class="card" style="background:var(--orange-soft)">
+   <span class="tag or">해 보자</span> 국민 동의 청원 외에도 시민들이 국가의 의사 결정에 참여할 수 있는 제도가 있는지 찾아보자.
+   <div class="choices"><button class="btn gr" data-timer="300">⏱ 조사 5분</button><button class="btn" data-pick>🎲 발표자 뽑기</button><button class="btn" data-toggle="ans33">예시 답안</button></div>
+   <div class="answer" id="ans33">• <b>국민 신문고</b>: 온라인으로 민원을 신청하고 정책에 관한 제안을 할 수 있다.<br>• <b>국민 참여 입법 센터</b>: 정부가 입법 예고한 법령안에 의견을 제출할 수 있다.<br>• <b>주민 참여 예산 제도</b>: 지역 주민이 지방 자치 단체의 예산 편성 과정에 참여할 수 있다.<br>• <b>주민 투표, 주민 소환, 주민 청원(조례 제정·개폐 청구)</b> 등</div>
+  </div>
+  <div class="videos" data-videos="petition"></div>
+ </div>
+</section>
+
+<section class="slide" data-sec="03" data-title="활동해 보자 – 민주주의의 발전을 위한 실천 방안 마련하기" data-page="16">
+ <div class="inner">
+  <h2 class="sec"><span class="tag or" style="font-size:.6em">활동해 보자</span>민주주의의 발전을 위한 실천 방안 마련하기 <span class="tag bl" style="font-size:.45em">문제 해결력 및 의사 결정력</span></h2>
+  <div class="q" style="margin-top:0"><span class="n">1</span><div>각자 질문1~질문3의 답을 써 보고, 모둠별로 의견을 모으는 토의를 해 보자.</div></div>
+  <div class="grid3">
+   <div class="sticky"><b>질문 1</b> 민주주의의 발전을 위해 <b>없애거나 줄여야</b> 할 것은?<div class="ex">예) 근거 없이 다른 사람의 의견을 비난하는 태도</div>✏️</div>
+   <div class="sticky g"><b>질문 2</b> 민주주의의 발전을 위해 <b>강화해야</b> 할 것은?<div class="ex">예) 주권자로서 공동의 일에 관심을 갖는 것</div>✏️</div>
+   <div class="sticky p"><b>질문 3</b> 민주주의의 발전을 위해 <b>새롭게 도입해야</b> 할 것은?<div class="ex">예) 투표에 의무적으로 참여하게 하는 제도</div>✏️</div>
+  </div>
+  <div class="row" style="margin-top:20px">
+   <div class="card" style="flex:.8">
+    <span class="tag gr">차근차근 해 보자</span> <b>브레인 라이팅 토의하기</b>
+    <p style="margin:8px 0 0;font-size:.88em">① 각자 쓴 붙임쪽지를 질문별로 모은다.<br>② 붙임쪽지 내용을 읽고 비슷한 의견끼리 묶는다.<br>③ 토의를 거쳐 각 질문에 대한 모둠의 대표 의견을 마련한다.</p>
+    <div class="choices"><button class="btn gr" data-timer="300">⏱ 붙임쪽지 쓰기 5분</button><button class="btn gr" data-timer="600">⏱ 모둠 토의 10분</button><button class="btn" data-page-open="16">📄 활동지(177쪽) 보기</button></div>
+   </div>
+   <div class="card">
+    <div class="q" style="margin-top:0"><span class="n">2</span><div>모둠별로 <b>질문 3</b>에 해당하는 내용을 실현할 구체적인 계획을 세워 보자.<br><span class="small">도움말: 목적, 대상, 주요 내용, 시민의 참여 방법 등을 구체적으로 쓸 수 있다.</span></div></div>
+    <table class="form">
+     <tr><th>목적</th><td class="w" style="height:46px"></td></tr>
+     <tr><th>대상</th><td class="w" style="height:46px"></td></tr>
+     <tr><th>주요 내용</th><td class="w" style="height:46px"></td></tr>
+     <tr><th>시민의 참여 방법</th><td class="w" style="height:46px"></td></tr>
+    </table>
+    <div class="choices"><button class="btn" data-toggle="ans34">예시 답안</button><button class="btn" data-pick>🎲 발표 모둠 뽑기</button></div>
+    <div class="answer" id="ans34"><b>‘청소년 정책 제안 온라인 광장’ 도입</b><br>• 목적: 청소년의 의견을 지역 정책에 반영하여 정치에 대한 관심과 참여를 높인다.<br>• 대상: 우리 지역의 청소년<br>• 주요 내용: 누리집에 정책 제안을 올리고 일정 수 이상의 공감을 얻으면 지방 자치 단체가 검토하여 답변한다.<br>• 시민의 참여 방법: 제안 글 작성, 공감 누르기, 온라인 토론 참여, 결과 확인 및 평가</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" data-sec="03" data-title="03 스스로 확인하기" data-page="16">
+ <div class="inner">
+  <h2 class="sec"><span class="tag gr" style="font-size:.6em">스스로 확인하기</span> 민주주의의 발전 과제</h2>
+  <div class="card">
+   <div class="q" style="margin-top:0"><span class="n">1</span><div>다음 내용을 읽고 맞으면 ○표, 틀리면 ×표를 해 보자.</div></div>
+   <div class="oxlist" data-set="3"></div>
+  </div>
+  <div class="card">
+   <div class="q" style="margin-top:0"><span class="n">2</span><div>다음 대화에서 <b>틀린 내용</b>을 찾아 옳게 고쳐 써 보자.</div></div>
+   <div class="row" style="align-items:center">
+    <img src="img/9/dialog3.jpg" alt="도윤과 지안의 대화" style="flex:none;width:460px;border-radius:12px">
+    <div>
+     <div class="multi" data-answers="지안">
+      <span class="small">틀린 말을 한 학생은?</span>
+      <div class="choices"><button class="choice">도윤</button><button class="choice">지안</button></div>
+      <div class="choices"><button class="btn checkmulti">정답 확인</button></div>
+      <div class="feedback" data-ok="정답! 지안이의 말이 틀렸어요."></div>
+     </div>
+     <div class="writebox">✏️ 고쳐 써 보세요.</div>
+     <button class="btn" data-toggle="ans35" style="margin-top:10px">정답 보기</button>
+     <div class="answer" id="ans35">대의 민주주의의 한계를 보완하려면 시민들이 <b>정치과정에 적극적으로 참여해야 해.</b></div>
+    </div>
+   </div>
+  </div>
+  <div class="videos" data-videos="song3"></div>
+ </div>
+</section>
+
+<!-- ===================== 단원 마무리 ===================== -->
+<section class="slide" data-sec="end" data-title="단원 마무리 – 한 걸음 정리하기" data-page="17">
+ <div class="inner">
+  <h2 class="sec"><span class="tag gr" style="font-size:.6em">단원 마무리</span>한 걸음 정리하기</h2>
+  <div class="card">
+   <button class="btn or reveal-all">빈칸 모두 보기</button>
+   <h3 style="color:var(--purple)">① 정치와 민주주의</h3>
+   <table class="sumt">
+    <tr><th>정치의 의미와 정치의 역할</th><td>• 정치: 정치권력을 획득하고 행사하는 활동<span class="small">(예: 국회의 법률 제정 및 개정 활동, 정부의 정책 집행 활동 등)</span>, 사회 구성원 간의 대립과 갈등을 조정하여 <button class="blank">합의</button>를 이루게 하는 과정<span class="small">(예: 가족회의, 학급 회의 등)</span><br>• 역할: 공동체 구성원 간의 대립과 갈등을 조정하여 합리적으로 해결함으로써 사회를 <button class="blank">통합</button>하고 사회 질서를 유지함.</td></tr>
+    <tr><th>민주주의의 의미와 필요성</th><td>• 민주주의: 모든 국민이 국가의 <button class="blank">주인</button>으로서 권리를 갖고 나라를 다스리는 정치 형태<br>• 필요성: 국민의 뜻에 따른 정치 실현 가능, 모두가 주인으로서의 삶을 누릴 수 있음.</td></tr>
+   </table>
+   <h3 style="color:var(--purple);margin-top:12px">② 민주주의의 발전</h3>
+   <table class="sumt">
+    <tr><th>민주주의의 발전 과정</th><td>• 고대 아테네 민주주의: 모든 시민이 <button class="blank">직접</button> 정치에 참여함. → 여성, 노예, 외국인 등은 제외되었음.<br>• 근대 민주주의: 의회를 중심으로 한 <button class="blank">대의 민주주의</button>가 확립됨.<span class="small">(근대 시민 혁명으로 등장)</span> → 성별, 신분, 재산 등을 기준으로 선거권을 제한<br>• 현대 민주주의: <button class="blank">보통 선거</button> 제도가 확립됨.</td></tr>
+    <tr><th>민주주의의 이념과 기본 원리</th><td>• 민주주의의 이념: <button class="blank">인간의 존엄성</button> 실현을 목표로 함. → <button class="blank">자유</button>와 <button class="blank">평등</button>이 보장되어야 함.<br>• 민주주의의 기본 원리: <button class="blank">국민 주권</button>의 원리, 국민 자치의 원리, 입헌주의 원리, <button class="blank">권력 분립</button>의 원리</td></tr>
+   </table>
+   <h3 style="color:var(--purple);margin-top:12px">③ 민주주의의 발전 과제</h3>
+   <table class="sumt">
+    <tr><th>현대 민주주의의 특징과 과제</th><td>• 특징: 시민들이 선출한 대표를 통해 정치과정에 참여하는 대의 민주주의를 실시함.<br>• 과제: 선거로 <button class="blank">전문성</button>을 갖춘 대표를 뽑는 데 한계가 있으며, <button class="blank">다원화</button>된 사회에서 시민의 다양한 의견을 반영하기 어려움.</td></tr>
+    <tr><th>민주주의의 발전을 위한 노력</th><td>• 제도적 방안: 공정한 <button class="blank">선거 제도</button> 확립, 국민의 의사를 직접 반영할 수 있는 제도 도입, <button class="blank">공동체 토론</button>의 활성화 등<br>• 시민의 역할: 정치에 지속적으로 관심을 두고 참여하는 자세와 <button class="blank">합리적 의사 결정 능력</button>이 필요함.</td></tr>
+   </table>
+  </div>
+  <div class="card">
+   <span class="tag or">나의 선택은?</span> <b>내가 친구들과 함께 연극을 보러 간다면?</b>
+   <div class="grid2 pickone" style="margin-top:14px">
+    <button class="art" style="background:#fff"><img src="img/9/play1.jpg" alt="" style="height:220px"><span class="no">근대 시민 혁명을 다룬 연극</span></button>
+    <button class="art" style="background:#fff"><img src="img/9/play2.jpg" alt="" style="height:220px"><span class="no">6월 민주 항쟁을 다룬 연극</span></button>
+   </div>
+   <p style="margin-bottom:4px">이와 같이 선택한 까닭을 배운 내용을 바탕으로 써 보고, 친구들과 이야기해 보자.</p>
+   <div class="writebox">✏️ 펜 도구로 써 보세요.</div>
+   <div class="choices"><button class="btn gr" data-timer="300">⏱ 생각하기 5분</button><button class="btn" data-pick>🎲 발표자 뽑기</button></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" data-sec="end" data-title="단원 마무리 – 두 걸음 평가하기" data-page="18">
+ <div class="inner">
+  <h2 class="sec"><span class="tag gr" style="font-size:.6em">단원 마무리</span>두 걸음 평가하기</h2>
+  <div class="choices" style="margin:-8px 0 14px"><button class="btn or show-all-ans">선택형 정답 모두 보기</button></div>
+  <div class="grid2">
+   <div>
+    <div class="card">
+     <div class="q" style="margin-top:0"><span class="n">1</span><div><span class="tag or" style="font-size:.65em">서술형</span> 다음 글을 읽고 물음에 답해 보자.</div></div>
+     <div class="law" style="font-size:.82em">공동체에서 갈등이 일어나면 서로 입장을 확인하고 양보와 타협을 하면서 조절해 가는 과정을 통해 문제를 해결해 나간다. 이처럼 공동체에서 사람들 간의 갈등과 다툼을 합리적으로 해결해 가는 모든 활동을 (&emsp;&emsp;)(이)라고 한다.</div>
+     <div class="match" data-answer="정치" style="margin-top:8px">⑴ 괄호 안에 들어갈 알맞은 용어는?
+      <div class="choices"><button class="choice">정치</button><button class="choice">민주주의</button><button class="choice">다수결의 원칙</button></div>
+      <div class="feedback" data-ok="정답! 정치(넓은 의미의 정치)"></div>
+     </div>
+     <p style="margin:6px 0 0">⑵ ⑴의 역할을 써 보자. <button class="btn" data-toggle="ev1" style="padding:4px 14px">예시 답안</button></p>
+     <div class="answer" id="ev1">공동체 구성원 간의 대립과 갈등을 조정하여 합리적으로 해결함으로써 <b>사회를 통합</b>하고 <b>사회 질서를 유지</b>한다.</div>
+    </div>
+    <div class="card match" data-answer="민주주의">
+     <div class="q" style="margin-top:0"><span class="n">2</span><div>다음에서 설명하는 용어를 써 보자.</div></div>
+     <div class="law" style="font-size:.82em">• 모든 국민이 국가의 주인으로서 권리를 갖고, 그 권리를 자유롭고 평등하게 행사하는 정치 형태를 말한다.<br>• 공동체의 문제를 관용, 비판, 타협의 자세로 서로 조정하며, 필요한 경우 다수결의 원칙을 활용하여 해결하는 생활 방식을 의미하기도 한다.</div>
+     <div class="choices"><button class="choice">정치권력</button><button class="choice">민주주의</button><button class="choice">입헌주의</button></div>
+     <div class="feedback" data-ok="정답! 민주주의"></div>
+    </div>
+    <div class="card match" data-answer="근대 민주주의">
+     <div class="q" style="margin-top:0"><span class="n">3</span><div>다음은 민주주의의 발전 과정 중 한 시대의 내용을 정리한 보고서이다. 빈칸에 들어갈 알맞은 시기는?</div></div>
+     <div class="law" style="font-size:.82em"><b>(&emsp;&emsp;&emsp;)의 특징</b>• 관련 사건: 영국 명예혁명, 미국 독립 혁명, 프랑스 혁명 등 근대 시민 혁명<br>• 결과: 대의 민주주의의 등장<br>• 한계: 여성, 노동자, 농민 등은 정치에 참여할 수 없었음.</div>
+     <div class="choices"><button class="choice">고대 아테네 민주주의</button><button class="choice">근대 민주주의</button><button class="choice">현대 민주주의</button></div>
+     <div class="feedback" data-ok="정답! 근대 민주주의"></div>
+    </div>
+   </div>
+   <div>
+    <div class="card match" data-answer="인간의 존엄성">
+     <div class="q" style="margin-top:0"><span class="n">4</span><div>다음은 퀴즈 대회의 모습이다. 친구가 설명하는 내용을 보고 ㉠에 들어갈 알맞은 용어는?</div></div>
+     <img src="img/9/quiz4.jpg" alt="퀴즈 대회 그림: 모든 사람은 그 자체만으로 존중받을 자격이 있다는 것으로, 민주주의가 실현하려는 궁극적인 목표에 해당해." style="max-width:430px;border-radius:12px">
+     <div class="choices"><button class="choice">자유</button><button class="choice">평등</button><button class="choice">인간의 존엄성</button></div>
+     <div class="feedback" data-ok="정답! 인간의 존엄성"></div>
+    </div>
+    <div class="card match" data-answer="권력 분립의 원리">
+     <div class="q" style="margin-top:0"><span class="n">5</span><div>다음 설명에 해당하는 민주주의의 기본 원리는?</div></div>
+     <div class="law" style="font-size:.82em">• 국가 권력을 서로 독립된 기관이 나누어 맡는다.<br>• 권력의 남용을 방지하여 국민의 자유와 권리를 보장하려고 한다.</div>
+     <div class="choices"><button class="choice">국민 주권의 원리</button><button class="choice">입헌주의 원리</button><button class="choice">권력 분립의 원리</button></div>
+     <div class="feedback" data-ok="정답! 권력 분립의 원리"></div>
+    </div>
+    <div class="card">
+     <div class="q" style="margin-top:0"><span class="n">6</span><div><span class="tag pu" style="font-size:.65em">논술형</span> 다음 신문 기사에 나타난 현상을 쓰고, 이 현상으로 현대 민주주의에서 발생할 수 있는 문제점을 근거를 들어 서술해 보자.</div></div>
+     <div class="law" style="font-size:.82em">2022년 6월 실시한 지방 선거 투표율이 4년 전 지방 선거보다 하락하여 50.9%로 집계되었다. 이는 2002년 이후 20년 만에 가장 낮은 투표율이다. 투표율을 연령대별로 살펴보면 70대가 75.3%로 가장 높았고, 30대 이하 연령대는 모두 30%대의 낮은 투표율을 기록하였다. <span class="small">- 『문화일보』, 2023. 10. 29.</span></div>
+     <div class="choices"><button class="btn" data-toggle="ev6">예시 답안</button><button class="btn gr" data-timer="420">⏱ 서술 7분</button></div>
+     <div class="answer" id="ev6">• 현상: 낮은 투표율로 나타나는 <b>정치적 무관심</b>(특히 30대 이하 젊은 층)<br>• 문제점: 투표에 참여하지 않는 시민이 많아지면 선거로 뽑힌 대표가 시민 전체의 의사를 대표한다고 보기 어렵다. 또한 투표율이 높은 연령대의 의견만 정책에 주로 반영되고, 투표율이 낮은 젊은 세대의 다양한 가치와 이익은 정치과정에 제대로 반영되지 못할 수 있다. 이는 다시 정치에 대한 불신과 무관심으로 이어질 수 있다.</div>
+    </div>
+   </div>
+  </div>
+  <div class="videos" data-videos="finale"></div>
+ </div>
+</section>
+
+</main>
+
+<!-- 하단 도구 -->
+<nav id="tools">
+  <button class="tb nav" id="prev">◀<span class="lbl">이전</span></button>
+  <button class="tb nav" id="next"><span class="lbl">다음</span>▶</button>
+  <div class="sep"></div>
+  <button class="tb" id="tPen"><span class="i">✏️</span><span class="lbl">판서</span></button>
+  <div id="penopts">
+    <button class="sw on" data-c="#1f2330" style="background:#1f2330" aria-label="검정"></button>
+    <button class="sw" data-c="#e03131" style="background:#e03131" aria-label="빨강"></button>
+    <button class="sw" data-c="#1c6dd0" style="background:#1c6dd0" aria-label="파랑"></button>
+    <button class="sw" data-c="hl" style="background:#ffe14d" aria-label="형광펜"></button>
+    <button class="tb" id="tErase"><span class="i">🧽</span><span class="lbl">지우개</span></button>
+    <button class="tb" id="tClear"><span class="i">🗑️</span><span class="lbl">모두 지움</span></button>
+  </div>
+  <div class="spacer"></div>
+  <button class="tb" id="tTimer"><span class="i">⏱</span><span class="lbl">타이머</span></button>
+  <button class="tb" id="tPick"><span class="i">🎲</span><span class="lbl">번호 뽑기</span></button>
+  <button class="tb" id="tOrig"><span class="i">📄</span><span class="lbl">원본 쪽</span></button>
+  <button class="tb" id="tSmall"><span class="i">가-</span><span class="lbl">글자</span></button>
+  <button class="tb" id="tBig"><span class="i">가+</span><span class="lbl">글자</span></button>
+  <button class="tb" id="tFull"><span class="i">⛶</span><span class="lbl">전체 화면</span></button>
+</nav>
+
+<!-- 모달들 -->
+<div class="modal" id="mVideo"><div class="mbox"><button class="close">✕</button><h3 id="vTitle" style="margin:0 60px 12px 0;font-size:22px"></h3><iframe id="vframe" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><div class="mrow"><a class="btn" id="vLink" target="_blank" rel="noopener">유튜브에서 열기 ↗</a></div></div></div>
+<div class="modal" id="mTimer"><div class="mbox" style="text-align:center"><button class="close">✕</button><div id="timerbig">03:00</div>
+  <div class="mrow"><button class="btn" data-t="60">1분</button><button class="btn" data-t="180">3분</button><button class="btn" data-t="300">5분</button><button class="btn" data-t="600">10분</button><button class="btn" data-add="30">+30초</button></div>
+  <div class="mrow"><button class="btn or" id="tStart">▶ 시작</button><button class="btn" id="tReset">↺ 다시</button></div></div></div>
+<div class="modal" id="mPick"><div class="mbox" style="text-align:center"><button class="close">✕</button><div id="pickbig">?</div>
+  <div class="mrow" style="align-items:center;font-size:20px">학생 수 <button class="btn" id="pMinus">−</button><b id="pN">30</b><button class="btn" id="pPlus">+</button>
+  <label style="margin-left:14px"><input type="checkbox" id="pNoRep" checked style="width:22px;height:22px;vertical-align:middle"> 뽑힌 번호 제외</label></div>
+  <div class="mrow"><button class="btn or" id="pGo" style="font-size:26px;padding:12px 40px">🎲 뽑기</button><button class="btn" id="pReset">초기화</button></div>
+  <div class="small" id="pHist" style="margin-top:10px"></div></div></div>
+<div class="modal" id="mToc"><div class="mbox" style="min-width:min(640px,90vw)"><button class="close">✕</button><h3 style="margin-bottom:10px">목차</h3><div id="toc"></div></div></div>
+<div class="modal" id="mOrig"><div class="mbox" style="text-align:center"><button class="close">✕</button><img id="pageimg" alt="교과서 원본 쪽"><div class="mrow"><button class="btn" id="oPrev">◀ 앞쪽</button><b id="oNo" style="align-self:center"></b><button class="btn" id="oNext">뒤쪽 ▶</button></div></div></div>
+
+<script>
+/* ================= 데이터 ================= */
+const VIDEOS = {
+  intro:[
+    {id:"BYoMaIUHPPo",t:"2분 안에 배우는 정치의 의미 (좁은 의미의 정치? 넓은 의미의 정치?)",c:"여니소리",l:"1:46"},
+    {id:"tYnOuRCAvoU",t:"EP.10 정치의 의미와 기능 | 중학교 사회1 | 2분사탐",c:"사탐연구소",l:"2:24"}],
+  politics:[
+    {id:"TaCuRCobQbs",t:"[중1 사회] 정치의 의미 (좁은 의미/넓은 의미) – 김민석 선생님",c:"비상교육 온리원 레슨",l:"4:43"},
+    {id:"7wMdC16UmeY",t:"[중1 사회] 정치의 의미와 기능 – 윤미 선생님",c:"비상교육 온리원 레슨",l:"8:27"}],
+  demo:[
+    {id:"B8rEpqi-W1U",t:"[중1 사회 오수빈] 민주주의의 의미와 필요성",c:"비상교육 온리원 레슨",l:"7:00"},
+    {id:"IPylIPw_hCo",t:"[홈런픽] 대체 민주주의가 뭐길래? 민주주의가 궁금해!",c:"아이스크림 홈런",l:"1:56"}],
+  song1:[
+    {id:"r9jW26qVJ5w",t:"[중학사회1] 9단원 민주주의와 시민(1) 정치와 민주주의 🎶노래로 단원정리",c:"세리스 단원정리노래",l:"2:05"}],
+  suffrage:[
+    {id:"4RvibXITCQE",t:"오래되지 않은 역사... 여성 참정권 획득!",c:"EBS재미있는상식",l:"3:36"},
+    {id:"UOlkYJkZWpM",t:"EBS 클립뱅크 – 참정권(Universal Suffrage)",c:"EBSDocumentary (EBS 다큐)",l:"4:42"}],
+  athens:[
+    {id:"vYuqUb4-d80",t:"EBS 클립뱅크 – 민주주의의 산실(아고라 광장)",c:"EBSDocumentary (EBS 다큐)",l:"4:16"},
+    {id:"XucZHF4-VpY",t:"가장 민주적인 아테네의 선거가 추첨제?! | 선거의 인문학",c:"EBS 지식채널e",l:"4:53"}],
+  history:[
+    {id:"7jwELrftYSY",t:"EP.11 민주 정치의 발전 과정 | 중학교 사회1 | 2분사탐",c:"사탐연구소",l:"3:20"},
+    {id:"NIyxovKWYuI",t:"4분만에 배우는 민주정치의 발전 (직접민주정치? 대의민주정치?)",c:"여니소리",l:"4:11"},
+    {id:"J2dWKxOaKbQ",t:"[중1 사회] 민주 정치 발전 과정 – 윤미 선생님",c:"비상교육 온리원 레슨",l:"7:58"}],
+  korea:[
+    {id:"j0SJRwogGu8",t:"4·19혁명 '민주의 하루' [민주 애니메이션]",c:"국가보훈부",l:"5:37"},
+    {id:"z0gYrtMIfEA",t:"[비상교육] 초등 사회 6-1 5·18 민주화 운동",c:"비상교육 비바샘",l:"2:15"},
+    {id:"QpDqX3BeO8Y",t:"4.19혁명부터 5.18 민주화 운동, 6월 민주항쟁까지 한 방에 정리하기",c:"엄근진쌤",l:"9:59"}],
+  ideal:[
+    {id:"0tPWapvClrc",t:"EP.12 민주주의의 이념 | 중학교 사회1 | 2분사탐",c:"사탐연구소",l:"3:17"}],
+  principle:[
+    {id:"bdK7XSOKMiY",t:"EP.13 민주 정치의 기본 원리 | 중학교 사회1 | 2분사탐",c:"사탐연구소",l:"2:05"},
+    {id:"IKcxoG7mfTQ",t:"3분만에 마스터하는 민주주의 이념 & 원리 (자유? 국민주권? 권력분립?)",c:"여니소리",l:"3:08"},
+    {id:"mCJCCD-kIlI",t:"[사회1] 민주정치의 기본원리 (국민주권, 국민자치, 입헌주의, 권력분립)",c:"지리는 주호티쳐",l:"8:22"}],
+  song2:[
+    {id:"9NH7eVAJ1Oo",t:"[중학사회1] 9단원 민주주의와 시민(2) 민주주의의 발전(1) 🎶노래로 단원정리",c:"세리스 단원정리노래",l:"1:27"},
+    {id:"T8t03MRwM0E",t:"[중학사회1] 9단원 민주주의와 시민(3) 민주주의의 발전(2) 🎶노래로 단원정리",c:"세리스 단원정리노래",l:"1:44"}],
+  apathy:[
+    {id:"IArW-B9lTeU",t:"다수의 무관심 – 선거참여편",c:"중앙선거관리위원회",l:"1:30"}],
+  modern:[
+    {id:"tpwP0BhITH4",t:"[#해시태그 #정치사전_대의민주주의편]",c:"NATV 국회방송",l:"1:54"},
+    {id:"cA2rHWaLrXU",t:"[중등 사회] 현대 민주정치의 발달과 특징, 한계점 – 윤미 선생님",c:"비상교육 온리원 레슨",l:"9:02"},
+    {id:"5FFWdOSnPpQ",t:"중학교 1학년 사회 – 현대 민주주의의 특징과 과제",c:"G2D2ROOM",l:"7:41"}],
+  swiss:[
+    {id:"1j8d8UksqYY",t:"[스위스의 란츠게마인데] 이슈&포커스 36회",c:"중앙선거관리위원회",l:"4:28"},
+    {id:"Ybe9R2xoQGI",t:"민주주의 주민총회가 잘 발달된 나라 스위스 [다큐ON]",c:"KBS 다큐",l:"7:36"}],
+  petition:[
+    {id:"PEuTdV59W6k",t:"국민이 직접 법안을 제안할 수 있다고?! – 국민동의청원 시작합니다",c:"국회 유튜브",l:"3:13"},
+    {id:"hR-lexskjpY",t:"국민동의청원 사용설명서 – 친절한 사이트 사용법 A to Z",c:"국회 유튜브",l:"1:25"}],
+  song3:[
+    {id:"RDIWfaALdMM",t:"[중학사회1] 9단원 민주주의와 시민(4) 민주주의의 발전 과제 🎶노래로 단원정리",c:"세리스 단원정리노래",l:"1:29"}],
+  finale:[
+    {id:"3HUSK995MRQ",t:"[중학사회1] 9. 민주주의와 시민: 시험 완벽 대비 핵심 정리",c:"지식공장 군산열린학원",l:"4:59"},
+    {id:"VrS_ghjrdZY",t:"[중학 사회1] 9단원 민주주의와 시민 5분 총정리",c:"RAS사회쌤 사회 연구소",l:"7:09"}]
+};
+const SECS={"01":"01 정치와 민주주의","02":"02 민주주의의 발전","03":"03 민주주의의 발전 과제","end":"단원 마무리"};
+const PAGE_NO = [null,"대단원 도입","대단원 도입",164,165,166,167,168,169,170,171,172,173,174,175,176,177,178,179];
+const OXSETS={
+ 1:[
+  {q:"좁은 의미의 정치란 정치권력을 획득하고 행사하는 활동을 말한다.",a:"O",e:"국회의 법률 제정·개정, 정부의 정책 집행 등이 좁은 의미의 정치에 해당한다."},
+  {q:"가족회의로 의견을 조율하여 문제를 해결하는 활동은 좁은 의미의 정치에 해당한다.",a:"X",e:"가족회의나 학급 회의로 의견을 조율하여 문제를 해결하는 활동은 넓은 의미의 정치에 해당한다."},
+  {q:"정치는 사회를 통합하고 사회 질서를 유지하는 역할을 한다.",a:"O",e:"정치는 구성원 간의 대립과 갈등을 조정하여 합리적으로 해결함으로써 사회를 통합하고 사회 질서를 유지한다."}],
+ 2:[
+  {q:"고대 그리스 아테네에서는 시민이 공동체의 일을 직접 결정하는 직접 민주주의가 이루어졌다.",a:"O",e:"아테네 시민들은 누구나 민회에 참여하여 공동체의 중요한 일을 직접 결정하였다."},
+  {q:"근대 시민 혁명으로 모든 사람이 선거에 참여하는 보통 선거가 실시되었다.",a:"X",e:"근대에는 성별, 신분, 재산 등을 기준으로 선거권이 제한되었다. 보통 선거 제도는 20세기 중반에 확립되었다."},
+  {q:"민주주의는 인간의 존엄성을 실현하는 것을 목표로 한다.",a:"O",e:"민주주의는 모든 사람이 인간이라는 이유만으로 존중받아야 한다는 인간의 존엄성 실현을 목표로 한다."}],
+ 3:[
+  {q:"오늘날 대부분의 국가는 시민들이 선출한 대표가 정치과정에 참여하는 직접 민주주의를 실시하고 있다.",a:"X",e:"시민들이 선출한 대표를 통해 정치과정에 참여하는 것은 대의 민주주의이다."},
+  {q:"다원화된 현대 사회에서는 대표자들이 시민들의 다양한 가치와 이익을 대표하는 것이 어려워지고 있다.",a:"O",e:"대표들이 시민들의 다양한 가치와 이익을 정확하게 파악하고 반영하는 것이 점차 어려워지고 있다."},
+  {q:"대의 민주주의에서는 시민들이 정치에 관심을 두지 않거나 불신하는 태도를 보이기도 한다.",a:"O",e:"시민들의 의사가 정치과정에 제대로 반영되지 않으면 정치에 대한 불신이나 정치적 무관심으로 이어질 수 있다."}]
+};
+</script>
+<script src="common/etb.js"></script>
+<script>
+/* ===== Ⅸ단원 전용 ===== */
+// 용어 체크 (02 스스로 확인하기)
+$('#termcheck').addEventListener('click',e=>{const b=e.target.closest('button');if(b)b.classList.toggle('on')});
+$('#termShow').onclick=()=>{const on=$$('#termcheck button.on');const a=$('#termAns');
+  a.innerHTML=on.length?on.map(b=>`<b>${b.textContent}</b>: ${b.dataset.m}`).join('<br>'):'먼저 용어를 골라 V표 해 보세요.';a.classList.add('show');};
+// 여러 문장 밑줄: data-hls 에 쉼표로 id 나열
+document.addEventListener('click',e=>{const b=e.target.closest('[data-hls]');if(!b)return;
+  b.dataset.hls.split(',').forEach(id=>{const h=$('#'+id);const on=h.style.textDecoration;h.style.textDecoration=on?'':'underline 4px #e03131';h.style.textUnderlineOffset='6px';h.style.background=on?'':'#fff4b8';});});
+// 붙임딱지
+document.addEventListener('click',e=>{const s=e.target.closest('.sticker');if(!s)return;s.classList.toggle('on');s.textContent=s.classList.contains('on')?'✅ 붙임딱지를 붙였어요! (다시 누르면 떼기)':'👆 눌러서 붙임딱지 붙이기';});
+</script>
+</body>
+</html>

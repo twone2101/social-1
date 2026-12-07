@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>중학 사회 ① 전자교과서</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f3ee;--paper:#fff;--ink:#1f2330;--muted:#5d6475;--line:#e3ded4;--purple:#5b3fa3;--shadow:0 2px 10px rgba(40,30,10,.08)}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;background:var(--bg);color:var(--ink)}
+body{font-family:"Noto Sans KR","Malgun Gothic","맑은 고딕",system-ui,sans-serif;line-height:1.5;-webkit-user-select:none;user-select:none}
+header{display:flex;align-items:center;gap:16px;padding:18px 28px;background:var(--purple);color:#fff}
+header h1{margin:0;font-size:30px;font-weight:900;letter-spacing:-.5px;flex:1}
+header h1 small{font-weight:500;font-size:18px;opacity:.85;margin-left:10px}
+header button{background:rgba(255,255,255,.16);border:0;border-radius:12px;padding:10px 18px;color:#fff;font:inherit;font-size:18px;font-weight:700;cursor:pointer}
+main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;padding:26px 28px 34px;max-width:1800px;margin:0 auto}
+.unit{background:var(--paper);border-radius:22px;box-shadow:var(--shadow);border-top:10px solid var(--c);display:flex;flex-direction:column;overflow:hidden}
+.unit a{color:inherit;text-decoration:none}
+.unit .head{display:flex;gap:18px;align-items:center;padding:20px 22px 12px}
+.unit .head img{width:150px;height:96px;object-fit:cover;border-radius:12px;flex:none;background:#eee}
+.unit .no{font-size:46px;font-weight:900;color:var(--c);line-height:1;min-width:64px}
+.unit h2{margin:0;font-size:30px;font-weight:900;letter-spacing:-.5px}
+.unit .pp{color:var(--muted);font-size:17px}
+.subs{display:flex;flex-direction:column;gap:10px;padding:6px 22px 22px}
+.subs a{display:flex;align-items:center;gap:14px;padding:14px 18px;border:2px solid var(--line);border-radius:14px;font-size:22px;font-weight:700;background:#fff}
+.subs a b{color:var(--c);font-size:24px;min-width:36px}
+.subs a:active,.subs a:hover{border-color:var(--c);background:var(--soft)}
+.go{margin-left:auto;color:var(--c);font-size:20px}
+.resume{font-size:16px;color:var(--muted);padding:0 22px 16px;margin-top:-10px}
+footer{text-align:center;color:var(--muted);font-size:16px;padding:0 20px 26px}
+@media (max-width:900px){main{grid-template-columns:1fr;padding:16px}.unit .head img{display:none}header h1{font-size:22px}}
+</style>
+</head>
+<body>
+<header>
+  <h1>중학 사회 ① 전자교과서<small>Ⅸ ~ Ⅻ 대단원</small></h1>
+  <button id="full">⛶ 전체 화면</button>
+</header>
+<main id="units"></main>
+<footer>대단원 제목을 누르면 처음부터, 소단원을 누르면 그 소단원 첫 장부터 열려요. 각 화면 위쪽의 🏠 단원 목록 버튼으로 이 화면에 돌아올 수 있어요.</footer>
+<script>
+const UNITS=[
+ {id:"9", no:"Ⅸ", t:"민주주의와 시민",        c:"#2f6fd6", soft:"#e7f0fd", subs:["정치와 민주주의","민주주의의 발전","민주주의의 발전 과제"]},
+ {id:"10",no:"Ⅹ", t:"정치과정과 시민 참여",   c:"#2f9e6e", soft:"#e5f6ee", subs:["선거와 민주 정치","정치 주체의 역할과 정치과정","지방 자치와 시민 참여"]},
+ {id:"11",no:"Ⅺ", t:"일상생활과 법",          c:"#f07c1e", soft:"#fff1e3", subs:["법의 의미와 목적","법의 종류와 사회법","재판의 의미와 공정한 재판"]},
+ {id:"12",no:"Ⅻ", t:"인권과 기본권",          c:"#5b3fa3", soft:"#efe9fb", subs:["인권 보장과 기본권","기본권 제한과 기본권 침해 시 구제","근로자의 권리와 노동권 보장"]}
+];
+const last=id=>{try{const v=localStorage.getItem('etb-slide-'+id);return v===null?null:+v}catch(e){return null}};
+document.getElementById('units').innerHTML=UNITS.map(u=>{
+  const l=last(u.id);
+  return `<section class="unit" style="--c:${u.c};--soft:${u.soft}">
+   <a class="head" href="${u.id}.html#start"><img src="img/${u.id}/cover.jpg" alt="" onerror="this.remove()"><span class="no">${u.no}</span><div><h2>${u.t}</h2><span class="pp">처음부터 보기 ▶</span></div></a>
+   ${l?`<div class="resume"><a href="${u.id}.html">↪ 지난번에 보던 ${l+1}장부터 이어 보기</a></div>`:''}
+   <div class="subs">${u.subs.map((s,i)=>`<a href="${u.id}.html#0${i+1}"><b>0${i+1}</b>${s}<span class="go">▶</span></a>`).join('')}</div>
+  </section>`}).join('');
+document.getElementById('full').onclick=()=>{document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen().catch(()=>{})};
+</script>
+</body>
+</html>

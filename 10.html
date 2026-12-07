@@ -1,0 +1,1131 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>정치과정과 시민 참여 전자교과서</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="common/etb.css">
+<style>
+/* ===== Ⅹ단원 전용 ===== */
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.cap{font-size:.72em;color:var(--muted);text-align:center;margin:6px 0 0}
+.imgcard{padding:12px}
+.imgcard img{border-radius:12px;margin:0 auto}
+/* 순서 맞히기 */
+.seq .sitems{display:grid;gap:16px}
+.sitem{position:relative;border:3px solid var(--line);background:#fff;border-radius:18px;padding:12px;text-align:left;display:flex;flex-direction:column;gap:6px;box-shadow:var(--shadow)}
+.sitem img{height:150px;object-fit:contain;margin:0 auto}
+.sitem .st{font-weight:900;color:var(--purple)}
+.sitem .sd{font-size:.72em;line-height:1.5;color:var(--muted)}
+.sitem .badge{position:absolute;left:-10px;top:-12px;width:44px;height:44px;border-radius:50%;background:#cfc6b6;color:#fff;font-weight:900;display:grid;place-items:center;font-size:.95em}
+.sitem.on{border-color:var(--purple)} .sitem.on .badge{background:var(--purple)}
+.sitem.ok{border-color:var(--green);background:var(--green-soft)} .sitem.ok .badge{background:var(--green)}
+.sitem.no{border-color:var(--red);background:var(--red-soft)} .sitem.no .badge{background:var(--red)}
+.sline{font-weight:900;color:var(--purple);min-height:1.6em;margin-top:8px}
+/* 정치과정 단계 */
+.stages{display:flex;align-items:stretch;gap:8px;margin-top:6px}
+.stages .stg{flex:1;background:#fff;border-radius:16px;box-shadow:var(--shadow);overflow:hidden;text-align:center;display:flex;flex-direction:column}
+.stages .stg b{display:block;padding:10px 6px;color:#fff;font-size:.95em}
+.stages .stg div{padding:12px 6px;font-size:.85em;flex:1;display:flex;align-items:center;justify-content:center;flex-wrap:wrap}
+.stages .arr{align-self:center;font-size:1.6em;color:var(--orange);flex:none}
+.feedbk{margin:4px 0 0;border:3px dashed var(--blue);border-top:0;border-radius:0 0 18px 18px;height:26px;margin-left:8%;margin-right:8%;position:relative}
+.feedbk span{position:absolute;left:50%;top:6px;transform:translateX(-50%);background:var(--blue);color:#fff;border-radius:999px;padding:2px 16px;font-weight:700;font-size:.8em;white-space:nowrap}
+/* 지방 자치 단체 구성 */
+.ladg{display:grid;grid-template-columns:1fr 1fr;gap:18px;text-align:center}
+.ladg .h{background:var(--purple);color:#fff;border-radius:12px;padding:8px;font-weight:900}
+.ladg .sub2{font-size:.78em;color:var(--muted);margin:6px 0}
+.ladg .two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ladg .two div{background:#fff;border:2px solid var(--line);border-radius:12px;padding:8px 6px;font-size:.85em}
+.ladg .two small{display:block;font-weight:900;color:var(--orange)}
+.vote-up{text-align:center;margin-top:10px;font-weight:900;color:var(--blue)}
+.vote-up span{display:inline-block;background:var(--orange-soft);border-radius:999px;padding:4px 30px;color:var(--orange);margin-left:8px}
+.yeartbl{width:100%;border-collapse:collapse;text-align:center;font-size:.9em}
+.yeartbl th,.yeartbl td{border-bottom:2px solid var(--line);padding:8px}
+.yeartbl th{background:var(--purple-soft);color:var(--purple)}
+.chat{background:var(--orange-soft);border-radius:16px;padding:12px 16px;font-size:.85em}
+.chat p{background:#fff;border-radius:12px;padding:8px 12px;margin:6px 0}
+.chat p.r{margin-left:18%;background:#ffe2c4}
+</style>
+</head>
+<body data-unit="10">
+
+<header id="top">
+  <div class="unit">Ⅹ. 정치과정과 시민 참여<small id="secName">01 선거와 민주 정치</small></div>
+  <div class="title" id="slideTitle"></div>
+  <div class="pg" id="pageNo"></div>
+  <a class="topbtn" href="index.html">🏠 단원 목록</a>
+  <button class="topbtn" id="btnToc">☰ 목차</button>
+</header>
+<div id="progress"></div>
+
+<main id="deck">
+
+<!-- 0. 대단원 도입 -->
+<section class="slide" data-title="대단원 미리 보기" data-page="1">
+ <div class="inner">
+  <div class="cover">
+   <div>
+    <div class="pic card" style="padding:0"><img src="img/10/cover.jpg" alt="선거에 참여하고 사회 관계망 서비스에 인증하는 모습"></div>
+    <div class="quote">“민주주의 국가에서 선거는 어떤 의미를 지닐까?”</div>
+   </div>
+   <div>
+    <div class="roman">Ⅹ</div>
+    <div class="big">정치과정과 시민 참여</div>
+    <ul class="toclist">
+     <li data-jump="01"><span class="n">01</span> 선거와 민주 정치 <span class="p">182쪽 ▶</span></li>
+     <li data-jump="02"><span class="n">02</span> 정치 주체의 역할과 정치과정 <span class="p">187쪽 ▶</span></li>
+     <li data-jump="03"><span class="n">03</span> 지방 자치와 시민 참여 <span class="p">192쪽 ▶</span></li>
+     <li data-jump="end"><span class="n">✓</span> 단원 마무리 <span class="p">198쪽 ▶</span></li>
+    </ul>
+    <p class="small" style="margin-top:-6px">👆 소단원을 누르면 바로 이동해요.</p>
+    <div class="card" style="font-size:.9em">
+     <span class="tag or">무엇을 배울까?</span>
+     <p style="margin-top:10px">이 사진은 시민들이 선거에 참여하고 사회 관계망 서비스(SNS)에 인증하는 모습이다. 우리나라는 선거를 하여 국민이 직접 대통령과 국회 의원을 뽑는다. 이 단원에서는 선거 과정에서 <b class="kw">유권자와 정당의 활동</b>, 정치과정에서 다양한 <b class="kw">정치 주체의 역할</b>을 알아본다. 또한 <b class="kw">지방 자치</b>의 중요성과 지역사회의 문제를 해결하려는 <b class="kw">시민 참여</b> 활동을 살펴볼 수 있다.</p>
+    </div>
+    <div class="levels">
+     <div><b>초등학교</b>선거의 의미와 역할 · 주민 참여와 지역 사회문제 해결</div>
+     <div class="mid"><b>중학교</b>선거와 유권자 및 정당의 활동 · 정치 주체와 정치과정 · 지방 자치와 시민 참여</div>
+     <div><b>고등학교</b>시민 참여</div>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- ===================== 01 선거와 민주 정치 ===================== -->
+<section class="slide" data-title="연결! 일상으로 – 어떤 학생회장을 뽑아야 할까요?" data-page="3">
+ <div class="inner">
+  <h2 class="sec"><span class="num">01</span>선거와 민주 정치 <span class="tag or">연결! 일상으로</span></h2>
+  <div class="row">
+   <div style="flex:1.35"><div class="card imgcard"><img src="img/10/comic1.jpg" alt="어떤 학생회장을 뽑아야 할까요? 만화"></div></div>
+   <div>
+    <div class="card">
+     <h3 style="margin-bottom:8px">어떤 학생회장을 뽑아야 할까요?</h3>
+     <div class="q"><span class="n">1</span><div>만화를 보고 빈칸에 들어갈 알맞은 용어를 찾아 써 보자.
+      <div class="match" data-answer="공약">
+       <div class="quote" style="margin:8px 0 0">( ? )은/는 선거 후보자가 당선 뒤에 어떤 일을 실행하겠다고 약속하는 것을 말한다.</div>
+       <div class="choices"><button class="choice">공천</button><button class="choice">공약</button><button class="choice">공보</button></div>
+       <div class="feedback" data-ok="정답! 후보자가 당선 뒤에 실행하겠다고 약속하는 것은 ‘공약’이에요."></div>
+      </div>
+     </div></div>
+     <div class="q"><span class="n">2</span><div>위 학생회장 후보자 가운데 어떤 후보자를 선택할지, 그 까닭을 쓰고 친구들과 이야기해 보자.
+      <div class="writebox">✏️ 펜 도구로 써 보세요.</div>
+      <div class="choices"><button class="btn" data-toggle="ans11">예시 답안</button><button class="btn" data-pick>🎲 발표자 뽑기</button></div>
+      <div class="answer" id="ans11">기호 2번 후보를 선택하겠다. 기호 1번의 공약은 학교에서 실제로 실행하기 어렵고, 기호 3번은 공약보다 다른 후보를 비난하는 데 집중하고 있다. 기호 2번은 학생들의 작은 의견도 듣겠다는 <b>실현 가능한 공약</b>을 제시하였기 때문이다.</div>
+     </div></div>
+    </div>
+   </div>
+  </div>
+  <div class="videos" data-videos="pledge"></div>
+ </div>
+</section>
+
+<section class="slide" data-title="1 선거란 무엇일까? – 선거의 의미와 기능" data-page="4">
+ <div class="inner">
+  <h2 class="sec"><span class="num">1</span>선거란 무엇일까?</h2>
+  <div class="goal"><b>학습 목표</b> 선거의 기능과 기본 원칙을 이해할 수 있다.</div>
+  <div class="row">
+   <div style="flex:1.55">
+    <div class="card">
+     <button class="btn or reveal-all">빈칸 모두 보기</button>
+     <p><span class="sub">선거의 의미와 기능</span>대의 민주주의에서 국민을 대신할 대표를 뽑는 과정을 <button class="blank">선거</button>라고 한다. 선거는 국민이 정치과정에 참여하는 가장 기본적이고 대표적인 방법이다. 그래서 선거를 ‘<button class="blank">민주주의의 꽃</button>’이라고 표현하기도 한다.</p>
+     <p>선거는 여러 가지 기능을 한다. 첫째, <button class="blank">대표자</button>를 뽑는 기능을 한다. 이는 선거의 가장 기본적인 기능이다. 둘째, 대표자에게 <button class="blank">정당성</button>을 부여한다. 공식적인 절차를 거쳐 국민들의 자발적인 지지를 받은 대표자에게는 합법적이고 정당한 권한이 주어진다. 셋째, 대표자를 <button class="blank">통제</button>하고 <button class="blank">교체</button>하는 기능을 한다. 국민은 역할을 잘 수행하지 못한 대표자나 그가 속한 정당의 후보자를 다음 선거에 뽑지 않을 수 있다. 이처럼 선거는 대표자가 책임 정치를 할 수 있도록 통제하는 기능을 한다. 넷째, 국민이 <button class="blank">정치에 참여</button>하게 한다. 국민은 대표자를 뽑기 위해 투표권을 행사하며 정치에 참여한다. 또한 후보자나 정당의 정책과 공약을 알아보면서 자연스럽게 국가의 정책 결정 과정에도 참여할 수 있다.</p>
+    </div>
+   </div>
+   <div>
+    <div class="card" style="padding:18px">
+     <h3 style="margin-bottom:10px">선거의 기능 <span class="small">(카드를 눌러 보세요)</span></h3>
+     <div class="grid2" style="gap:12px">
+      <button class="flip" style="--h:120px"><div class="in"><div class="f"><span class="t">첫째</span><span class="hint">눌러서 보기</span></div><div class="b"><b>대표자 선출</b><br>선거의 가장 기본적인 기능</div></div></button>
+      <button class="flip" style="--h:120px"><div class="in"><div class="f"><span class="t">둘째</span><span class="hint">눌러서 보기</span></div><div class="b">대표자에게 <b>정당성 부여</b></div></div></button>
+      <button class="flip" style="--h:120px"><div class="in"><div class="f"><span class="t">셋째</span><span class="hint">눌러서 보기</span></div><div class="b">대표자를 <b>통제하고 교체</b> → 책임 정치</div></div></button>
+      <button class="flip" style="--h:120px"><div class="in"><div class="f"><span class="t">넷째</span><span class="hint">눌러서 보기</span></div><div class="b">국민의 <b>정치 참여</b></div></div></button>
+     </div>
+     <div class="choices"><button class="btn flip-all">카드 모두 뒤집기</button></div>
+    </div>
+    <div class="card" style="font-size:.85em">
+     <span class="tag pu">단원 연결 고리</span>
+     <p style="margin-top:8px">현대 민주주의의 특징과 과제를 알아볼 수 있다. <span class="small">(9단원 175쪽)</span></p>
+    </div>
+    <div class="card small" style="font-size:.78em">🔗 <b>중앙 선거 관리 위원회</b><br>선거에 관련된 많은 정보와 학습 자료를 찾아볼 수 있다.<br><a class="ext" href="https://www.nec.go.kr" target="_blank" rel="noopener">www.nec.go.kr 열기 ↗</a></div>
+   </div>
+  </div>
+  <div class="videos" data-videos="elect"></div>
+ </div>
+</section>
+
+<section class="slide" data-title="우리나라의 선거 과정" data-page="4">
+ <div class="inner">
+  <h2 class="sec">우리나라의 선거 과정 <span class="small" style="font-weight:500">순서를 맞혀 보자</span></h2>
+  <p class="small" style="margin:-6px 0 14px">👆 선거가 진행되는 순서대로 카드를 눌러 번호를 매겨 보세요. 잘못 눌렀다면 다시 누르면 번호가 지워져요.</p>
+  <div class="seq card" data-answer="s1,s2,s3,s4,s5,s6">
+   <div class="sitems grid3">
+    <button class="sitem" data-k="s4" data-l="투표"><span class="badge">?</span><img src="img/10/step4.jpg" alt=""><span class="st">투표</span><span class="sd">유권자는 정해진 날짜에 지정된 투표소에 가서 투표를 한다.</span></button>
+    <button class="sitem" data-k="s2" data-l="후보자 등록"><span class="badge">?</span><img src="img/10/step2.jpg" alt=""><span class="st">후보자 등록</span><span class="sd">대표가 되기를 원하는 사람이 관할 선거구 선거 관리 위원회에 서면으로 신청한다.</span></button>
+    <button class="sitem" data-k="s6" data-l="당선증 발급"><span class="badge">?</span><img src="img/10/step6.jpg" alt=""><span class="st">당선증 발급</span><span class="sd">당선인은 중앙 또는 당해 선거구 선거 관리 위원회에서 당선증을 받고 일정한 기간 대표자로서 일을 한다.</span></button>
+    <button class="sitem" data-k="s1" data-l="선거인 명부 작성"><span class="badge">?</span><img src="img/10/step1.jpg" alt=""><span class="st">선거인 명부 작성</span><span class="sd">시·군·구의 장은 관할 구역의 주민 등록이 되어 있는 사람을 조사하여 투표할 수 있는 사람들의 명단을 만든다.</span></button>
+    <button class="sitem" data-k="s5" data-l="개표 및 당선인 결정"><span class="badge">?</span><img src="img/10/step5.jpg" alt=""><span class="st">개표 및 당선인 결정</span><span class="sd">투표함을 개표소로 옮겨 투표용지를 확인하고, 후보자나 정당별로 득표수를 계산하여 당선인을 결정한다.</span></button>
+    <button class="sitem" data-k="s3" data-l="선거 운동"><span class="badge">?</span><img src="img/10/step3.jpg" alt=""><span class="st">선거 운동</span><span class="sd">정해진 기간에 거리 유세, 후보자 토론 등의 방법으로 선거 운동을 한다.</span></button>
+   </div>
+   <div class="sline"></div>
+   <div class="choices"><button class="btn or scheck">정답 확인</button><button class="btn sans">정답 보기</button><button class="btn sreset">↺ 다시 하기</button></div>
+   <div class="feedback" data-ok="정답! 선거인 명부 작성 → 후보자 등록 → 선거 운동 → 투표 → 개표 및 당선인 결정 → 당선증 발급"></div>
+  </div>
+  <div class="videos" data-videos="process"></div>
+ </div>
+</section>
+
+<section class="slide" data-title="선거의 기본 원칙" data-page="5">
+ <div class="inner">
+  <h2 class="sec">선거의 기본 원칙</h2>
+  <div class="row">
+   <div style="flex:1.5">
+    <div class="card">
+     <button class="btn or reveal-all">빈칸 모두 보기</button>
+     <p><span class="sub">선거의 기본 원칙</span>민주적이고 공정한 선거가 이루어지려면 <button class="blank">헌법</button>이 규정하고 있는 선거의 기본 원칙을 지켜야 한다. 선거의 기본 원칙에는 보통 선거, 평등 선거, 직접 선거, 비밀 선거가 있다.</p>
+     <p><button class="blank">보통 선거</button>는 성별, 인종, 재산, 학력 등에 관계없이 일정한 나이 이상의 모든 국민에게 선거권을 주어야 한다는 원칙이다. <button class="blank">평등 선거</button>는 모든 사람이 행사하는 표의 개수와 가치가 같아야 한다는 원칙이다. <button class="blank">직접 선거</button>는 선거권을 가진 사람이 직접 투표를 해야 한다는 원칙이며, <button class="blank">비밀 선거</button>는 어느 후보자에게 투표하였는지 다른 사람이 알지 못하도록 보장해야 한다는 원칙이다.</p>
+    </div>
+   </div>
+   <div>
+    <div class="card" style="font-size:.85em;padding:16px 20px">
+     <b>📖 선거와 투표</b>
+     <table class="eval" style="margin-top:6px"><tr><th style="color:var(--purple);width:22%">선거</th><td>대표를 뽑는 것</td></tr><tr><th style="color:var(--purple)">투표</th><td>선거를 하거나 찬성, 반대를 결정할 때에 투표용지에 의사를 표시하는 것</td></tr></table>
+    </div>
+    <div class="grid2" style="gap:12px">
+     <button class="flip" style="--h:118px"><div class="in"><div class="f"><span class="t">보통 선거</span></div><div class="b">“18세 이상 국민이면 누구나 투표할 수 있습니다.”</div></div></button>
+     <button class="flip" style="--h:118px"><div class="in"><div class="f"><span class="t">평등 선거</span></div><div class="b">“모든 사람은 같은 수의 표를 행사합니다.”</div></div></button>
+     <button class="flip" style="--h:118px"><div class="in"><div class="f"><span class="t">직접 선거</span></div><div class="b">“본인이 직접 투표합니다.”</div></div></button>
+     <button class="flip" style="--h:118px"><div class="in"><div class="f"><span class="t">비밀 선거</span></div><div class="b">“누구에게 투표하는지 다른 사람이 알 수 없습니다.”</div></div></button>
+    </div>
+   </div>
+  </div>
+  <div class="card imgcard"><img src="img/10/principle.jpg" alt="투표 과정에서 보는 선거의 기본 원칙"><p class="cap">▲ 투표 과정에서 보는 선거의 기본 원칙</p></div>
+  <div class="videos" data-videos="principle"></div>
+ </div>
+</section>
+
+<section class="slide" data-title="활동해 보자 – 선거의 기본 원칙 이해하기" data-page="5">
+ <div class="inner">
+  <h2 class="sec"><span class="tag or" style="font-size:.6em">활동해 보자</span>선거의 기본 원칙 이해하기 <span class="tag bl" style="font-size:.5em">비판적 사고력</span></h2>
+  <div class="q" style="margin-top:0"><span class="n">1</span><div>학생회장 선거에 대한 <b>①~④</b>의 의견을 읽고, 각 학생이 위반한 선거의 기본 원칙을 골라 보자.</div></div>
+  <div class="grid4">
+   <div class="card match" data-answer="직접 선거" style="padding:14px">
+    <img src="img/10/st1.jpg" alt="결석한 친구를 대신해 다른 친구가 투표합시다." style="border-radius:10px">
+    <div class="choices"><button class="choice">보통 선거</button><button class="choice">평등 선거</button><button class="choice">직접 선거</button><button class="choice">비밀 선거</button></div>
+    <div class="feedback" data-ok="정답! 선거권을 가진 사람이 직접 투표해야 해요."></div>
+   </div>
+   <div class="card match" data-answer="보통 선거" style="padding:14px">
+    <img src="img/10/st2.jpg" alt="전학 온 지 얼마 안 된 친구는 투표할 수 없게 합시다." style="border-radius:10px">
+    <div class="choices"><button class="choice">보통 선거</button><button class="choice">평등 선거</button><button class="choice">직접 선거</button><button class="choice">비밀 선거</button></div>
+    <div class="feedback" data-ok="정답! 일정한 자격을 갖춘 모두에게 선거권을 주어야 해요."></div>
+   </div>
+   <div class="card match" data-answer="비밀 선거" style="padding:14px">
+    <img src="img/10/st3.jpg" alt="지지하는 후보에게 손을 들어서 투표합시다." style="border-radius:10px">
+    <div class="choices"><button class="choice">보통 선거</button><button class="choice">평등 선거</button><button class="choice">직접 선거</button><button class="choice">비밀 선거</button></div>
+    <div class="feedback" data-ok="정답! 누구에게 투표했는지 다른 사람이 알 수 없어야 해요."></div>
+   </div>
+   <div class="card match" data-answer="평등 선거" style="padding:14px">
+    <img src="img/10/st4.jpg" alt="성적이 좋은 친구는 두 표를 행사합시다." style="border-radius:10px">
+    <div class="choices"><button class="choice">보통 선거</button><button class="choice">평등 선거</button><button class="choice">직접 선거</button><button class="choice">비밀 선거</button></div>
+    <div class="feedback" data-ok="정답! 모든 사람이 행사하는 표의 개수와 가치가 같아야 해요."></div>
+   </div>
+  </div>
+  <div class="choices" style="margin:-8px 0 16px"><button class="btn or show-all-ans">정답 모두 보기</button></div>
+  <div class="card">
+   <div class="q" style="margin-top:0"><span class="n">2</span><div><b>①~④</b>의 의견을 올바르게 고쳐 써 보자.</div></div>
+   <table class="form"><tr><th style="text-align:center">①</th><th style="text-align:center">②</th><th style="text-align:center">③</th><th style="text-align:center">④</th></tr><tr><td class="w"></td><td class="w"></td><td class="w"></td><td class="w"></td></tr></table>
+   <div class="choices"><button class="btn" data-toggle="ans12">예시 답안</button><button class="btn gr" data-timer="180">⏱ 고쳐 쓰기 3분</button><button class="btn" data-pick>🎲 발표자 뽑기</button></div>
+   <div class="answer" id="ans12">① 결석한 친구도 <b>본인이 직접</b> 투표할 수 있도록 합시다.<br>② 전학 온 친구도 우리 학교 학생이라면 <b>누구나</b> 투표할 수 있게 합시다.<br>③ 누구에게 투표했는지 <b>다른 사람이 알 수 없도록</b> 투표용지에 표시해 투표함에 넣읍시다.<br>④ 성적과 관계없이 <b>모든 학생이 한 표씩</b> 행사합시다.</div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" data-title="2 선거 과정에서 유권자와 정당은 어떤 활동을 할까? – 유권자의 활동" data-page="6">
+ <div class="inner">
+  <h2 class="sec"><span class="num">2</span>선거 과정에서 유권자와 정당은 어떤 활동을 할까?</h2>
+  <div class="goal"><b>학습 목표</b> 선거 과정에서 유권자와 정당의 활동을 설명할 수 있다.</div>
+  <div class="row">
+   <div style="flex:1.6">
+    <div class="quote" style="margin-top:0;font-size:.9em">△△ 씨는 18세 생일이 지나서 이번 선거부터 투표에 참여할 수 있다. 집으로 오는 길에 선거 벽보를 보며 후보자들의 이름과 기호를 확인하였다. 집에 도착하니 <b>선거 공보</b>가 와 있었다. 후보자들의 공약 등을 꼼꼼하게 살피고, 인터넷 게시판에 자신이 지지하는 후보자 관련 글을 게시하였다.</div>
+    <div class="card">
+     <button class="btn or reveal-all">빈칸 모두 보기</button>
+     <p><span class="sub">선거 과정에서 유권자의 활동</span>위와 같이 선거할 권리를 가진 사람을 <button class="blank">유권자</button>라고 한다. <span class="hl" id="hl21">유권자는 선거 공보, 선거 벽보, 정당 누리집, 후보자들의 정책 토론회 등을 보며 정당과 후보자의 공약을 비교하고 분석한다.</span> 그리고 자신이 지향하는 가치와 신념을 잘 구현해 줄 수 있다고 생각하는 정당과 후보자에게 투표해야 한다. 후보자의 <button class="blank">자질과 능력</button>을 잘 살펴보고 올바른 대표자를 뽑는 것이 유권자의 중요한 역할이다.</p>
+     <p>유권자는 투표에 적극적으로 참여하는 것뿐만 아니라 깨끗하고 건전한 <button class="blank">선거 문화</button>가 발전할 수 있도록 함께 노력해야 한다. <span class="hl" id="hl22">투표 참여 캠페인, 정책이나 공약 제안하기</span> 등의 활동으로 올바른 선거 문화를 만들어 나갈 수 있다.</p>
+    </div>
+   </div>
+   <div>
+    <div class="card" style="background:var(--orange-soft)">
+     <span class="tag or">찾아보자</span>
+     <p style="margin-top:8px">유권자가 하는 <b>구체적인 활동</b>을 찾아 밑줄을 그어 보자.</p>
+     <button class="btn or" data-hls="hl21,hl22">정답 밑줄 보기</button>
+    </div>
+    <div class="card" style="font-size:.85em"><b>✱ 선거 공보</b><br>선거에 참여하는 후보자의 사진, 성명, 기호, 경력, 정치적 의견, 공약, 소속 정당의 정책 등을 실은 인쇄물을 말한다.</div>
+    <div class="card" style="font-size:.85em">
+     <b>💬 생각해 보기</b><br>위 사례에서 △△ 씨가 한 유권자의 활동을 모두 말해 보자.
+     <button class="btn" data-toggle="ans13" style="margin-top:8px">예시 답안</button>
+     <div class="answer" id="ans13">선거 벽보로 후보자의 이름과 기호 확인하기, 선거 공보로 후보자들의 공약 살피기, 인터넷 게시판에 지지하는 후보자 관련 글 게시하기</div>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" data-title="두루두루 읽기 – 청소년도 선거 과정에 참여할 수 있어요" data-page="6">
+ <div class="inner">
+  <h2 class="sec"><span class="tag gr" style="font-size:.6em">두루두루 읽기</span>청소년도 선거 과정에 참여할 수 있어요</h2>
+  <div class="row">
+   <div style="flex:1.3">
+    <div class="card" style="padding:16px 22px">
+     <b>우리나라 선거권 연령의 변화</b> <span class="small">(눌러서 확인)</span>
+     <table class="yeartbl" style="margin-top:8px">
+      <tr><th>연도</th><td>1948년</td><td>1960년</td><td>2005년</td><td>2020년</td></tr>
+      <tr><th>연령</th><td><button class="blank">21세</button></td><td><button class="blank">20세</button></td><td><button class="blank">19세</button></td><td><button class="blank">18세</button></td></tr>
+     </table>
+    </div>
+    <div class="card">
+     <p style="margin-top:0">우리나라는 2020년에 실시한 국회 의원 선거부터 선거일 기준 <b class="kw">18세</b>가 된 청소년도 투표에 참여할 수 있다. 또한 2022년 1월부터 <b class="kw">18세</b> 이상의 국민은 국회 의원 선거와 지방 선거에 출마할 수 있고, <b class="kw">16세</b> 이상의 청소년도 정당에 가입할 수 있다. 정당에 가입할 수 있는 나이가 낮아진 것은 18세의 후보자가 정당의 추천을 받아 선거에 나갈 수 있도록 하기 위해서이다.</p>
+     <p style="margin-bottom:0">이처럼 선거권·피선거권과 정당 가입 연령이 낮아지면서 청소년도 교육, 복지 등 청소년에게 영향을 미치는 영역에 정치적 의사 표현을 하고, 청소년에게 필요한 정책이 만들어질 수 있도록 정치과정에 참여할 수 있는 기회가 늘어났다.</p>
+    </div>
+   </div>
+   <div>
+    <div class="card" style="font-size:.85em">
+     <p style="margin-top:0">○○시 청소년 참여 위원회의 위원들은 시 의회를 방문하여 청소년 정책 간담회에 참여하였다. ○○시 청소년 참여 위원회는 「청소년 기본법」에 따라 구성되었으며 ○○시 청소년을 대표하는 참여 기구이다. 청소년 정책과 청소년 사업을 구상하여 적극적으로 제안하고, 토론회, 캠페인 등의 다양한 청소년 활동으로 청소년의 목소리를 대변하고 있다.</p>
+     <p class="small" style="text-align:right;margin:0">- 『중부일보』, 2023. 8. 2.</p>
+     <img src="img/10/youth.jpg" alt="청소년 정책 간담회" style="border-radius:12px;margin-top:8px">
+    </div>
+    <div class="card" style="background:var(--orange-soft)">
+     <span class="tag or">해 보자</span> 선거 과정에서 청소년 유권자가 어떤 활동을 하는지 이야기해 보자.
+     <div class="choices"><button class="btn" data-toggle="ans14">예시 답안</button><button class="btn" data-pick>🎲 발표자 뽑기</button></div>
+     <div class="answer" id="ans14">선거 공보·정책 토론회 등으로 후보자의 공약을 비교하고 분석하여 투표하기, 투표 참여 캠페인 하기, 청소년 참여 위원회 등에서 청소년에게 필요한 정책 제안하기, 16세 이상이면 정당에 가입하기, 18세 이상이면 선거에 출마하기 등</div>
+    </div>
+   </div>
+  </div>
+  <div class="videos" data-videos="youth"></div>
+ </div>
+</section>
+
+<section class="slide" data-title="선거 과정에서 정당의 활동" data-page="7">
+ <div class="inner">
+  <h2 class="sec">선거 과정에서 정당의 활동</h2>
+  <div class="row">
+   <div style="flex:1.6">
+    <div class="card">
+     <button class="btn or reveal-all">빈칸 모두 보기</button>
+     <p><button class="blank">정당</button>은 비슷한 정치적 입장이나 의견을 가진 사람들이 모여 공공의 이익을 실현하고 정치권력을 획득하고자 만든 집단이다. 현대 민주 정치를 <button class="blank">정당 정치</button>라고 부를 만큼 정당은 민주주의에서 중요한 역할을 한다.</p>
+     <div class="quote" style="font-size:.85em">○○당이 총선을 앞두고 지역구 253곳에 대한 <b>공천</b>을 마무리하였다. 이로써 ○○당은 전국의 모든 지역구에 후보자를 낸다. ○○당의 대표는 “오직 경쟁력과 승리 가능성을 기준으로 국민의 기대에 부응할 후보자를 내겠다.”라고 말하였다. <span class="small">- 『머니투데이』, 2020. 3. 22.</span></div>
+     <p>위 사례와 같이 정당은 선거에 <button class="blank">후보자를 추천</button>하고, 국민들의 의견을 반영한 정책을 만들어 <button class="blank">공약</button>으로 제시한다. 또한 정책 설명회, 토론회, 공청회 등에서 국민에게 정당의 이념이나 정책 내용을 알리고 지지를 호소한다. 이러한 정당의 활동은 정치에 대한 국민의 관심과 참여를 유도함으로써 <button class="blank">정치 사회화</button> 기능을 한다.</p>
+    </div>
+   </div>
+   <div>
+    <div class="card" style="font-size:.85em;padding:16px 20px">
+     <b>📖 여당과 야당</b>
+     <table class="eval" style="margin-top:6px"><tr><th style="color:var(--purple);width:22%">여당</th><td>대통령을 배출하여 정권을 잡은 정당</td></tr><tr><th style="color:var(--purple)">야당</th><td>여당을 제외한 나머지 정당</td></tr></table>
+    </div>
+    <div class="card" style="font-size:.85em">
+     <p style="margin-top:0"><b>✱ 공천</b> 정당이 선거에 출마할 후보자를 공식적으로 추천하는 것이다.</p>
+     <p style="margin-bottom:0"><b>✱ 정치 사회화</b> 자신이 속한 사회의 정치적 가치관, 신념, 태도를 습득하는 과정을 말한다.</p>
+    </div>
+   </div>
+  </div>
+  <div class="grid2">
+   <div class="card imgcard"><img src="img/10/campaign.jpg" alt="후보자 홍보" style="max-height:330px"><p class="cap">▲ <b>후보자 홍보</b> 후보자의 선거 운동을 한다.</p></div>
+   <div class="card imgcard" style="display:flex;flex-direction:column;justify-content:center"><img src="img/10/debate.jpg" alt="정책 토론회"><p class="cap">▲ <b>정책 토론회</b> 정당의 다양한 정책을 토론회로 알린다.</p></div>
+  </div>
+  <div class="videos" data-videos="party"></div>
+ </div>
+</section>
+
+<section class="slide" data-title="01 스스로 확인하기" data-page="7">
+ <div class="inner">
+  <h2 class="sec"><span class="tag gr" style="font-size:.6em">스스로 확인하기</span> 선거와 민주 정치</h2>
+  <div class="card">
+   <div class="q" style="margin-top:0"><span class="n">1</span><div>다음 내용을 읽고 맞으면 ○표, 틀리면 ×표를 해 보자.</div></div>
+   <div class="oxlist" data-set="1"></div>
+  </div>
+  <div class="card termbox">
+   <div class="q" style="margin-top:0"><span class="n">2</span><div>다음에서 설명할 수 있는 용어에 V표를 해 보고, 그 가운데 하나를 골라 그 의미를 써 보자.</div></div>
+   <div class="check">
+    <button data-m="대의 민주주의에서 국민을 대신할 대표를 뽑는 과정">선거</button>
+    <button data-m="비슷한 정치적 입장이나 의견을 가진 사람들이 모여 공공의 이익을 실현하고 정치권력을 획득하고자 만든 집단">정당</button>
+    <button data-m="선거할 권리를 가진 사람">유권자</button>
+   </div>
+   <div class="writebox">✏️ 용어를 하나 골라 의미를 말하거나 펜으로 써 보세요.</div>
+   <button class="btn termShow" style="margin-top:10px">고른 용어 뜻 확인</button>
+   <div class="answer termAns"></div>
+  </div>
+  <div class="videos" data-videos="song1"></div>
+ </div>
+</section>
+
+<!-- ===================== 02 정치 주체의 역할과 정치과정 ===================== -->
+<section class="slide" data-sec="02" data-title="연결! 일상으로 – 다양한 의견을 나누어요" data-page="8">
+ <div class="inner">
+  <h2 class="sec"><span class="num">02</span>정치 주체의 역할과 정치과정 <span class="tag or">연결! 일상으로</span></h2>
+  <div class="row">
+   <div style="flex:1.3"><div class="card imgcard"><img src="img/10/comic2.jpg" alt="다양한 의견을 나누어요 만화"></div></div>
+   <div>
+    <div class="card" style="padding:18px 22px">
+     <div class="q" style="margin-top:0"><span class="n">1</span><div>‘청소년의 사회 관계망 서비스(SNS) 사용 제한’을 <b style="color:var(--orange)">긍정적</b>으로 생각하는 사람과 <b style="color:var(--green)">부정적</b>으로 생각하는 사람으로 구분해 보자.</div></div>
+     <div class="match" data-answer="부정적" style="padding:6px 0;border-bottom:2px dashed var(--line)"><b>학생</b><div class="choices" style="display:inline-flex;margin:0 0 0 12px"><button class="choice">긍정적</button><button class="choice">부정적</button></div><div class="feedback" data-ok="정답! “제한이 있어서는 안 됩니다.”"></div></div>
+     <div class="match" data-answer="긍정적" style="padding:6px 0;border-bottom:2px dashed var(--line)"><b>전국 학부모 모임</b><div class="choices" style="display:inline-flex;margin:0 0 0 12px"><button class="choice">긍정적</button><button class="choice">부정적</button></div><div class="feedback" data-ok="정답! “연령에 따라 게시물 접근이나 시간 제한이 필요합니다.”"></div></div>
+     <div class="match" data-answer="부정적" style="padding:6px 0;border-bottom:2px dashed var(--line)"><b>사회 관계망 서비스 기업 대표</b><div class="choices" style="display:inline-flex;margin:0 0 0 12px"><button class="choice">긍정적</button><button class="choice">부정적</button></div><div class="feedback" data-ok="정답! “기업의 성장과 수익성이 악화될 수 있습니다.”"></div></div>
+     <div class="match" data-answer="긍정적" style="padding:6px 0"><b>국회 의원</b><div class="choices" style="display:inline-flex;margin:0 0 0 12px"><button class="choice">긍정적</button><button class="choice">부정적</button></div><div class="feedback" data-ok="정답! “연령에 따른 이용 규제 대안을 마련해 보겠습니다.”"></div></div>
+    </div>
+    <div class="card" style="padding:18px 22px">
+     <div class="q" style="margin-top:0"><span class="n">2</span><div>‘청소년의 사회 관계망 서비스(SNS) 사용 제한’에 대한 자신의 생각과 그 까닭을 써 보자.
+      <div class="writebox" style="min-height:70px">✏️ 펜 도구로 써 보세요.</div>
+      <div class="choices"><button class="btn" data-toggle="ans21">예시 답안</button><button class="btn gr" data-timer="180">⏱ 3분</button><button class="btn" data-pick>🎲 발표자 뽑기</button></div>
+      <div class="answer" id="ans21">• <b>찬성</b>: 청소년이 범죄나 유해한 정보에 노출되는 것을 막을 수 있으므로 연령에 따른 시간 제한이 필요하다.<br>• <b>반대</b>: 사회 관계망 서비스는 청소년이 자신을 표현하고 친구와 소통하는 공간이므로, 제한보다는 올바른 이용 교육이 필요하다.</div>
+     </div></div>
+    </div>
+   </div>
+  </div>
+  <div class="card" style="background:var(--purple-soft)">💬 만화 속 학생의 질문 – “이렇게 다양한 의견을 어떻게 조정하고 결정하지?” → 이번 시간에 <b class="kw">정치 주체</b>와 <b class="kw">정치과정</b>을 배우며 답을 찾아보자.</div>
+ </div>
+</section>
+
+<section class="slide" data-sec="02" data-title="1 정치 주체는 어떤 역할을 할까? – 국가기관·정당·이익 집단" data-page="9">
+ <div class="inner">
+  <h2 class="sec"><span class="num">1</span>정치 주체는 어떤 역할을 할까?</h2>
+  <div class="goal"><b>학습 목표</b> 정치 활동에 참여하는 다양한 정치 주체의 역할을 제시할 수 있다.</div>
+  <div class="card">
+   <button class="btn or reveal-all">빈칸 모두 보기</button>
+   현대 민주주의 사회에서는 다양한 정치 주체들이 정치 활동에 참여하고 있다. <button class="blank">정치 주체</button>란 자신의 이익이나 가치에 따라 다양한 의견과 요구를 표출하고 공동체의 의사 결정에 영향력을 행사하는 개인이나 집단을 말한다. 정치 주체에는 국회, 정부, 법원과 같은 <button class="blank">국가기관</button>과 정당, 이익 집단, 시민단체, 언론, 개인 등이 있다.
+  </div>
+  <div class="grid3" style="font-size:.88em">
+   <div class="card">
+    <span class="tag bl">국가기관</span>
+    <img src="img/10/organs.jpg" alt="국회, 정부, 법원" style="margin:10px auto;max-height:230px">
+    <p>국회, 정부, 법원 등의 국가기관은 <button class="blank">공식적</button>으로 정책 결정에 참여하는 정치 주체이다. <b class="kw">국회</b>는 국민의 요구를 반영하여 <button class="blank">법률</button>을 제정·개정 및 폐지하고, <b class="kw">정부</b>는 법을 기반으로 정책을 구체적으로 만들고 <button class="blank">집행</button>한다. <b class="kw">법원</b>은 정책을 집행하는 과정에서 발생한 분쟁이나 갈등 상황을 <button class="blank">재판</button>으로 해결함으로써 정책의 결정과 집행에 영향을 준다.</p>
+   </div>
+   <div class="card">
+    <span class="tag" style="background:#e86a8a;color:#fff">정당</span>
+    <img src="img/10/party.jpg" alt="회의하는 정당의 국회 의원" style="margin:10px auto;max-height:230px">
+    <p>정당은 국민의 다양한 의견과 요구를 수렴하여 <button class="blank">여론</button>을 집약하고 이를 법 제정이나 정책에 반영하고자 노력한다. 또한 정책 집행 과정에서도 국가기관이 정책을 잘 집행할 수 있도록 지지하거나 비판하며, 새로운 정책이나 수정·보완된 정책을 제시하기도 한다.</p>
+   </div>
+   <div class="card">
+    <span class="tag gr">이익 집단</span>
+    <img src="img/10/interest.jpg" alt="권리 보장을 외치는 이익 집단" style="margin:10px auto;max-height:230px">
+    <p>이익 집단은 이해관계를 같이하는 사람들이 국회나 정부에 압력을 행사하여 자신의 <button class="blank">특수한 이익</button>을 실현하고자 만든 단체이다. 전문적인 지식을 바탕으로 사회문제의 해결책을 제시하기도 한다. 그러나 자기 집단의 이익만을 지나치게 추구할 경우 <button class="blank">공공의 이익</button>과 충돌하여 사회에 혼란을 가져올 수 있다.</p>
+   </div>
+  </div>
+  <div class="videos" data-videos="actors"></div>
+ </div>
+</section>
+
+<section class="slide" data-sec="02" data-title="정치 주체의 역할 – 시민단체·언론·개인" data-page="10">
+ <div class="inner">
+  <h2 class="sec">정치 주체의 역할 <span class="small" style="font-weight:500">시민단체 · 언론 · 개인</span></h2>
+  <div class="grid3" style="font-size:.88em">
+   <div class="card">
+    <span class="tag gr">시민단체</span> <button class="btn or reveal-all" style="font-size:.8em">빈칸 모두 보기</button>
+    <img src="img/10/civic.jpg" alt="에너지 절약 운동을 하는 시민단체" style="margin:10px auto;max-height:210px">
+    <p>시민단체는 <button class="blank">공익</button>을 실현하고자 시민들이 <button class="blank">자발적</button>으로 만든 단체로 사회 모든 분야에서 활동한다. 시민들의 정치 참여를 유도하고 여론을 형성하며, 사회문제를 해결하기 위한 대안을 제시한다. 또한 국가기관이 하는 일을 <button class="blank">감시하고 비판</button>하는 역할을 한다.</p>
+   </div>
+   <div class="card">
+    <span class="tag pu">언론</span>
+    <img src="img/10/news.jpg" alt="뉴스 촬영" style="margin:10px auto;max-height:210px">
+    <p>언론은 신문이나 텔레비전, 인터넷 등으로 정치과정에 관한 정보를 제공하고, 정책에 대한 해설과 의견을 제시하는 등 다른 정치 주체의 활동을 감시하고 비판한다. <button class="blank">여론</button>을 형성하는 데 주도적인 역할을 하기 때문에 시민이 올바른 시각을 가지고 정책을 판단할 수 있도록 <button class="blank">공정하고 객관적인</button> 보도를 해야 한다.</p>
+   </div>
+   <div class="card">
+    <span class="tag or">개인</span>
+    <img src="img/10/voter.jpg" alt="선거에 참여하는 개인" style="margin:10px auto;max-height:210px">
+    <p>개인은 다양한 방법으로 정치 활동에 참여한다. 대표적으로는 <button class="blank">선거나 투표</button>로 정치적인 영향력을 행사한다. 관련 행정 기관에 <button class="blank">청원</button>을 하거나 <button class="blank">민원</button>을 제기하고, 언론사와 사회 관계망 서비스(SNS)에 자신의 의견을 표현한다. 또한 서명 운동이나 집회 등에 참여하기도 한다.</p>
+   </div>
+  </div>
+  <h3 style="margin:2px 0 12px">어떤 정치 주체일까? <button class="btn or show-all-ans" style="font-size:.7em">정답 모두 보기</button></h3>
+  <div class="grid3">
+   <div class="card match" data-answer="이익 집단" style="padding:16px">
+    <p style="margin-top:0">“이해관계를 같이하는 사람들이 <b>자신의 특수한 이익</b>을 실현하고자 만들었어요.”</p>
+    <div class="choices"><button class="choice">정당</button><button class="choice">이익 집단</button><button class="choice">시민단체</button><button class="choice">언론</button></div>
+    <div class="feedback" data-ok="정답! 이익 집단은 특수한 이익을 추구해요."></div>
+   </div>
+   <div class="card match" data-answer="시민단체" style="padding:16px">
+    <p style="margin-top:0">“<b>공익</b>을 실현하고자 시민들이 자발적으로 만들었어요.”</p>
+    <div class="choices"><button class="choice">정당</button><button class="choice">이익 집단</button><button class="choice">시민단체</button><button class="choice">언론</button></div>
+    <div class="feedback" data-ok="정답! 시민단체는 공익을 추구해요."></div>
+   </div>
+   <div class="card match" data-answer="정당" style="padding:16px">
+    <p style="margin-top:0">“국민의 의견을 수렴해 여론을 집약하고, 선거에 <b>후보자를 추천</b>해요.”</p>
+    <div class="choices"><button class="choice">정당</button><button class="choice">이익 집단</button><button class="choice">시민단체</button><button class="choice">언론</button></div>
+    <div class="feedback" data-ok="정답! 정당은 정치권력 획득을 목표로 해요."></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" data-sec="02" data-title="두루두루 읽기 – 다른 나라 정치 주체들의 활동" data-page="10">
+ <div class="inner">
+  <h2 class="sec"><span class="tag gr" style="font-size:.6em">두루두루 읽기</span>다른 나라 정치 주체들의 활동</h2>
+  <div class="row">
+   <div class="card" style="background:#eef7ea;flex:1.1">
+    <p style="margin-top:0">네덜란드 암스테르담의 스키폴 공항 주변에 사는 <span class="hl" id="hl31">지역 주민들</span>은 소음과 공해로 피해를 입었다. 지역 주민들과 <span class="hl" id="hl32">시민단체</span>는 지속적으로 공항과 <span class="hl" id="hl33">정부</span>에 문제 해결을 요청하였다. 그 결과 2025년부터 스키폴 공항은 개인 제트기와 소형 비즈니스 비행기의 활주로 사용을 금지하였고, 야간 비행도 중단하였다.</p>
+    <p class="small" style="text-align:right;margin:0">- 그린피스, 2023</p>
+   </div>
+   <div class="card">
+    <p style="margin-top:0">다양한 정치 주체들의 정치 참여 활동은 우리나라뿐만 아니라 다른 나라에서도 이루어지고 있다. 어느 사회에서나 정치 주체는 자신의 이익과 가치를 실현하고자 의견을 표출하고 다양한 방법으로 정치 활동에 참여한다. 이를 통해 결정된 정책은 사회에 큰 영향을 미친다.</p>
+   </div>
+  </div>
+  <div class="card" style="background:var(--orange-soft)">
+   <span class="tag or">해 보자</span> 다른 나라 사례에서 나타난 정치 주체들을 찾아 ○표를 해 보자. <span class="small">(해당하는 것을 모두 고르세요)</span>
+   <div class="multi" data-answers="지역 주민(개인),시민단체,정부(국가기관)">
+    <div class="choices"><button class="choice">지역 주민(개인)</button><button class="choice">정당</button><button class="choice">시민단체</button><button class="choice">언론</button><button class="choice">정부(국가기관)</button></div>
+    <div class="choices"><button class="btn checkmulti">정답 확인</button><button class="btn" data-hls="hl31,hl32,hl33">글에서 찾기</button></div>
+    <div class="feedback" data-ok="정답! 지역 주민과 시민단체가 문제 해결을 요청하였고, 정부(국가기관)와 공항이 이를 받아들여 정책이 바뀌었어요."></div>
+   </div>
+  </div>
+  <div class="card" style="background:var(--blue-soft)">
+   <b>💬 생각 나누기</b> 우리나라에서 지역 주민이나 시민단체의 요구로 정책이 바뀐 사례를 알고 있나요?
+   <div class="choices"><button class="btn" data-pick>🎲 발표자 뽑기</button></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" data-sec="02" data-title="2 정치과정이란 무엇일까? – 의미와 단계" data-page="11">
+ <div class="inner">
+  <h2 class="sec"><span class="num">2</span>정치과정이란 무엇일까?</h2>
+  <div class="goal"><b>학습 목표</b> 정치과정의 의미를 이해하고 정치과정의 단계를 설명할 수 있다.</div>
+  <div class="row">
+   <div style="flex:1.7">
+    <div class="card">
+     <button class="btn or reveal-all">빈칸 모두 보기</button>
+     <p><span class="sub">정치과정의 의미</span>오늘날 사회는 개인과 집단이 추구하는 가치가 다양하고 이해관계도 복잡하다. 여러 정치 주체는 다양한 가치와 이익을 표출하며 실현하려고 노력한다. 이 과정에서 정치 주체 간에 갈등과 대립이 생기기도 하는데 사회의 안정을 위해 이를 잘 해결해야 한다.</p>
+     <p>이와 같이 <span class="hl" id="hl41">정치 주체의 다양한 요구를 수렴하고 갈등을 조정하여 민주적이고 합리적인 절차에 따라 정책을 결정·집행하는 과정</span>을 <button class="blank">정치과정</button>이라고 한다. 정치과정을 통해 다양한 가치와 이익이 조정되면서 <button class="blank">사회 통합</button>과 발전을 이룰 수 있다.</p>
+    </div>
+   </div>
+   <div>
+    <div class="card" style="background:var(--orange-soft)">
+     <span class="tag or">찾아보자</span>
+     <p style="margin-top:8px">정치과정의 <b>의미</b>를 찾아 밑줄을 그어 보자.</p>
+     <button class="btn or" data-hl="hl41">정답 밑줄 보기</button>
+    </div>
+   </div>
+  </div>
+  <div class="card">
+   <h3 style="margin-bottom:8px">정치과정의 단계 <span class="small">(빈칸을 눌러 각 단계의 정치 주체를 확인해 보세요)</span> <button class="btn" data-page-open="12" style="font-size:.6em">📄 191쪽 보기</button></h3>
+   <div class="stages">
+    <div class="stg"><b style="background:#a7b84a">다양한 이익 표출</b><div><button class="blank">개인, 이익 집단, 시민단체</button></div></div><span class="arr">➜</span>
+    <div class="stg"><b style="background:#6bbf73">이익 집약</b><div><button class="blank">언론, 정당 등</button></div></div><span class="arr">➜</span>
+    <div class="stg"><b style="background:#3ea88a">정책 결정</b><div><button class="blank">국회, 정부</button></div></div><span class="arr">➜</span>
+    <div class="stg"><b style="background:#2f9ea6">정책 집행</b><div><button class="blank">정부</button></div></div><span class="arr">➜</span>
+    <div class="stg"><b style="background:#2f7fc0">정책 평가</b><div><button class="blank">국민</button></div></div>
+   </div>
+   <div class="feedbk"><span>↺ 환류(피드백)</span></div>
+   <p style="margin:24px 0 0">위 그림은 정치과정의 단계를 나타낸 것이다. 개인이나 집단이 다양한 가치와 이익을 표출하면 언론과 정당은 이를 <button class="blank">집약</button>한다. 국회와 정부는 집약된 이익을 바탕으로 정책을 수립하고 결정하며, 정부는 결정된 정책을 집행한다. 국민은 정책을 평가하고 수정을 요구하기도 하는데 그 평가는 다시 정치과정에 반영된다. <span class="small">(✱ 집약: 한데 모아서 요약함)</span></p>
+  </div>
+  <div class="videos" data-videos="pprocess"></div>
+ </div>
+</section>
+
+<section class="slide" data-sec="02" data-title="활동해 보자 – 정치과정의 단계 알아보기 ①" data-page="11">
+ <div class="inner">
+  <h2 class="sec"><span class="tag or" style="font-size:.6em">활동해 보자</span>정치과정의 단계 알아보기 <span class="tag bl" style="font-size:.45em">비판적 사고력 · 문제 해결력 및 의사 결정력</span></h2>
+  <p style="margin:-6px 0 12px">🚸 다음은 <b>어린이 보호 구역</b>과 관련하여 여러 정치 주체가 정치과정에 참여한 사례들이다. <span class="small">- 도로 교통 공단 공식 블로그, 2022</span></p>
+  <div class="q" style="margin:0 0 10px"><span class="n">1</span><div><b>자료 1~5</b>에 나타난 정치 주체를 찾아보자. <button class="btn or show-all-ans" style="font-size:.7em">정답 모두 보기</button></div></div>
+  <div class="grid3" style="font-size:.85em">
+   <div class="card match" data-answer="정부" style="padding:16px">
+    <p style="margin-top:0"><span class="tag pu">자료 1</span> 정부는 경찰청에 협조를 요청하여 등하교 시간대에 어린이 보호 구역의 주정차 위반 차량을 집중 단속하기로 하였다.</p>
+    <div class="choices"><button class="choice">정부</button><button class="choice">국회</button><button class="choice">학부모와 시민단체</button><button class="choice">방송사(언론)</button><button class="choice">주민(개인)</button></div>
+    <div class="feedback" data-ok="정답! 국가기관인 정부"></div>
+   </div>
+   <div class="card match" data-answer="국회" style="padding:16px">
+    <p style="margin-top:0"><span class="tag pu">자료 2</span> 국회는 주정차 금지 장소에 어린이 보호 구역을 포함한다는 내용을 담은 「도로 교통법」 개정안을 통과시켰다.</p>
+    <div class="choices"><button class="choice">정부</button><button class="choice">국회</button><button class="choice">학부모와 시민단체</button><button class="choice">방송사(언론)</button><button class="choice">주민(개인)</button></div>
+    <div class="feedback" data-ok="정답! 국가기관인 국회"></div>
+   </div>
+   <div class="card match" data-answer="학부모와 시민단체" style="padding:16px">
+    <p style="margin-top:0"><span class="tag pu">자료 3</span> 학부모와 시민단체들은 불법 주정차로 운전자와 아이들의 시야가 가려져 발생하는 어린이 교통사고를 예방할 수 있는 방안을 마련해 달라고 요구하였다.</p>
+    <div class="choices"><button class="choice">정부</button><button class="choice">국회</button><button class="choice">학부모와 시민단체</button><button class="choice">방송사(언론)</button><button class="choice">주민(개인)</button></div>
+    <div class="feedback" data-ok="정답! 개인(학부모)과 시민단체"></div>
+   </div>
+   <div class="card match" data-answer="방송사(언론)" style="padding:16px">
+    <p style="margin-top:0"><span class="tag pu">자료 4</span> ○○ 방송사는 어린이 보행자에 대한 안전 상황을 점검하는 방송을 기획하고, 어린이 보호 구역의 불법 주정차 현황을 자세히 취재해 보도하였다.</p>
+    <div class="choices"><button class="choice">정부</button><button class="choice">국회</button><button class="choice">학부모와 시민단체</button><button class="choice">방송사(언론)</button><button class="choice">주민(개인)</button></div>
+    <div class="feedback" data-ok="정답! 언론"></div>
+   </div>
+   <div class="card match" data-answer="주민(개인)" style="padding:16px">
+    <p style="margin-top:0"><span class="tag pu">자료 5</span> 법 시행 이후 통학 거리가 멀거나 부모의 도움이 필요한 아이들의 차량도 주정차가 금지되어 불편하다는 민원이 발생하고 있다.</p>
+    <div class="choices"><button class="choice">정부</button><button class="choice">국회</button><button class="choice">학부모와 시민단체</button><button class="choice">방송사(언론)</button><button class="choice">주민(개인)</button></div>
+    <div class="feedback" data-ok="정답! 민원을 제기한 주민(개인, 국민)"></div>
+   </div>
+   <div class="card" style="padding:16px;background:var(--blue-soft);font-size:.95em">
+    <b>💡 힌트</b><br>각 자료에서 <b>누가</b> 행동하였는지 주어를 찾아보세요. 국회·정부는 <b class="kw">국가기관</b>, 방송사는 <b class="kw">언론</b>, 학부모나 민원을 낸 주민은 <b class="kw">개인</b>이에요.
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" data-sec="02" data-title="활동해 보자 – 정치과정의 단계 알아보기 ②" data-page="12">
+ <div class="inner">
+  <h2 class="sec"><span class="tag or" style="font-size:.6em">활동해 보자</span>정치과정의 단계 알아보기 ②</h2>
+  <div class="q" style="margin:0 0 10px"><span class="n">2</span><div><b>자료 1~4</b>를 살펴보고, 정치과정 단계에 맞게 순서대로 나열해 보자. <span class="small">(카드를 순서대로 누르세요. 자료 5는 마지막 단계예요.)</span></div></div>
+  <div class="seq card" data-answer="d3,d4,d2,d1" data-tail="자료 5">
+   <div class="sitems grid4">
+    <button class="sitem" data-k="d1" data-l="자료 1"><span class="badge">?</span><span class="st">자료 1</span><span class="sd" style="font-size:.8em">정부가 경찰청에 협조를 요청하여 어린이 보호 구역의 주정차 위반 차량을 집중 단속하기로 하였다.</span></button>
+    <button class="sitem" data-k="d2" data-l="자료 2"><span class="badge">?</span><span class="st">자료 2</span><span class="sd" style="font-size:.8em">국회가 어린이 보호 구역을 주정차 금지 장소에 포함하는 「도로 교통법」 개정안을 통과시켰다.</span></button>
+    <button class="sitem" data-k="d3" data-l="자료 3"><span class="badge">?</span><span class="st">자료 3</span><span class="sd" style="font-size:.8em">학부모와 시민단체들이 어린이 교통사고를 예방할 수 있는 방안을 마련해 달라고 요구하였다.</span></button>
+    <button class="sitem" data-k="d4" data-l="자료 4"><span class="badge">?</span><span class="st">자료 4</span><span class="sd" style="font-size:.8em">방송사가 어린이 보호 구역의 불법 주정차 현황을 자세히 취재해 보도하였다.</span></button>
+   </div>
+   <div class="sline"></div>
+   <div class="choices"><button class="btn or scheck">정답 확인</button><button class="btn sans">정답 보기</button><button class="btn sreset">↺ 다시 하기</button></div>
+   <div class="feedback" data-ok="정답! 자료 3(다양한 이익 표출) → 자료 4(이익 집약) → 자료 2(정책 결정) → 자료 1(정책 집행) → 자료 5(정책 평가)"></div>
+  </div>
+  <div class="card">
+   <div class="q" style="margin-top:0"><span class="n">3</span><div>각 단계에서 정치 주체들이 어떤 역할을 하였는지 친구들과 이야기해 보자.
+    <p class="small" style="margin:6px 0 0">🌐 <b>도움말</b> 정치 주체들이 운영하는 누리집, 뉴스 기사 등에서 정치 주체들의 역할을 살펴볼 수 있다.</p>
+    <div class="choices"><button class="btn" data-toggle="ans22">예시 답안</button><button class="btn gr" data-timer="300">⏱ 모둠 토의 5분</button><button class="btn" data-pick>🎲 발표자 뽑기</button></div>
+    <div class="answer" id="ans22">• <b>이익 표출</b>: 학부모와 시민단체가 어린이 교통사고 예방 방안을 요구하였다.<br>• <b>이익 집약</b>: 방송사(언론)가 불법 주정차 현황을 보도하여 여론을 모았다.<br>• <b>정책 결정</b>: 국회가 「도로 교통법」 개정안을 통과시켰다.<br>• <b>정책 집행</b>: 정부가 경찰청과 함께 주정차 위반 차량을 단속하였다.<br>• <b>정책 평가</b>: 주민들이 불편하다는 민원을 제기하였고, 이는 다시 정치과정에 반영된다(환류).</div>
+   </div></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" data-sec="02" data-title="02 스스로 확인하기" data-page="12">
+ <div class="inner">
+  <h2 class="sec"><span class="tag gr" style="font-size:.6em">스스로 확인하기</span> 정치 주체의 역할과 정치과정</h2>
+  <div class="card">
+   <div class="q" style="margin-top:0"><span class="n">1</span><div>다음 내용을 읽고 맞으면 ○표, 틀리면 ×표를 해 보자.</div></div>
+   <div class="oxlist" data-set="2"></div>
+  </div>
+  <div class="card termbox">
+   <div class="q" style="margin-top:0"><span class="n">2</span><div>다음에서 설명할 수 있는 용어에 V표를 해 보고, 그 가운데 하나를 골라 정치 주체로서 그 역할을 써 보자.</div></div>
+   <div class="check">
+    <button data-m="선거나 투표로 정치적인 영향력을 행사하고, 청원·민원 제기, 의견 표현, 서명 운동이나 집회 참여 등으로 정치 활동에 참여한다.">개인</button>
+    <button data-m="정치과정에 관한 정보를 제공하고 정책에 대한 해설과 의견을 제시하며, 다른 정치 주체의 활동을 감시하고 비판한다. 여론 형성에 주도적인 역할을 한다.">언론</button>
+    <button data-m="국민의 다양한 의견과 요구를 수렴하여 여론을 집약하고 이를 법 제정이나 정책에 반영하고자 노력한다.">정당</button>
+    <button data-m="공식적으로 정책 결정에 참여한다. 국회는 법률을 제정·개정 및 폐지하고, 정부는 정책을 만들고 집행하며, 법원은 재판으로 분쟁을 해결한다.">국가기관</button>
+    <button data-m="공익을 실현하고자 시민들이 자발적으로 만든 단체로, 시민의 정치 참여를 유도하고 여론을 형성하며 국가기관이 하는 일을 감시하고 비판한다.">시민단체</button>
+    <button data-m="이해관계를 같이하는 사람들이 국회나 정부에 압력을 행사하여 자신의 특수한 이익을 실현하고자 만든 단체이다.">이익 집단</button>
+   </div>
+   <div class="writebox">✏️ 용어를 하나 골라 역할을 말하거나 펜으로 써 보세요.</div>
+   <button class="btn termShow" style="margin-top:10px">고른 용어 역할 확인</button>
+   <div class="answer termAns"></div>
+  </div>
+  <div class="videos" data-videos="song2"></div>
+ </div>
+</section>
+
+<!-- ===================== 03 지방 자치와 시민 참여 ===================== -->
+<section class="slide" data-sec="03" data-title="연결! 일상으로 – 지역마다 공공 자전거의 이름이 다르대요" data-page="13">
+ <div class="inner">
+  <h2 class="sec"><span class="num">03</span>지방 자치와 시민 참여 <span class="tag or">연결! 일상으로</span></h2>
+  <div class="row">
+   <div style="flex:.75"><div class="card imgcard"><img src="img/10/comic3.jpg" alt="지역마다 공공 자전거의 이름이 다르대요 만화" style="max-height:640px"></div></div>
+   <div>
+    <div class="card">
+     <h3 style="margin-bottom:8px">지역마다 공공 자전거의 이름이 다르대요</h3>
+     <div class="q"><span class="n">1</span><div>만화 속 지역과 공공 자전거의 이름을 연결하고, 내가 알고 있는 지역 공공 자전거의 이름을 써 보자.</div></div>
+     <div class="match" data-answer="따릉이" style="padding:6px 0;border-bottom:2px dashed var(--line)"><b>서울특별시</b><div class="choices" style="display:inline-flex;margin:0 0 0 12px"><button class="choice">따릉이</button><button class="choice">타슈</button><button class="choice">타랑께</button></div><div class="feedback" data-ok="정답!"></div></div>
+     <div class="match" data-answer="타슈" style="padding:6px 0;border-bottom:2px dashed var(--line)"><b>대전광역시</b><div class="choices" style="display:inline-flex;margin:0 0 0 12px"><button class="choice">따릉이</button><button class="choice">타슈</button><button class="choice">타랑께</button></div><div class="feedback" data-ok="정답!"></div></div>
+     <div class="match" data-answer="타랑께" style="padding:6px 0"><b>광주광역시</b><div class="choices" style="display:inline-flex;margin:0 0 0 12px"><button class="choice">따릉이</button><button class="choice">타슈</button><button class="choice">타랑께</button></div><div class="feedback" data-ok="정답!"></div></div>
+     <table class="form" style="margin-top:6px"><tr><th style="width:40%;text-align:center">우리 지역</th><th style="text-align:center">자전거 이름</th></tr><tr><td style="height:56px"></td><td></td></tr></table>
+     <div class="q" style="margin-top:16px"><span class="n">2</span><div>지역마다 공공 자전거의 이름이 다른 까닭을 써 보자.
+      <div class="writebox" style="min-height:70px">✏️ 펜 도구로 써 보세요.</div>
+      <div class="choices"><button class="btn" data-toggle="ans31">예시 답안</button><button class="btn" data-pick>🎲 발표자 뽑기</button></div>
+      <div class="answer" id="ans31">각 지역의 <b>지방 자치 단체</b>가 지역의 특성과 주민의 의견을 반영하여 <b>스스로</b> 공공 자전거 정책을 만들고 운영하기 때문이다. (예: 지역 사투리를 살린 이름 ‘타슈’, ‘타랑께’)</div>
+     </div></div>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" data-sec="03" data-title="1 지방 자치는 왜 중요할까? – 의미와 중요성" data-page="14">
+ <div class="inner">
+  <h2 class="sec"><span class="num">1</span>지방 자치는 왜 중요할까?</h2>
+  <div class="goal"><b>학습 목표</b> 민주주의 발전을 위한 지방 자치의 중요성을 설명할 수 있다.</div>
+  <div class="row">
+   <div style="flex:1.6">
+    <div class="card">
+     <button class="btn or reveal-all">빈칸 모두 보기</button>
+     <p><span class="sub">지방 자치의 의미와 중요성</span>일정한 지역에 사는 주민들이 그 지역의 일을 스스로 처리하는 것을 <button class="blank">지방 자치</button>라고 한다. 우리나라에서는 지역 주민이 지방 자치 단체를 구성하여 자기 지역의 일을 자율적으로 처리할 수 있도록 <button class="blank">지방 자치 제도</button>를 시행하고 있다.</p>
+     <p>지방 자치 제도는 주민이 주체가 되어 지역의 문제를 해결하면서 민주주의를 배우고 실천할 수 있다고 하여 ‘<span class="hl" id="hl51">민주주의의 학교</span>’라고 불린다. 또한 지역 주민의 자발적인 정치 참여로 민주주의의 기초를 다지고 발전시킬 수 있다는 점에서 ‘<span class="hl" id="hl52">풀뿌리 민주주의</span>’라고도 불린다.</p>
+     <p><span class="sub">우리나라의 지방 자치 제도</span>우리나라의 지방 자치 단체는 특별시, 광역시, 도, 특별자치도, 특별자치시에 해당하는 <button class="blank">광역 자치 단체</button>와 시, 군, 구에 해당하는 <button class="blank">기초 자치 단체</button>로 구분한다. 그리고 각 단체는 의결 기관인 <button class="blank">지방 의회</button>와 집행 기관인 <button class="blank">지방 자치 단체장</button>으로 구성된다.</p>
+    </div>
+   </div>
+   <div>
+    <div class="card" style="background:var(--orange-soft)">
+     <span class="tag or">찾아보자</span>
+     <p style="margin-top:8px">지방 자치 제도를 부르는 <b>여러 명칭</b>을 찾아 ○표를 해 보자.</p>
+     <button class="btn or" data-hls="hl51,hl52">정답 표시 보기</button>
+    </div>
+    <div class="grid2" style="gap:12px">
+     <button class="flip" style="--h:150px"><div class="in"><div class="f"><span class="t" style="font-size:1em">민주주의의 학교</span><span class="hint">왜 그렇게 부를까?</span></div><div class="b">주민이 주체가 되어 지역의 문제를 해결하면서 민주주의를 <b>배우고 실천</b>할 수 있어서</div></div></button>
+     <button class="flip" style="--h:150px"><div class="in"><div class="f"><span class="t" style="font-size:1em">풀뿌리 민주주의</span><span class="hint">왜 그렇게 부를까?</span></div><div class="b">주민의 자발적인 정치 참여로 민주주의의 <b>기초</b>를 다지고 발전시킬 수 있어서</div></div></button>
+    </div>
+   </div>
+  </div>
+  <div class="card">
+   <h3 style="margin-bottom:12px">우리나라 지방 자치 단체의 구성 <span class="small">(빈칸을 눌러 보세요)</span></h3>
+   <div style="text-align:center;margin-bottom:10px"><span class="tag pu" style="font-size:.9em;padding:6px 40px">지방 자치 단체</span></div>
+   <div class="ladg">
+    <div>
+     <div class="h">광역 자치 단체</div>
+     <div class="sub2">특별시, 광역시, 도, 특별자치시, 특별자치도</div>
+     <div class="two"><div><small>의결 기관</small><button class="blank">시·도 의회</button></div><div><small>집행 기관</small><button class="blank">시장, 도지사</button></div></div>
+    </div>
+    <div>
+     <div class="h">기초 자치 단체</div>
+     <div class="sub2">시, 군, 구</div>
+     <div class="two"><div><small>의결 기관</small><button class="blank">시·군·구 의회</button></div><div><small>집행 기관</small><button class="blank">시장, 군수, 구청장</button></div></div>
+    </div>
+   </div>
+   <div class="vote-up">↑ 선거 ↑ 선거 ↑ 선거 ↑ 선거<span>지역 주민</span></div>
+  </div>
+  <div class="videos" data-videos="local"></div>
+ </div>
+</section>
+
+<section class="slide" data-sec="03" data-title="지방 의회와 지방 자치 단체장의 역할" data-page="14">
+ <div class="inner">
+  <h2 class="sec">지방 의회와 지방 자치 단체장의 역할</h2>
+  <div class="grid2">
+   <div class="card" style="border-top:10px solid var(--blue)">
+    <button class="btn or reveal-all">빈칸 모두 보기</button>
+    <h3 style="color:var(--blue)">🏛️ 지방 의회 <span class="small">(의결 기관)</span></h3>
+    <p style="margin-top:10px">지방 의회는 지역의 일을 논의하여 지역 실정에 맞는 <button class="blank">조례</button>를 제정·개정하거나 폐지한다. 또한 지방 자치 단체가 사용할 <button class="blank">예산</button>을 심의·의결하고 지방 자치 단체의 행정 사무를 <button class="blank">감사</button>하는 역할도 한다.</p>
+    <p class="small" style="margin-bottom:0"><b>✱ 조례</b> 지방의 사무를 운영하기 위하여 각 지방 의회가 제정하는 법을 말한다.</p>
+   </div>
+   <div class="card" style="border-top:10px solid var(--orange)">
+    <h3 style="color:var(--orange)">🧑‍💼 지방 자치 단체장 <span class="small">(집행 기관)</span></h3>
+    <p style="margin-top:10px">지방 자치 단체를 대표하는 지방 자치 단체장은 지역의 각종 <button class="blank">행정 사무</button>를 처리하며 지방 의회가 결정한 조례를 실행하는 데 필요한 <button class="blank">규칙</button>을 만들고, 예산을 <button class="blank">집행</button>한다.</p>
+   </div>
+  </div>
+  <h3 style="margin:0 0 12px">누가 하는 일일까? <button class="btn or show-all-ans" style="font-size:.7em">정답 모두 보기</button></h3>
+  <div class="grid3">
+   <div class="card match" data-answer="지방 의회" style="padding:16px"><p style="margin-top:0">📜 지역 실정에 맞는 <b>조례</b>를 제정한다.</p><div class="choices"><button class="choice">지방 의회</button><button class="choice">지방 자치 단체장</button></div><div class="feedback" data-ok="정답!"></div></div>
+   <div class="card match" data-answer="지방 의회" style="padding:16px"><p style="margin-top:0">💰 지방 자치 단체가 사용할 <b>예산을 심의·의결</b>한다.</p><div class="choices"><button class="choice">지방 의회</button><button class="choice">지방 자치 단체장</button></div><div class="feedback" data-ok="정답!"></div></div>
+   <div class="card match" data-answer="지방 의회" style="padding:16px"><p style="margin-top:0">🔍 지방 자치 단체의 <b>행정 사무를 감사</b>한다.</p><div class="choices"><button class="choice">지방 의회</button><button class="choice">지방 자치 단체장</button></div><div class="feedback" data-ok="정답!"></div></div>
+   <div class="card match" data-answer="지방 자치 단체장" style="padding:16px"><p style="margin-top:0">📋 조례를 실행하는 데 필요한 <b>규칙</b>을 만든다.</p><div class="choices"><button class="choice">지방 의회</button><button class="choice">지방 자치 단체장</button></div><div class="feedback" data-ok="정답!"></div></div>
+   <div class="card match" data-answer="지방 자치 단체장" style="padding:16px"><p style="margin-top:0">🏗️ 정해진 <b>예산을 집행</b>한다.</p><div class="choices"><button class="choice">지방 의회</button><button class="choice">지방 자치 단체장</button></div><div class="feedback" data-ok="정답!"></div></div>
+   <div class="card match" data-answer="지방 자치 단체장" style="padding:16px"><p style="margin-top:0">🏢 지방 자치 단체를 <b>대표</b>하고 각종 행정 사무를 처리한다.</p><div class="choices"><button class="choice">지방 의회</button><button class="choice">지방 자치 단체장</button></div><div class="feedback" data-ok="정답!"></div></div>
+  </div>
+  <div class="videos" data-videos="council"></div>
+ </div>
+</section>
+
+<section class="slide" data-sec="03" data-title="지방 자치 단체의 창의적인 정책" data-page="14">
+ <div class="inner">
+  <h2 class="sec">지방 자치 단체의 창의적인 정책</h2>
+  <div class="row" style="align-items:stretch">
+   <div class="card" style="flex:1.2;display:flex;flex-direction:column;justify-content:center">
+    <img src="img/10/bs.jpg" alt="전라남도 보성군의 특산물 캐릭터" style="max-height:340px;margin:0 auto">
+    <p style="margin-bottom:0"><b class="kw">전라남도 보성군의 특산물 캐릭터</b><br>지역 특산물인 꼬막, 녹차, 키위를 활용하여 만든 캐릭터 ‘BS삼총사’이다. 이 캐릭터들은 <b>지역 경제 활성화</b>와 <b>지역 홍보</b>에 도움을 주고 있다.</p>
+   </div>
+   <div class="card" style="flex:1;display:flex;gap:18px;align-items:center">
+    <img src="img/10/pole.jpg" alt="서울특별시 구로구의 스마트폴" style="max-height:520px;width:auto;flex:none;max-width:55%">
+    <p style="margin:0"><b class="kw">서울특별시 구로구의 스마트폴</b><br>스마트 통합 안전 시스템으로 하나의 기둥에 범죄 예방, 교통안전, 근거리 무선망(Wi-Fi) 등의 기능을 통합하였다.</p>
+   </div>
+  </div>
+  <div class="card" style="background:var(--blue-soft)">
+   <b>💬 생각 나누기</b> 이러한 정책을 각 지역이 스스로 만들 수 있는 까닭은 무엇일까? 우리 지역의 창의적인 정책에는 무엇이 있을까?
+   <div class="choices"><button class="btn" data-toggle="ans32">예시 답안</button><button class="btn" data-pick>🎲 발표자 뽑기</button></div>
+   <div class="answer" id="ans32">지방 자치 제도에 따라 지역 주민이 지방 자치 단체를 구성하여 자기 지역의 일을 <b>자율적으로</b> 처리할 수 있기 때문이다. 그래서 지역의 특성과 주민의 요구에 맞는 정책을 만들 수 있다.</div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" data-sec="03" data-title="2 지역사회의 문제를 해결하기 위해 시민은 어떻게 참여할까?" data-page="15">
+ <div class="inner">
+  <h2 class="sec"><span class="num">2</span>지역사회의 문제를 해결하기 위해 시민은 어떻게 참여할까?</h2>
+  <div class="goal"><b>학습 목표</b> 지역사회의 문제를 해결하기 위한 시민 참여 활동을 계획하고 실천할 수 있다.</div>
+  <div class="row">
+   <div style="flex:1.6">
+    <div class="card">
+     <button class="btn or reveal-all">빈칸 모두 보기</button>
+     <p>지역 주민으로서 시민이 지역사회의 문제 해결 과정에 참여하는 방법은 다양하다. 가장 기본적인 방법은 <button class="blank">지방 선거</button>에 참여하여 주민을 대표할 지방 자치 단체장과 지방 의회 의원을 선출하는 것이다. 또한 지역사회의 중요한 사항이나 정책을 주민의 투표로 직접 결정하는 <button class="blank">주민 투표제</button>, 지방 자치 단체장과 지방 의회 의원(비례 대표 지방 의회 의원은 제외) 및 교육감의 해임 여부를 투표로 결정하는 <button class="blank">주민 소환제</button>, 지역 행정에 관한 요구 사항을 문서로 직접 제출하는 <button class="blank">주민 청원제</button>, 지방 자치 단체의 예산 편성 과정에 주민이 직접 참여하는 <button class="blank">주민 참여 예산제</button> 등의 공식적인 방법으로 지방 정치과정에 참여할 수 있다. 이 밖에도 집회, 서명, 공청회에 참여하여 자신의 의견을 표현하고 여론을 형성할 수 있다.</p>
+     <p>지방 자치 제도의 발전은 시민의 <button class="blank">적극적인 관심과 참여</button>에 달려 있다. 지역 주민으로서 시민은 지역의 문제 해결과 지역 발전에 관심을 갖고 자발적으로 참여하려는 자세를 지녀야 한다.</p>
+    </div>
+   </div>
+   <div>
+    <div class="card" style="padding:18px">
+     <h3 style="margin-bottom:10px">공식적인 참여 방법 <span class="small">(눌러 보기)</span></h3>
+     <div style="display:grid;gap:10px">
+      <button class="flip" style="--h:86px"><div class="in"><div class="f"><span class="t" style="font-size:1.05em">🗳️ 주민 투표제</span></div><div class="b">지역의 중요한 사항이나 정책을 주민의 <b>투표로 직접 결정</b></div></div></button>
+      <button class="flip" style="--h:86px"><div class="in"><div class="f"><span class="t" style="font-size:1.05em">📢 주민 소환제</span></div><div class="b">단체장·지방 의회 의원·교육감의 <b>해임 여부</b>를 투표로 결정</div></div></button>
+      <button class="flip" style="--h:86px"><div class="in"><div class="f"><span class="t" style="font-size:1.05em">📝 주민 청원제</span></div><div class="b">지역 행정에 관한 요구 사항을 <b>문서로 직접 제출</b></div></div></button>
+      <button class="flip" style="--h:86px"><div class="in"><div class="f"><span class="t" style="font-size:1.05em">💰 주민 참여 예산제</span></div><div class="b">지방 자치 단체의 <b>예산 편성 과정</b>에 주민이 직접 참여</div></div></button>
+     </div>
+     <div class="choices"><button class="btn flip-all">카드 모두 뒤집기</button></div>
+    </div>
+    <div class="card" style="font-size:.85em">
+     <span class="tag pu">단원 연결 고리</span>
+     <p style="margin-top:8px">우리나라 민주주의의 발전의 제도적 방안과 시민의 역할을 알아볼 수 있다. <span class="small">(9단원 176쪽)</span></p>
+    </div>
+   </div>
+  </div>
+  <div class="videos" data-videos="partic"></div>
+ </div>
+</section>
+
+<section class="slide" data-sec="03" data-title="두루두루 읽기 – 주민 참여형 생태 놀이터" data-page="15">
+ <div class="inner">
+  <h2 class="sec"><span class="tag gr" style="font-size:.6em">두루두루 읽기</span>주민 참여형 생태 놀이터</h2>
+  <div class="row">
+   <div style="flex:1.25"><div class="card imgcard"><img src="img/10/playground.jpg" alt="주민 참여형 생태 놀이터 그림"></div></div>
+   <div>
+    <div class="card">
+     <p style="margin-top:0">인천광역시 부평구는 지역의 오래된 놀이터를 어린이들이 원하는 공간으로 새롭게 바꾸는 ‘<b class="kw">참여형 생태 놀이터</b>’를 만들고 있다. 놀이터 주변 초등학교 학생들이 선생님과 함께 새롭게 만들어질 놀이터의 주제를 정하고 여러 의견을 내면 지역 주민과 전문가들이 이를 구체화하고 건설 계획을 세운다. 이처럼 아이들을 포함한 지역 주민과 전문가 등이 <b>설계부터 공사까지 모든 과정에 참여</b>한다. 아이들의 상상력을 더하여 새롭게 바뀐 놀이터는 밝은 분위기와 함께 지역사회에도 활기를 불어넣고 있다.</p>
+     <p class="small" style="text-align:right;margin:0">- 『연합뉴스』, 2022. 9. 12.</p>
+    </div>
+    <div class="card" style="background:var(--orange-soft)">
+     <b>💬 이야기해 보자</b> 놀이터를 만드는 과정에 누가, 어떻게 참여하였나요? 이런 방식의 좋은 점은 무엇일까요?
+     <div class="choices"><button class="btn" data-toggle="ans33">예시 답안</button><button class="btn" data-pick>🎲 발표자 뽑기</button></div>
+     <div class="answer" id="ans33">초등학생들은 선생님과 함께 놀이터의 주제를 정하고 의견을 냈고, 지역 주민과 전문가들은 이를 구체화하여 건설 계획을 세웠다. 실제로 이용할 사람들의 의견이 반영되어 주민이 원하는 공간이 만들어지고, 지역사회에도 활기를 불어넣을 수 있다.</div>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" data-sec="03" data-title="활동해 보자 – 다양한 시민 참여 활동 조사하기" data-page="16">
+ <div class="inner">
+  <h2 class="sec"><span class="tag or" style="font-size:.6em">활동해 보자</span>다양한 시민 참여 활동 조사하기 <span class="tag bl" style="font-size:.45em">비판적 사고력 · 의사소통 및 협업 능력</span></h2>
+  <div class="q" style="margin:0 0 10px"><span class="n">1</span><div><b>자료 1~3</b>에서 나타나는 시민 참여 활동을 골라 보자. <button class="btn or show-all-ans" style="font-size:.7em">정답 모두 보기</button></div></div>
+  <div class="grid3" style="font-size:.88em">
+   <div class="card match" data-answer="주민 소환제" style="padding:16px;background:#f3f1ec">
+    <p style="margin-top:0"><span class="tag pu">자료 1</span> ○○시 시장의 주민 소환 투표가 발의되었다. 시장은 ○○시의 쓰지 않고 비어 있는 땅에 주택을 짓겠다는 정부 정책에 적극적으로 임하지 않았다는 주민들의 비판을 받아왔다. 주민 소환 투표권자의 3분의 1 이상이 참여하여 과반수가 찬성하면 시장은 시장직을 상실한다.</p>
+    <p class="small" style="text-align:right">- 『경향신문』, 2021. 6. 8.</p>
+    <div class="choices"><button class="choice">주민 투표제</button><button class="choice">주민 소환제</button><button class="choice">주민 청원제</button><button class="choice">주민 참여 예산제</button></div>
+    <div class="feedback" data-ok="정답! 단체장의 해임 여부를 투표로 결정하는 주민 소환제예요."></div>
+   </div>
+   <div class="card match" data-answer="주민 청원제" style="padding:16px;background:#f3f1ec">
+    <p style="margin-top:0"><span class="tag pu">자료 2</span> △△시는 수도권 광역 급행 철도의 □□역 정차를 요구하는 주민 청원서가 접수됐다고 밝혔다. 1만여 명이 서명한 청원서에는 주민 피해 해결과 편익 증진을 촉구하는 내용이 담겼다. 주민들은 □□역 정차 없이 사업이 강행될 경우 강력한 집단 행동에 나서겠다고 밝혔다.</p>
+    <p class="small" style="text-align:right">- 『매일경제』, 2023. 7. 24.</p>
+    <div class="choices"><button class="choice">주민 투표제</button><button class="choice">주민 소환제</button><button class="choice">주민 청원제</button><button class="choice">주민 참여 예산제</button></div>
+    <div class="feedback" data-ok="정답! 요구 사항을 문서(청원서)로 제출하는 주민 청원제예요. 서명 운동도 함께 이루어졌어요."></div>
+   </div>
+   <div class="card match" data-answer="주민 투표제" style="padding:16px;background:#f3f1ec">
+    <p style="margin-top:0"><span class="tag pu">자료 3</span> 4년 전 ◇◇ 구치소를 세우기 위한 공사를 시작하였지만 구치소가 학교, 주택 단지와 가깝다는 민원과 주민들의 반대 운동으로 공사가 중단되었다. 주민들은 주민 투표를 하였고, 주민 투표 결과 현재 장소에 대한 찬성표가 높게 나와 공사를 다시 시작한다.</p>
+    <p class="small" style="text-align:right">- 『TV조선』, 2023. 2. 13.</p>
+    <div class="choices"><button class="choice">주민 투표제</button><button class="choice">주민 소환제</button><button class="choice">주민 청원제</button><button class="choice">주민 참여 예산제</button></div>
+    <div class="feedback" data-ok="정답! 지역의 중요한 사항을 주민 투표로 직접 결정하는 주민 투표제예요."></div>
+   </div>
+  </div>
+  <div class="card">
+   <div class="q" style="margin-top:0"><span class="n">2</span><div>1의 방법 외에 시민이 참여하는 다양한 활동을 조사해 보고, 자신이 참여하고 싶은 활동과 그 까닭을 써 보자.
+    <div class="writebox" style="min-height:70px">✏️ 펜 도구로 써 보세요.</div>
+    <div class="choices"><button class="btn" data-toggle="ans34">예시 답안</button><button class="btn gr" data-timer="300">⏱ 조사하기 5분</button><button class="btn" data-pick>🎲 발표자 뽑기</button></div>
+    <div class="answer" id="ans34">• 다양한 활동: 주민 참여 예산제, 공청회 참여, 서명 운동, 지방 의회 방청, 청소년 참여 위원회 활동, 지방 자치 단체 누리집에 정책 제안하기 등<br>• 참여하고 싶은 활동: <b>주민 참여 예산제</b> – 우리 동네에 필요한 청소년 시설이나 안전시설을 만드는 데 예산이 쓰이도록 직접 의견을 낼 수 있기 때문이다.</div>
+   </div></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" data-sec="03" data-title="03 스스로 확인하기" data-page="16">
+ <div class="inner">
+  <h2 class="sec"><span class="tag gr" style="font-size:.6em">스스로 확인하기</span> 지방 자치와 시민 참여</h2>
+  <div class="card">
+   <div class="q" style="margin-top:0"><span class="n">1</span><div>다음 내용을 읽고 맞으면 ○표, 틀리면 ×표를 해 보자.</div></div>
+   <div class="oxlist" data-set="3"></div>
+  </div>
+  <div class="card match" data-answer="도윤">
+   <div class="q" style="margin-top:0"><span class="n">2</span><div>다음 대화에서 누구의 내용이 옳은지 V표를 해 보고, 그 까닭을 설명해 보자.</div></div>
+   <div class="row" style="align-items:center">
+    <img src="img/10/doyun.jpg" alt="도윤과 지안의 대화" style="flex:none;width:520px;border-radius:12px">
+    <div>
+     <div class="choices"><button class="choice">도윤</button><button class="choice">지안</button></div>
+     <div class="feedback" data-ok="정답! 도윤이의 말이 옳아요."></div>
+     <div class="lawpop law"><b>까닭</b>우리나라는 지방 자치 제도를 시행하여 지역 주민이 지방 자치 단체를 구성하고 자기 지역의 일을 자율적으로 처리한다. 또한 지방 선거, 주민 투표제, 주민 소환제, 주민 청원제, 주민 참여 예산제 등 시민이 지역사회의 문제 해결에 참여하는 방법은 다양하다.</div>
+    </div>
+   </div>
+  </div>
+  <div class="videos" data-videos="song3"></div>
+ </div>
+</section>
+
+<section class="slide" data-sec="03" data-title="범교과 프로젝트 – 시민 참여 활동 계획 세우기 (조사하기)" data-page="17">
+ <div class="inner">
+  <h2 class="sec"><span class="tag gr" style="font-size:.6em">범교과 프로젝트</span>시민 참여 활동 계획 세우기 <span class="tag pu" style="font-size:.45em">시민사회</span></h2>
+  <div class="goal"><b>활동 목표</b> 우리 지역의 문제를 찾아보고, 이를 해결할 수 있는 시민 참여 활동을 계획할 수 있다.</div>
+  <div class="card">
+   <span class="tag or">조사하기</span> <b>모둠별로 우리 지역의 문제를 조사해 보자.</b>
+   <h3 style="margin:12px 0 6px;font-size:1em">🔎 지역사회 문제를 선정하는 방법</h3>
+   <img src="img/10/sites.jpg" alt="지방 자치 단체 누리집, 단체장 공약 사항, 지역 뉴스 화면 예시" style="border-radius:12px;margin:0 auto 8px">
+   <div class="grid3" style="font-size:.85em">
+    <div><b>1</b> 해당 지역의 지방 자치 단체 누리집을 살펴본다.</div>
+    <div><b>2</b> 지방 자치 단체장의 공약과 지방 의회 의원의 의정 활동을 알아본다.</div>
+    <div><b>3</b> 지역 신문, 뉴스를 검색하여 지역 주민의 의견을 알아본다.</div>
+   </div>
+  </div>
+  <div class="grid2">
+   <div class="card">
+    <div class="q" style="margin-top:0"><span class="n">1</span><div>우리가 해결하고자 하는 우리 지역의 문제를 고르고, 그 까닭을 써 보자.</div></div>
+    <table class="form"><tr><th style="width:auto;text-align:center">우리 지역의 문제</th><th style="width:auto;text-align:center">선정한 까닭</th></tr><tr><td class="w"></td><td class="w"></td></tr></table>
+   </div>
+   <div class="card">
+    <div class="q" style="margin-top:0"><span class="n">2</span><div>우리 모둠에서 조사한 우리 지역문제의 현재 상황과 그 원인을 써 보자.</div></div>
+    <table class="form"><tr><th style="width:auto;text-align:center">현재 상황</th><th style="width:auto;text-align:center">원인</th></tr><tr><td class="w"></td><td class="w"></td></tr></table>
+   </div>
+  </div>
+  <div class="choices" style="margin:-8px 0 16px"><button class="btn" data-toggle="ans35">예시 보기</button><button class="btn gr" data-timer="600">⏱ 모둠 조사 10분</button><button class="btn" data-page-open="17">📄 활동지(196쪽) 보기</button></div>
+  <div class="answer" id="ans35" style="margin:-6px 0 18px">• <b>우리 지역의 문제</b>: 학교 앞 통학로의 불법 주정차 / <b>선정한 까닭</b>: 등하굣길에 학생들의 안전을 위협하기 때문이다.<br>• <b>현재 상황</b>: 등하교 시간에 학교 앞 도로에 차량이 주차되어 있어 학생들이 차도로 걷는 경우가 많다. / <b>원인</b>: 주변에 주차 공간이 부족하고 단속이 잘 이루어지지 않는다.</div>
+  <div class="videos" data-videos="project"></div>
+ </div>
+</section>
+
+<section class="slide" data-sec="03" data-title="범교과 프로젝트 – 활동하기 · 평가하기" data-page="18">
+ <div class="inner">
+  <h2 class="sec"><span class="tag gr" style="font-size:.6em">범교과 프로젝트</span>시민 참여 활동 계획 세우기 <span class="small" style="font-weight:500">활동하기 · 평가하기</span></h2>
+  <div class="card">
+   <span class="tag or">활동하기</span> <b>우리 지역의 문제를 해결하기 위한 시민 참여 활동을 계획해 보자.</b>
+   <p style="margin-top:10px"><b>1</b> 조사한 내용을 바탕으로 우리 지역의 문제를 해결할 수 있는 시민 참여 활동을 생각해 보자.</p>
+   <table class="form"><tr><th>우리 모둠이 선정한<br>시민 참여 활동</th><td style="height:64px"></td></tr></table>
+   <p style="margin-top:14px"><b>2</b> 우리 모둠이 선정한 시민 참여 활동의 구체적인 계획서를 써 보자.</p>
+   <table class="form">
+    <tr><th>활동 기간</th><td>&emsp;&emsp;년&emsp;&emsp;월&emsp;&emsp;일 ~ &emsp;&emsp;년&emsp;&emsp;월&emsp;&emsp;일</td></tr>
+    <tr><th>활동 장소</th><td></td></tr>
+    <tr><th>준비물</th><td></td></tr>
+    <tr><th>협조를 요청할 기관이나 사람</th><td></td></tr>
+    <tr><th>활동 내용(방법)</th><td class="w"></td></tr>
+    <tr><th>역할 및 담당자 정하기</th><td></td></tr>
+   </table>
+   <p style="margin-top:14px"><b>3</b> 활동 계획서를 바탕으로 시민 참여 활동을 실천해 보자.</p>
+   <div class="choices"><button class="btn" data-toggle="ans36">예시 보기</button><button class="btn gr" data-timer="600">⏱ 계획서 쓰기 10분</button><button class="btn" data-pick>🎲 발표 모둠 뽑기</button><button class="btn" data-page-open="18">📄 활동지(197쪽) 보기</button></div>
+   <div class="answer" id="ans36">• <b>시민 참여 활동</b>: 통학로 안전을 위한 서명 운동 후 구청 누리집에 주민 청원(정책 제안) 하기<br>• <b>활동 장소</b>: 학교, 학교 앞 통학로 / <b>준비물</b>: 서명지, 사진기, 홍보 포스터<br>• <b>협조 기관</b>: 학교, 구청 교통과, 지역 주민 센터<br>• <b>활동 내용</b>: 통학로 불법 주정차 실태를 사진으로 조사 → 학생·학부모 서명 받기 → 단속 강화와 안전 펜스 설치를 요구하는 청원서 제출<br>• <b>역할</b>: 실태 조사, 서명 운동, 청원서 작성, 발표 담당 정하기</div>
+  </div>
+  <div class="card">
+   <span class="tag pu">평가하기</span> <span class="small">시민 참여 활동에 잘 참여하였는지 스스로 평가해 보자.</span>
+   <table class="eval">
+    <tr><td>지역문제의 원인을 잘 파악할 수 있는 자료를 조사하였나요?</td></tr>
+    <tr><td>청소년이 지역사회에 참여하는 다양한 방법을 탐색하였나요?</td></tr>
+    <tr><td>구체적이고 실천 가능한 시민 참여 활동을 계획하였나요?</td></tr>
+    <tr><td>모둠 활동에 적극적으로 참여하였나요?</td></tr>
+   </table>
+  </div>
+ </div>
+</section>
+
+<!-- ===================== 단원 마무리 ===================== -->
+<section class="slide" data-sec="end" data-title="단원 마무리 – 한 걸음 정리하기" data-page="19">
+ <div class="inner">
+  <h2 class="sec"><span class="tag gr" style="font-size:.6em">단원 마무리</span>한 걸음 정리하기</h2>
+  <div class="card">
+   <button class="btn or reveal-all">빈칸 모두 보기</button>
+   <h3 style="color:var(--purple)">① 선거와 민주 정치</h3>
+   <table class="sumt">
+    <tr><th>선거</th><td>• 의미: 대의 민주주의에서 국민을 대신할 <button class="blank">대표</button>를 뽑는 과정<br>• 기능: 대표자 선출, 대표자에게 <button class="blank">정당성</button> 부여, 대표자를 통제하고 교체, 국민의 정치 참여 등<br>• 기본 원칙: <button class="blank">보통 선거</button>, <button class="blank">평등 선거</button>, <button class="blank">직접 선거</button>, <button class="blank">비밀 선거</button></td></tr>
+    <tr><th>선거 과정에서 유권자와 정당의 활동</th><td>• 유권자의 활동: 후보자의 <button class="blank">공약</button>을 분석하고 비교하기, 후보자의 자질과 능력 살펴보기, 올바른 선거 문화 만들어 가기<br>• 정당의 활동: 선거에 <button class="blank">후보자 추천</button>, 공약 제시, 각종 정보 제공, 국민의 관심과 참여 유도</td></tr>
+   </table>
+   <h3 style="color:var(--purple);margin-top:12px">② 정치 주체의 역할과 정치과정</h3>
+   <table class="sumt">
+    <tr><th>정치 주체</th><td>• 의미: 자신의 이익이나 가치에 따라 다양한 의견과 요구를 표출하고 공동체의 의사 결정에 영향력을 행사하는 개인이나 집단<br>• 종류: <button class="blank">국가기관</button>, 정당, <button class="blank">이익 집단</button>, <button class="blank">시민단체</button>, 언론, 개인 등</td></tr>
+    <tr><th>정치과정</th><td>• 의미: 정치 주체의 다양한 요구를 수렴하고 갈등을 조정하여 민주적이고 합리적인 절차에 따라 정책을 결정·집행하는 과정<br>• 단계: 다양한 이익 표출 → <button class="blank">이익 집약</button> → 정책 결정 → <button class="blank">정책 집행</button> → 정책 평가<br><span class="small">↺ 환류(피드백) 과정으로 정책 평가가 다양한 이익 표출로 돌아간다.</span></td></tr>
+   </table>
+   <h3 style="color:var(--purple);margin-top:12px">③ 지방 자치와 시민 참여</h3>
+   <table class="sumt">
+    <tr><th>지방 자치</th><td>• 의미: 일정한 지역에 사는 주민들이 그 지역의 일을 스스로 처리해 나가는 것<br>• 우리나라의 지방 자치 제도: <button class="blank">광역 자치 단체</button>와 <button class="blank">기초 자치 단체</button>로 구분, 각 단체는 <button class="blank">지방 의회</button>와 지방 자치 단체장으로 구성함.</td></tr>
+    <tr><th>시민 참여</th><td>• 방법: 지방 선거, <button class="blank">주민 투표제</button>, <button class="blank">주민 소환제</button>, <button class="blank">주민 청원제</button>, 집회나 서명에 참여 등<br>• 지역의 문제 해결과 지역 발전에 관심을 갖고 자발적으로 참여하려는 자세가 중요함.</td></tr>
+   </table>
+  </div>
+  <div class="card">
+   <span class="tag or">나의 선택은?</span> <b>내가 시민단체에 참여한다면?</b>
+   <div class="grid2 pickone" style="margin-top:14px;max-width:760px">
+    <button class="art" style="background:#fff"><img src="img/10/env.jpg" alt="" style="height:200px"><span class="no">환경 단체</span></button>
+    <button class="art" style="background:#fff"><img src="img/10/pol.jpg" alt="" style="height:200px"><span class="no">정치 단체</span></button>
+   </div>
+   <p style="margin-bottom:4px">이와 같이 선택한 까닭을 배운 내용을 바탕으로 써 보고, 친구들과 이야기해 보자.</p>
+   <div class="writebox">✏️ 펜 도구로 써 보세요.</div>
+   <div class="choices"><button class="btn gr" data-timer="300">⏱ 생각하기 5분</button><button class="btn" data-pick>🎲 발표자 뽑기</button></div>
+  </div>
+  <div class="videos" data-videos="finale"></div>
+ </div>
+</section>
+
+<section class="slide" data-sec="end" data-title="단원 마무리 – 두 걸음 평가하기" data-page="20">
+ <div class="inner">
+  <h2 class="sec"><span class="tag gr" style="font-size:.6em">단원 마무리</span>두 걸음 평가하기 <button class="btn or show-all-ans" style="font-size:.45em">정답 모두 보기</button></h2>
+  <div class="grid2">
+   <div>
+    <div class="card match" data-answer="보통 선거" style="padding:18px 22px">
+     <b>1.</b> 다음 글에서 위반하고 있는 선거의 기본 원칙은?
+     <div class="quote" style="font-size:.82em;margin:8px 0">1831년 프랑스는 일정 금액 이상의 세금을 납부할 수 있는 시민에게만 선거 자격을 부여하였다.<br>1918년 영국은 「인민 대표법」을 제정하여 21세 이상의 성인 남성과 일정한 양의 부동산을 소유한 30세 이상의 여성에게만 선거권을 부여하였다.</div>
+     <div class="choices"><button class="choice">보통 선거</button><button class="choice">평등 선거</button><button class="choice">직접 선거</button><button class="choice">비밀 선거</button></div>
+     <div class="feedback" data-ok="정답! 재산, 성별 등에 따라 선거권을 제한하였으므로 보통 선거의 원칙을 위반하였어요."></div>
+    </div>
+    <div class="card match" data-answer="유권자" style="padding:18px 22px">
+     <b>2.</b> 괄호 안에 공통으로 들어갈 알맞은 용어는?
+     <div class="quote" style="font-size:.82em;margin:8px 0">( ? )은/는 선거 공보, 선거 벽보, 정당 누리집, 후보자들의 정책 토론회 등을 보며 정당과 후보자의 공약을 분석하고 비교하여 자신이 지향하는 가치와 신념을 잘 구현해 줄 수 있다고 생각하는 정당과 후보자에게 투표해야 한다. 후보자의 자질과 능력을 잘 살펴보고 올바른 대표자를 뽑는 것이 ( ? )의 중요한 역할이다.</div>
+     <div class="choices"><button class="choice">정당</button><button class="choice">유권자</button><button class="choice">언론</button></div>
+     <div class="feedback" data-ok="정답! 선거할 권리를 가진 사람, 유권자예요."></div>
+    </div>
+    <div class="card match" data-answer="시민단체" style="padding:18px 22px">
+     <b>3.</b> 다음 글에서 공통으로 설명하는 정치 주체는?
+     <div class="quote" style="font-size:.82em;margin:8px 0">• 공익을 실현하고자 시민들이 자발적으로 만든 단체로 사회 모든 분야에서 활동한다.<br>• 사회문제를 해결하고자 대안을 제시하고 국가기관이 하는 일을 감시하고 비판한다.</div>
+     <div class="choices"><button class="choice">정당</button><button class="choice">이익 집단</button><button class="choice">시민단체</button><button class="choice">언론</button></div>
+     <div class="feedback" data-ok="정답! 시민단체"></div>
+    </div>
+   </div>
+   <div>
+    <div class="card match" data-answer="다양한 이익 표출" style="padding:18px 22px">
+     <b>4.</b> 다음 대화 내용과 관련 있는 정치과정 단계는?
+     <div class="chat" style="margin:8px 0"><p><b>청년 1</b> 대학이나 직장이 밀집한 곳에 청년 주택이 더 많이 공급되었으면 좋겠어요.</p><p class="r"><b>청년 2</b> 청년 주택의 거주 기간이 늘었으면 좋겠어요. 우리 요구 사항을 민원으로 올려 봐요.</p></div>
+     <div class="choices"><button class="choice">다양한 이익 표출</button><button class="choice">이익 집약</button><button class="choice">정책 결정</button><button class="choice">정책 집행</button></div>
+     <div class="feedback" data-ok="정답! 개인이 자신의 요구를 표출하는 단계예요."></div>
+    </div>
+    <div class="card" style="padding:18px 22px">
+     <b>5.</b> 다음은 우리나라 지방 자치 단체의 구성이다. ㉠, ㉡에 들어갈 알맞은 용어를 써 보자.
+     <table class="yeartbl" style="margin-top:8px"><tr><th colspan="2">지방 자치 단체</th></tr><tr><td>( ㉠ )<br><span class="small">특별시, 광역시, 도, 특별자치시, 특별자치도</span></td><td>( ㉡ )<br><span class="small">시, 군, 구</span></td></tr></table>
+     <p style="margin:10px 0 0">㉠: <button class="blank">광역 자치 단체</button>&emsp;㉡: <button class="blank">기초 자치 단체</button></p>
+    </div>
+    <div class="card" style="padding:18px 22px">
+     <span class="tag" style="background:#e86a8a;color:#fff;font-size:.7em">서술형</span> <b>6.</b> 다음 신문 기사에 나타난 시민 참여 활동을 쓰고, 그 의의를 서술해 보자.
+     <div class="quote" style="font-size:.82em;margin:8px 0">☆☆시는 쓰레기 매립장 건설을 앞두고 주민의 찬반 투표를 진행한다. 찬반 투표는 주민들에게 안내문을 발송하여 답변을 받는 방식으로 진행한 뒤 쓰레기 매립장의 건설 여부를 최종적으로 결정할 계획이다.</div>
+     <div class="writebox" style="min-height:60px">✏️ 써 보세요.</div>
+     <button class="btn" data-toggle="ans41" style="margin-top:10px">예시 답안</button>
+     <div class="answer" id="ans41">• 시민 참여 활동: <b>주민 투표(제)</b><br>• 의의: 지역의 중요한 사항을 주민이 투표로 직접 결정하여 주민의 의사를 정책에 반영할 수 있고, 주민의 자발적인 참여로 풀뿌리 민주주의(지방 자치)를 발전시킬 수 있다.</div>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<!-- 하단 도구 -->
+<nav id="tools">
+  <button class="tb nav" id="prev">◀<span class="lbl">이전</span></button>
+  <button class="tb nav" id="next"><span class="lbl">다음</span>▶</button>
+  <div class="sep"></div>
+  <button class="tb" id="tPen"><span class="i">✏️</span><span class="lbl">판서</span></button>
+  <div id="penopts">
+    <button class="sw on" data-c="#1f2330" style="background:#1f2330" aria-label="검정"></button>
+    <button class="sw" data-c="#e03131" style="background:#e03131" aria-label="빨강"></button>
+    <button class="sw" data-c="#1c6dd0" style="background:#1c6dd0" aria-label="파랑"></button>
+    <button class="sw" data-c="hl" style="background:#ffe14d" aria-label="형광펜"></button>
+    <button class="tb" id="tErase"><span class="i">🧽</span><span class="lbl">지우개</span></button>
+    <button class="tb" id="tClear"><span class="i">🗑️</span><span class="lbl">모두 지움</span></button>
+  </div>
+  <div class="spacer"></div>
+  <button class="tb" id="tTimer"><span class="i">⏱</span><span class="lbl">타이머</span></button>
+  <button class="tb" id="tPick"><span class="i">🎲</span><span class="lbl">번호 뽑기</span></button>
+  <button class="tb" id="tOrig"><span class="i">📄</span><span class="lbl">원본 쪽</span></button>
+  <button class="tb" id="tSmall"><span class="i">가-</span><span class="lbl">글자</span></button>
+  <button class="tb" id="tBig"><span class="i">가+</span><span class="lbl">글자</span></button>
+  <button class="tb" id="tFull"><span class="i">⛶</span><span class="lbl">전체 화면</span></button>
+</nav>
+
+<!-- 모달들 -->
+<div class="modal" id="mVideo"><div class="mbox"><button class="close">✕</button><h3 id="vTitle" style="margin:0 60px 12px 0;font-size:22px"></h3><iframe id="vframe" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><div class="mrow"><a class="btn" id="vLink" target="_blank" rel="noopener">유튜브에서 열기 ↗</a></div></div></div>
+<div class="modal" id="mTimer"><div class="mbox" style="text-align:center"><button class="close">✕</button><div id="timerbig">03:00</div>
+  <div class="mrow"><button class="btn" data-t="60">1분</button><button class="btn" data-t="180">3분</button><button class="btn" data-t="300">5분</button><button class="btn" data-t="600">10분</button><button class="btn" data-add="30">+30초</button></div>
+  <div class="mrow"><button class="btn or" id="tStart">▶ 시작</button><button class="btn" id="tReset">↺ 다시</button></div></div></div>
+<div class="modal" id="mPick"><div class="mbox" style="text-align:center"><button class="close">✕</button><div id="pickbig">?</div>
+  <div class="mrow" style="align-items:center;font-size:20px">학생 수 <button class="btn" id="pMinus">−</button><b id="pN">30</b><button class="btn" id="pPlus">+</button>
+  <label style="margin-left:14px"><input type="checkbox" id="pNoRep" checked style="width:22px;height:22px;vertical-align:middle"> 뽑힌 번호 제외</label></div>
+  <div class="mrow"><button class="btn or" id="pGo" style="font-size:26px;padding:12px 40px">🎲 뽑기</button><button class="btn" id="pReset">초기화</button></div>
+  <div class="small" id="pHist" style="margin-top:10px"></div></div></div>
+<div class="modal" id="mToc"><div class="mbox" style="min-width:min(640px,90vw)"><button class="close">✕</button><h3 style="margin-bottom:10px">목차</h3><div id="toc"></div></div></div>
+<div class="modal" id="mOrig"><div class="mbox" style="text-align:center"><button class="close">✕</button><img id="pageimg" alt="교과서 원본 쪽"><div class="mrow"><button class="btn" id="oPrev">◀ 앞쪽</button><b id="oNo" style="align-self:center"></b><button class="btn" id="oNext">뒤쪽 ▶</button></div></div></div>
+
+<script>
+/* ================= 데이터 ================= */
+const VIDEOS = {
+  pledge:[
+    {id:"Mf9EO37KeNw",t:"[민주주의 선거교실 애니메이션] 2교시 - 매니페스토 정책선거",c:"중앙선거관리위원회",l:"4:11"},
+    {id:"I47OLLLkXD4",t:"어른들이 보고 배워야 할 놀라운 공약이행률 학생회",c:"인천광역시교육청",l:"3:13"}],
+  elect:[
+    {id:"_NMnTERLUWA",t:"재미있는 선거이야기 Ep2 (선거의 의미와 기능)",c:"중앙선거관리위원회",l:"1:13"},
+    {id:"ZSHMBQqFblU",t:"[중1 사회] 선거의 기능 – 온리원 김민석 선생님",c:"비상교육 온리원 레슨",l:"2:45"}],
+  process:[
+    {id:"XpDYpczAjOM",t:"[선거동화극장] 우리나라 선거는 어떻게 진행되나요?",c:"중앙선거관리위원회",l:"2:43"},
+    {id:"RLoNgsIInXk",t:"재미있는 선거이야기 ep3 (후보자등록 방법)",c:"중앙선거관리위원회",l:"1:12"}],
+  principle:[
+    {id:"o9mf4tzdWqE",t:"재미있는 선거이야기 ep14 (선거의 4대원칙)",c:"중앙선거관리위원회",l:"1:09"},
+    {id:"TU-qTaDoaVI",t:"3분만에 배우는 선거의 모든 것! (보통·평등·직접·비밀선거)",c:"여니소리",l:"3:13"},
+    {id:"fCPwIAA7zMg",t:"[중1 사회] 민주선거의 기본 원칙 – 윤미 선생님",c:"비상교육 온리원 레슨",l:"7:58"}],
+  youth:[
+    {id:"vmSGhtlzH4Q",t:"만 18세 청소년 유권자 역사적 첫 투표 (2020.04.15)",c:"EBS뉴스",l:"2:32"},
+    {id:"xFCXIjM5svI",t:"새내기유권자 선거교육: 선거일과 선거권 연령",c:"중앙선거관리위원회선거연수원",l:"2:18"},
+    {id:"gcW8LltO3uE",t:"청소년참여위원회 우리 함께 알아가볼까?",c:"경기도청소년활동진흥센터",l:"2:40"}],
+  party:[
+    {id:"9FrlRgRbB8g",t:"[#해시태그 #정치사전_정당편]",c:"NATV 국회방송",l:"1:52"},
+    {id:"I4k7xnxmxJI",t:"재미있는 선거이야기 ep6 (선거방송토론)",c:"중앙선거관리위원회",l:"1:22"}],
+  song1:[
+    {id:"ztqHDCOK7QQ",t:"[중학사회1] 10단원 정치과정과 시민 참여(1) 선거와 민주 정치 🎶노래로 단원정리",c:"세리스 단원정리노래",l:"2:21"}],
+  actors:[
+    {id:"hOqfNKxzbjM",t:"[사회 유소진] 이익 집단과 시민단체 비교하기",c:"아이스크림 홈런",l:"5:47"},
+    {id:"L3xiNoRTKw4",t:"중학교 1학년 사회 – 정치 주체의 역할과 정치과정",c:"G2D2ROOM",l:"6:35"}],
+  pprocess:[
+    {id:"KV0lezYN_Nw",t:"[중1 사회①] 민주 사회의 정치 과정 – 윤미 선생님",c:"비상교육 온리원 레슨",l:"9:14"}],
+  song2:[
+    {id:"uVFSOuNA_w0",t:"[중학사회1] 10단원 정치과정과 시민 참여(2) 정치 주체의 역할과 정치과정 🎶노래로 단원정리",c:"세리스 단원정리노래",l:"2:43"}],
+  local:[
+    {id:"t6qg8X7ulmE",t:"재미있는 선거이야기 ep13 (지방자치와 풀뿌리 민주주의)",c:"중앙선거관리위원회",l:"2:40"},
+    {id:"2Xn1GBvIPyo",t:"중학교 1학년 사회 – 지방 자치와 시민 참여",c:"G2D2ROOM",l:"6:26"}],
+  council:[
+    {id:"TDEvwV37GxY",t:"국회와 지방의회는 어떤 차이가 있을까?",c:"3분차이",l:"2:44"},
+    {id:"tHAYK1YTBSI",t:"지식채널e – ‘지방의회, 결코 작지 않은 민주주의’ 2부 조례",c:"EBSCulture (EBS 교양)",l:"6:43"}],
+  partic:[
+    {id:"W2BAJ7Fuk_k",t:"주민참여예산제도로 우리 마을을 깨끗하고 안전하게!",c:"행정안전부",l:"2:47"},
+    {id:"CwbngcIE_XI",t:"‘주민투표’ 문턱 낮춘다…결과도 무조건 공개",c:"연합뉴스TV",l:"1:57"}],
+  song3:[
+    {id:"0_2bB33sKvg",t:"[중학사회1] 10단원 정치과정과 시민 참여(3) 지방 자치와 시민 참여 🎶노래로 단원정리",c:"세리스 단원정리노래",l:"2:40"}],
+  project:[
+    {id:"Li1hJeI83dw",t:"[율쌤의 3분사회] 지역 문제 해결과정 한눈에 이해하기!",c:"Yul SSam",l:"3:09"},
+    {id:"BidU0on03dQ",t:"청소년이 만드는 ‘청소년 정책’…지역사회 참여 기회",c:"KBS뉴스 경남",l:"2:04"},
+    {id:"5KJjOCkdseE",t:"[지식이 되는 10분] 우리 동네 문제를 함께 해결해보기 – 참여형 프로젝트",c:"EBSCulture (EBS 교양)",l:"9:02"}],
+  finale:[
+    {id:"Px5vJ6SvGy0",t:"[중학사회1] 10. 정치과정과 시민참여 요점정리",c:"지식공장 군산열린학원",l:"4:51"}]
+};
+const SECS={"01":"01 선거와 민주 정치","02":"02 정치 주체의 역할과 정치과정","03":"03 지방 자치와 시민 참여","end":"단원 마무리"};
+const PAGE_NO = [null,"대단원 도입","대단원 도입",182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199];
+const OXSETS = {
+  1:[
+    {q:"선거는 국민의 대표자를 뽑고 대표자에게 정당성을 부여하는 기능을 한다.",a:"O",e:"선거는 대표자 선출, 정당성 부여, 대표자 통제·교체, 국민의 정치 참여 기능을 한다."},
+    {q:"유권자는 선거 과정에서 올바른 선거 문화를 만들어 나가는 것과 관련이 없다.",a:"X",e:"유권자는 투표 참여 캠페인, 정책이나 공약 제안하기 등으로 올바른 선거 문화를 만들어 나가야 한다."},
+    {q:"정당은 정책 설명회, 토론회, 공청회 등에서 정책 이념을 알리고 국민에게 지지를 호소한다.",a:"O",e:"정당은 국민에게 정당의 이념이나 정책 내용을 알리고 지지를 호소한다."}],
+  2:[
+    {q:"정책을 수립하고 구체적인 실행에 옮기는 정치 주체는 국회이다.",a:"X",e:"법을 기반으로 정책을 구체적으로 만들고 집행하는 정치 주체는 정부이다. 국회는 법률을 제정·개정 및 폐지한다."},
+    {q:"시민단체는 공익을 실현하고자 시민들이 자발적으로 만든 단체이다.",a:"O",e:"시민단체는 공익을 실현하고자 시민들이 자발적으로 만든 단체이다. (특수한 이익을 추구하는 것은 이익 집단)"},
+    {q:"정치과정을 통해 다양한 가치와 이익이 조정되면서 사회 통합과 발전을 이룰 수 있다.",a:"O",e:"정치과정을 통해 다양한 가치와 이익이 조정되면서 사회 통합과 발전을 이룰 수 있다."}],
+  3:[
+    {q:"지방 자치란 일정한 지역에 사는 주민들이 그 지역의 일을 스스로 처리하는 것이다.",a:"O",e:"일정한 지역에 사는 주민들이 그 지역의 일을 스스로 처리하는 것을 지방 자치라고 한다."},
+    {q:"우리나라는 지방 자치 단체를 광역 자치 단체와 기초 자치 단체로 구분한다.",a:"O",e:"특별시·광역시·도 등은 광역 자치 단체, 시·군·구는 기초 자치 단체이다."},
+    {q:"지방 자치 단체장은 조례를 만들고 지방 자치 단체가 사용할 예산을 의결한다.",a:"X",e:"조례를 제정하고 예산을 심의·의결하는 것은 지방 의회이다. 지방 자치 단체장은 규칙을 만들고 예산을 집행한다."}]
+};
+</script>
+<script src="common/etb.js"></script>
+<script>
+/* ===== Ⅹ단원 전용 ===== */
+// 여러 곳 동시 밑줄 (data-hls 속성에 쉼표로 id 나열)
+document.addEventListener('click',e=>{
+  const b=e.target.closest('[data-hls]'); if(!b)return;
+  const els=b.dataset.hls.split(',').map(id=>$('#'+id)); const on=!!els[0].style.textDecoration;
+  els.forEach(h=>{h.style.textDecoration=on?'':'underline 4px #e03131';h.style.textUnderlineOffset='6px';h.style.background=on?'':'#fff4b8';});
+});
+// 용어 V표 + 뜻 확인 (.termbox)
+$$('.termbox').forEach(box=>{
+  $('.check',box).addEventListener('click',e=>{const b=e.target.closest('button');if(b)b.classList.toggle('on')});
+  $('.termShow',box).onclick=()=>{const on=$$('.check button.on',box);const a=$('.termAns',box);
+    a.innerHTML=on.length?on.map(b=>`<b>${b.textContent}</b>: ${b.dataset.m}`).join('<br>'):'먼저 용어를 골라 V표 해 보세요.';a.classList.add('show');};
+});
+// 순서 맞히기 (.seq[data-answer])
+$$('.seq').forEach(sq=>{
+  let order=[];
+  const items=$$('.sitem',sq), fb=$('.feedback',sq), line=$('.sline',sq), want=sq.dataset.answer.split(',');
+  const lab=k=>items.find(it=>it.dataset.k===k).dataset.l;
+  const render=()=>{
+    items.forEach(it=>{const i=order.indexOf(it.dataset.k);it.classList.toggle('on',i>=0);it.classList.remove('ok','no');$('.badge',it).textContent=i>=0?i+1:'?';});
+    const parts=order.map(lab); if(sq.dataset.tail&&parts.length)parts.push(sq.dataset.tail);
+    line.textContent=parts.length?parts.join(' ➜ '):'';
+  };
+  const clearFb=()=>{fb.className='feedback';fb.textContent='';};
+  sq.addEventListener('click',e=>{
+    const it=e.target.closest('.sitem');
+    if(it){const k=it.dataset.k,i=order.indexOf(k);if(i>=0)order.splice(i,1);else order.push(k);render();clearFb();return;}
+    if(e.target.closest('.scheck')){
+      if(order.length<want.length){fb.className='feedback no';fb.textContent='모든 카드에 번호를 매겨 보세요.';return;}
+      render();const ok=order.every((k,i)=>k===want[i]);
+      items.forEach(x=>x.classList.add(want[order.indexOf(x.dataset.k)]===x.dataset.k?'ok':'no'));
+      fb.className='feedback '+(ok?'ok':'no');fb.textContent=ok?'⭕ '+fb.dataset.ok:'❌ 빨간 카드의 순서를 다시 생각해 보세요.';return;}
+    if(e.target.closest('.sans')){order=want.slice();render();items.forEach(x=>x.classList.add('ok'));fb.className='feedback ok';fb.textContent='⭕ '+fb.dataset.ok;return;}
+    if(e.target.closest('.sreset')){order=[];render();clearFb();}
+  });
+});
+</script>
+</body>
+</html>
